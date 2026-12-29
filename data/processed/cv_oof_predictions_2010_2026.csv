@@ -1,0 +1,618 @@
+row_id,race_id,ceremony_year,category_id,category_display,film,nominee_display,won,prob_model_0a_uniform,prob_model_0b_noms_heuristic,prob_model_1_logistic,prob_model_2_lightgbm
+18786,2010__actor-comedy,2010,actor-comedy,Actor – M/C,(500) Days of Summer,Joseph Gordon-Levitt,0.0,0.2,0.18181818181818182,0.22967957723780255,0.2345487468584983
+18787,2010__actor-comedy,2010,actor-comedy,Actor – M/C,A Serious Man,Michael Stuhlbarg,0.0,0.2,0.09090909090909091,0.13196584291964675,0.11931408924250074
+18788,2010__actor-comedy,2010,actor-comedy,Actor – M/C,Nine,Daniel Day-Lewis,0.0,0.2,0.45454545454545453,0.36014231723525875,0.36950178403024664
+18785,2010__actor-comedy,2010,actor-comedy,Actor – M/C,Sherlock Holmes,Robert Downey Jr.,1.0,0.2,0.09090909090909091,0.1323333781864802,0.11956501003277292
+18789,2010__actor-comedy,2010,actor-comedy,Actor – M/C,The Informant!,Matt Damon,0.0,0.2,0.18181818181818182,0.14587888442081173,0.1570703698359814
+18781,2010__actor-drama,2010,actor-drama,Actor – Drama,A Single Man,Colin Firth,0.0,0.2,0.1875,0.18054734365894468,0.12307835983981658
+18782,2010__actor-drama,2010,actor-drama,Actor – Drama,Brothers,Tobey Maguire,0.0,0.2,0.125,0.08098331600328458,0.1016558473756858
+18780,2010__actor-drama,2010,actor-drama,Actor – Drama,Crazy Heart,Jeff Bridges,1.0,0.2,0.125,0.10103266369727963,0.105056796417331
+18783,2010__actor-drama,2010,actor-drama,Actor – Drama,Invictus,Morgan Freeman,0.0,0.2,0.1875,0.13539951281771373,0.1433789042419321
+18784,2010__actor-drama,2010,actor-drama,Actor – Drama,Up in the Air,George Clooney,0.0,0.2,0.375,0.5020371638227774,0.5268300921252346
+18811,2010__actress-comedy,2010,actress-comedy,Actress – M/C,Duplicity,Julia Roberts,0.0,0.2,0.08333333333333333,0.1489736412737659,0.10833795739120534
+18812,2010__actress-comedy,2010,actress-comedy,Actress – M/C,It's Complicated,Meryl Streep,0.0,0.2,0.25,0.25375679286910774,0.2994940124454954
+18810,2010__actress-comedy,2010,actress-comedy,Actress – M/C,Julie & Julia,Meryl Streep,1.0,0.2,0.16666666666666666,0.17650654812641267,0.22659558715395045
+18813,2010__actress-comedy,2010,actress-comedy,Actress – M/C,Nine,Marion Cotillard,0.0,0.2,0.4166666666666667,0.3323729385773883,0.26164558272221466
+18814,2010__actress-comedy,2010,actress-comedy,Actress – M/C,The Proposal,Sandra Bullock,0.0,0.2,0.08333333333333333,0.08839007915332539,0.1039268602871342
+18806,2010__actress-drama,2010,actress-drama,Actress – Drama,An Education,Carey Mulligan,0.0,0.2,0.125,0.15299904417071403,0.13367829563823252
+18807,2010__actress-drama,2010,actress-drama,Actress – Drama,Precious,Gabourey Sidibe,0.0,0.2,0.375,0.3712212114455355,0.38108661715650943
+18805,2010__actress-drama,2010,actress-drama,Actress – Drama,The Blind Side,Sandra Bullock,1.0,0.2,0.125,0.1126358135469066,0.13002739702546717
+18808,2010__actress-drama,2010,actress-drama,Actress – Drama,The Last Station,Helen Mirren,0.0,0.2,0.25,0.20993197761067928,0.21769233347200334
+18809,2010__actress-drama,2010,actress-drama,Actress – Drama,The Young Victoria,Emily Blunt,0.0,0.2,0.125,0.15321195322616465,0.13751535670778742
+18835,2010__director,2010,director,Director,Avatar,James Cameron,1.0,0.2,0.2,0.24946920027081693,0.17686684348215914
+18836,2010__director,2010,director,Director,Inglourious Basterds,Quentin Tarantino,0.0,0.2,0.2,0.18727925952164398,0.1674762213970446
+18837,2010__director,2010,director,Director,Invictus,Clint Eastwood,0.0,0.2,0.15,0.14012165210647806,0.12660750032360676
+18838,2010__director,2010,director,Director,The Hurt Locker,Kathryn Bigelow,0.0,0.2,0.15,0.15279721962850173,0.12632255044418988
+18839,2010__director,2010,director,Director,Up in the Air,Jason Reitman,0.0,0.2,0.3,0.2703326684725592,0.4027268843529997
+18851,2010__picture-comedy,2010,picture-comedy,Picture – M/C,(500) Days of Summer,(500) Days of Summer,0.0,0.2,0.15384615384615385,0.11335551582426433,0.11829233951431282
+18852,2010__picture-comedy,2010,picture-comedy,Picture – M/C,It's Complicated,It's Complicated,0.0,0.2,0.23076923076923078,0.48830684329106044,0.270858362242409
+18853,2010__picture-comedy,2010,picture-comedy,Picture – M/C,Julie & Julia,Julie & Julia,0.0,0.2,0.15384615384615385,0.11335551582426433,0.11829233951431282
+18854,2010__picture-comedy,2010,picture-comedy,Picture – M/C,Nine,Nine,0.0,0.2,0.38461538461538464,0.18788231273523057,0.42375194851975784
+18850,2010__picture-comedy,2010,picture-comedy,Picture – M/C,The Hangover,The Hangover,1.0,0.2,0.07692307692307693,0.09709981232518028,0.0688050102092075
+18845,2010__picture-drama,2010,picture-drama,Picture – Drama,Avatar,Avatar,1.0,0.2,0.2,0.2108841553050637,0.1322025929371685
+18846,2010__picture-drama,2010,picture-drama,Picture – Drama,Inglourious Basterds,Inglourious Basterds,0.0,0.2,0.2,0.2307155244441331,0.14381218552123373
+18847,2010__picture-drama,2010,picture-drama,Picture – Drama,Precious,Precious,0.0,0.2,0.15,0.03215658641542851,0.06470446279843474
+18848,2010__picture-drama,2010,picture-drama,Picture – Drama,The Hurt Locker,The Hurt Locker,0.0,0.2,0.15,0.14991016799106582,0.10362043895668195
+18849,2010__picture-drama,2010,picture-drama,Picture – Drama,Up in the Air,Up in the Air,0.0,0.2,0.3,0.3763335658443088,0.555660319786481
+18912,2011__actor-comedy,2011,actor-comedy,Actor – M/C,Alice in Wonderland,Johnny Depp,0.0,0.2,0.3,0.28389289307648363,0.3244700200132556
+18911,2011__actor-comedy,2011,actor-comedy,Actor – M/C,Barney's Version,Paul Giamatti,1.0,0.2,0.1,0.1162520352199477,0.11140834265465402
+18913,2011__actor-comedy,2011,actor-comedy,Actor – M/C,Casino Jack,Kevin Spacey,0.0,0.2,0.1,0.17744171169905965,0.11012469160203552
+18914,2011__actor-comedy,2011,actor-comedy,Actor – M/C,Love and Other Drugs,Jake Gyllenhaal,0.0,0.2,0.2,0.1689829401871856,0.14848295809952794
+18915,2011__actor-comedy,2011,actor-comedy,Actor – M/C,The Tourist,Johnny Depp,0.0,0.2,0.3,0.25343041981732345,0.3055139876305269
+18907,2011__actor-drama,2011,actor-drama,Actor – Drama,127 Hours,James Franco,0.0,0.2,0.125,0.11270075532551733,0.12126510462517727
+18908,2011__actor-drama,2011,actor-drama,Actor – Drama,Blue Valentine,Ryan Gosling,0.0,0.2,0.08333333333333333,0.06961597898758395,0.08131997812434233
+18909,2011__actor-drama,2011,actor-drama,Actor – Drama,The Fighter,Mark Wahlberg,0.0,0.2,0.25,0.19220782588653632,0.20757061113940983
+18906,2011__actor-drama,2011,actor-drama,Actor – Drama,The King's Speech,Colin Firth,1.0,0.2,0.2916666666666667,0.33705713082572253,0.35061603644284045
+18910,2011__actor-drama,2011,actor-drama,Actor – Drama,The Social Network,Jesse Eisenberg,0.0,0.2,0.25,0.2884183089746399,0.2392282696682301
+18937,2011__actress-comedy,2011,actress-comedy,Actress – M/C,Easy A,Emma Stone,0.0,0.2,0.07142857142857142,0.09155755280034221,0.07948730638737994
+18938,2011__actress-comedy,2011,actress-comedy,Actress – M/C,Love and Other Drugs,Anne Hathaway,0.0,0.2,0.14285714285714285,0.10551967387359346,0.11337960141390381
+18936,2011__actress-comedy,2011,actress-comedy,Actress – M/C,The Kids Are All Right,Annette Bening,1.0,0.2,0.2857142857142857,0.2978142945265573,0.31346608492466776
+18939,2011__actress-comedy,2011,actress-comedy,Actress – M/C,The Kids Are All Right,Julianne Moore,0.0,0.2,0.2857142857142857,0.3207444554942996,0.29986337142099084
+18940,2011__actress-comedy,2011,actress-comedy,Actress – M/C,The Tourist,Angelina Jolie,0.0,0.2,0.21428571428571427,0.18436402330520738,0.19380363585305763
+18931,2011__actress-drama,2011,actress-drama,Actress – Drama,Black Swan,Natalie Portman,1.0,0.2,0.4444444444444444,0.4110414658389443,0.4316736754118284
+18932,2011__actress-drama,2011,actress-drama,Actress – Drama,Blue Valentine,Michelle Williams,0.0,0.2,0.2222222222222222,0.15706836095283674,0.14700685373601977
+18933,2011__actress-drama,2011,actress-drama,Actress – Drama,Frankie and Alice,Halle Berry,0.0,0.2,0.1111111111111111,0.1350366935532305,0.14538778795604873
+18934,2011__actress-drama,2011,actress-drama,Actress – Drama,Rabbit Hole,Nicole Kidman,0.0,0.2,0.1111111111111111,0.16330031261584882,0.13659286726850411
+18935,2011__actress-drama,2011,actress-drama,Actress – Drama,Winter's Bone,Jennifer Lawrence,0.0,0.2,0.1111111111111111,0.1335531670391396,0.13933881562759895
+18962,2011__director,2011,director,Director,Black Swan,Darren Aronofsky,0.0,0.2,0.14814814814814814,0.11681478710768256,0.12534350937649028
+18963,2011__director,2011,director,Director,Inception,Christopher Nolan,0.0,0.2,0.14814814814814814,0.14470504040973445,0.12131446964706964
+18964,2011__director,2011,director,Director,The Fighter,David O. Russell,0.0,0.2,0.2222222222222222,0.16802023446775527,0.197981402887136
+18965,2011__director,2011,director,Director,The King's Speech,Tom Hooper,0.0,0.2,0.25925925925925924,0.3127040737259024,0.31962165250307806
+18961,2011__director,2011,director,Director,The Social Network,David Fincher,1.0,0.2,0.2222222222222222,0.2577558642889253,0.23573896558622598
+18977,2011__picture-comedy,2011,picture-comedy,Picture – M/C,Alice in Wonderland,Alice in Wonderland,0.0,0.2,0.21428571428571427,0.1472942417133941,0.1618681980442393
+18978,2011__picture-comedy,2011,picture-comedy,Picture – M/C,Burlesque,Burlesque,0.0,0.2,0.21428571428571427,0.164999089074089,0.17386908193271605
+18979,2011__picture-comedy,2011,picture-comedy,Picture – M/C,RED,RED,0.0,0.2,0.07142857142857142,0.09554466833036221,0.07931687982433533
+18976,2011__picture-comedy,2011,picture-comedy,Picture – M/C,The Kids Are All Right,The Kids Are All Right,1.0,0.2,0.2857142857142857,0.4606728286468954,0.43455441156595326
+18980,2011__picture-comedy,2011,picture-comedy,Picture – M/C,The Tourist,The Tourist,0.0,0.2,0.21428571428571427,0.13148917223525922,0.15039142863275606
+18972,2011__picture-drama,2011,picture-drama,Picture – Drama,Black Swan,Black Swan,0.0,0.2,0.14814814814814814,0.11227308442098048,0.12617337098937115
+18973,2011__picture-drama,2011,picture-drama,Picture – Drama,Inception,Inception,0.0,0.2,0.14814814814814814,0.18068013183214138,0.11750943969405293
+18974,2011__picture-drama,2011,picture-drama,Picture – Drama,The Fighter,The Fighter,0.0,0.2,0.2222222222222222,0.16148768863861232,0.19929217810906508
+18975,2011__picture-drama,2011,picture-drama,Picture – Drama,The King's Speech,The King's Speech,0.0,0.2,0.25925925925925924,0.30054628987894455,0.3217377711707081
+18971,2011__picture-drama,2011,picture-drama,Picture – Drama,The Social Network,The Social Network,1.0,0.2,0.2222222222222222,0.24501280522932117,0.23528724003680282
+19039,2012__actor-comedy,2012,actor-comedy,Actor – M/C,50/50,Joseph Gordon-Levitt,0.0,0.2,0.14285714285714285,0.11534581062827606,0.16322868407152458
+19040,2012__actor-comedy,2012,actor-comedy,Actor – M/C,"Crazy, Stupid, Love.",Ryan Gosling,0.0,0.2,0.07142857142857142,0.06171878829410227,0.10186520839519721
+19041,2012__actor-comedy,2012,actor-comedy,Actor – M/C,Midnight in Paris,Owen Wilson,0.0,0.2,0.2857142857142857,0.24264698404937285,0.2793467543802639
+19038,2012__actor-comedy,2012,actor-comedy,Actor – M/C,The Artist,Jean Dujardin,1.0,0.2,0.42857142857142855,0.49417302895647586,0.33120556943488955
+19042,2012__actor-comedy,2012,actor-comedy,Actor – M/C,The Guard,Brendan Gleeson,0.0,0.2,0.07142857142857142,0.08611538807177298,0.12435378371812472
+19034,2012__actor-drama,2012,actor-drama,Actor – Drama,J. Edgar,Leonardo DiCaprio,0.0,0.2,0.06666666666666667,0.10923435980777094,0.08084009045873301
+19035,2012__actor-drama,2012,actor-drama,Actor – Drama,Moneyball,Brad Pitt,0.0,0.2,0.26666666666666666,0.20832557689642978,0.24603457555063446
+19036,2012__actor-drama,2012,actor-drama,Actor – Drama,Shame,Michael Fassbender,0.0,0.2,0.06666666666666667,0.1480792306500056,0.11264876370959778
+19033,2012__actor-drama,2012,actor-drama,Actor – Drama,The Descendants,George Clooney,1.0,0.2,0.3333333333333333,0.332054621477001,0.32978913291739315
+19037,2012__actor-drama,2012,actor-drama,Actor – Drama,The Ides of March,Ryan Gosling,0.0,0.2,0.26666666666666666,0.2023062111687928,0.23068743736364158
+19064,2012__actress-comedy,2012,actress-comedy,Actress – M/C,Bridesmaids,Kristen Wiig,0.0,0.2,0.2,0.23612648668299302,0.256868925940063
+19065,2012__actress-comedy,2012,actress-comedy,Actress – M/C,Carnage,Jodie Foster,0.0,0.2,0.2,0.14802469202633445,0.15816553617591836
+19066,2012__actress-comedy,2012,actress-comedy,Actress – M/C,Carnage,Kate Winslet,0.0,0.2,0.2,0.14711882721946826,0.15802644932103124
+19063,2012__actress-comedy,2012,actress-comedy,Actress – M/C,My Week with Marilyn,Michelle Williams,1.0,0.2,0.3,0.3207646194863056,0.3229353547951407
+19067,2012__actress-comedy,2012,actress-comedy,Actress – M/C,Young Adult,Charlize Theron,0.0,0.2,0.1,0.14796537458489875,0.10400373376784659
+19059,2012__actress-drama,2012,actress-drama,Actress – Drama,Albert Nobbs,Glenn Close,0.0,0.2,0.25,0.17581581464729515,0.21306339228022486
+19060,2012__actress-drama,2012,actress-drama,Actress – Drama,The Girl with the Dragon Tattoo,Rooney Mara,0.0,0.2,0.16666666666666666,0.18427620957470556,0.17318174839867756
+19061,2012__actress-drama,2012,actress-drama,Actress – Drama,The Help,Viola Davis,0.0,0.2,0.4166666666666667,0.3150784299794904,0.3209351369151862
+19058,2012__actress-drama,2012,actress-drama,Actress – Drama,The Iron Lady,Meryl Streep,1.0,0.2,0.08333333333333333,0.19801163764262847,0.14271180689831675
+19062,2012__actress-drama,2012,actress-drama,Actress – Drama,We Need to Talk About Kevin,Tilda Swinton,0.0,0.2,0.08333333333333333,0.12681790815588032,0.15010791550759456
+19088,2012__director,2012,director,Director,Hugo,Martin Scorsese,1.0,0.2,0.13636363636363635,0.18265967403037872,0.1085020589114565
+19089,2012__director,2012,director,Director,Midnight in Paris,Woody Allen,0.0,0.2,0.18181818181818182,0.17727342719791442,0.19791706962977554
+19090,2012__director,2012,director,Director,The Artist,Michel Hazanavicius,0.0,0.2,0.2727272727272727,0.24013692847587517,0.25247898405973246
+19091,2012__director,2012,director,Director,The Descendants,Alexander Payne,0.0,0.2,0.22727272727272727,0.22557635013693247,0.2420141735160014
+19092,2012__director,2012,director,Director,The Ides of March,George Clooney,0.0,0.2,0.18181818181818182,0.17435362015889924,0.19908771388303415
+19105,2012__picture-comedy,2012,picture-comedy,Picture – M/C,50/50,50/50,0.0,0.2,0.11764705882352941,0.06050195876496441,0.08264873762397378
+19106,2012__picture-comedy,2012,picture-comedy,Picture – M/C,Bridesmaids,Bridesmaids,0.0,0.2,0.11764705882352941,0.06050195876496441,0.08264873762397378
+19107,2012__picture-comedy,2012,picture-comedy,Picture – M/C,Midnight in Paris,Midnight in Paris,0.0,0.2,0.23529411764705882,0.3613320893560918,0.2536129593049687
+19108,2012__picture-comedy,2012,picture-comedy,Picture – M/C,My Week with Marilyn,My Week with Marilyn,0.0,0.2,0.17647058823529413,0.06726278962489442,0.10939491905351119
+19104,2012__picture-comedy,2012,picture-comedy,Picture – M/C,The Artist,The Artist,1.0,0.2,0.35294117647058826,0.450401203489085,0.4716946463935727
+19099,2012__picture-drama,2012,picture-drama,Picture – Drama,Hugo,Hugo,0.0,0.16666666666666666,0.13043478260869565,0.17748995735555262,0.13467242047218533
+19100,2012__picture-drama,2012,picture-drama,Picture – Drama,Moneyball,Moneyball,0.0,0.16666666666666666,0.17391304347826086,0.16639790116342465,0.15845887160087402
+19098,2012__picture-drama,2012,picture-drama,Picture – Drama,The Descendants,The Descendants,1.0,0.16666666666666666,0.21739130434782608,0.3222741321944523,0.2782001828034044
+19101,2012__picture-drama,2012,picture-drama,Picture – Drama,The Help,The Help,0.0,0.16666666666666666,0.21739130434782608,0.07410390916140633,0.18846657936696432
+19102,2012__picture-drama,2012,picture-drama,Picture – Drama,The Ides of March,The Ides of March,0.0,0.16666666666666666,0.17391304347826086,0.2169926147681147,0.16934013769317388
+19103,2012__picture-drama,2012,picture-drama,Picture – Drama,War Horse,War Horse,0.0,0.16666666666666666,0.08695652173913043,0.04274148535704941,0.07086180806339798
+19166,2013__actor-comedy,2013,actor-comedy,Actor – M/C,Bernie,Jack Black,0.0,0.2,0.07692307692307693,0.11278071620228149,0.0785546556471576
+19167,2013__actor-comedy,2013,actor-comedy,Actor – M/C,Hyde Park on Hudson,Bill Murray,0.0,0.2,0.07692307692307693,0.13530412951326257,0.07617883173033103
+19165,2013__actor-comedy,2013,actor-comedy,Actor – M/C,Les Misérables,Hugh Jackman,1.0,0.2,0.3076923076923077,0.2725011277720225,0.275731837607453
+19168,2013__actor-comedy,2013,actor-comedy,Actor – M/C,Salmon Fishing in the Yemen,Ewan McGregor,0.0,0.2,0.23076923076923078,0.21956095706940593,0.21128957979956914
+19169,2013__actor-comedy,2013,actor-comedy,Actor – M/C,Silver Linings Playbook,Bradley Cooper,0.0,0.2,0.3076923076923077,0.25985306944302744,0.35824509521548925
+19161,2013__actor-drama,2013,actor-drama,Actor – Drama,Arbitrage,Richard Gere,0.0,0.2,0.07142857142857142,0.09761462512906718,0.11991359016329739
+19162,2013__actor-drama,2013,actor-drama,Actor – Drama,Flight,Denzel Washington,0.0,0.2,0.07142857142857142,0.098443400933859,0.12402400593567146
+19160,2013__actor-drama,2013,actor-drama,Actor – Drama,Lincoln,Daniel Day-Lewis,1.0,0.2,0.5,0.5095882637270447,0.5005765130462769
+19163,2013__actor-drama,2013,actor-drama,Actor – Drama,The Master,Joaquin Phoenix,0.0,0.2,0.21428571428571427,0.2169830903363897,0.13910072717659988
+19164,2013__actor-drama,2013,actor-drama,Actor – Drama,The Sessions,John Hawkes,0.0,0.2,0.14285714285714285,0.07737061987363952,0.11638516367815434
+19191,2013__actress-comedy,2013,actress-comedy,Actress – M/C,Hope Springs,Meryl Streep,0.0,0.2,0.09090909090909091,0.20216160312792858,0.10515269363590178
+19192,2013__actress-comedy,2013,actress-comedy,Actress – M/C,Quartet,Maggie Smith,0.0,0.2,0.09090909090909091,0.1075676124332485,0.10320421418138534
+19193,2013__actress-comedy,2013,actress-comedy,Actress – M/C,Salmon Fishing in the Yemen,Emily Blunt,0.0,0.2,0.2727272727272727,0.20951443795396135,0.216351920313051
+19190,2013__actress-comedy,2013,actress-comedy,Actress – M/C,Silver Linings Playbook,Jennifer Lawrence,1.0,0.2,0.36363636363636365,0.26365729596943005,0.3666482191468054
+19194,2013__actress-comedy,2013,actress-comedy,Actress – M/C,The Best Exotic Marigold Hotel,Judi Dench,0.0,0.2,0.18181818181818182,0.2170990505154315,0.20864295272285652
+19186,2013__actress-drama,2013,actress-drama,Actress – Drama,Hitchcock,Helen Mirren,0.0,0.2,0.1111111111111111,0.1354308081096658,0.12385081159566275
+19187,2013__actress-drama,2013,actress-drama,Actress – Drama,Rust and Bone,Marion Cotillard,0.0,0.2,0.2222222222222222,0.2135149683352357,0.14281919412019695
+19188,2013__actress-drama,2013,actress-drama,Actress – Drama,The Deep Blue Sea,Rachel Weisz,0.0,0.2,0.1111111111111111,0.12053955166463003,0.12234549255760185
+19189,2013__actress-drama,2013,actress-drama,Actress – Drama,The Impossible,Naomi Watts,0.0,0.2,0.1111111111111111,0.09858317279273861,0.11807006670788044
+19185,2013__actress-drama,2013,actress-drama,Actress – Drama,Zero Dark Thirty,Jessica Chastain,1.0,0.2,0.4444444444444444,0.43193149909772993,0.49291443501865817
+19215,2013__director,2013,director,Director,Argo,Ben Affleck,1.0,0.2,0.20833333333333334,0.21016305561777807,0.17195210379108877
+19216,2013__director,2013,director,Director,Django Unchained,Quentin Tarantino,0.0,0.2,0.20833333333333334,0.10609323904237197,0.1466996373275475
+19217,2013__director,2013,director,Director,Life of Pi,Ang Lee,0.0,0.2,0.125,0.12404775983649916,0.07269902060150026
+19218,2013__director,2013,director,Director,Lincoln,Steven Spielberg,0.0,0.2,0.2916666666666667,0.40744577882797034,0.46476892240450274
+19219,2013__director,2013,director,Director,Zero Dark Thirty,Kathryn Bigelow,0.0,0.2,0.16666666666666666,0.15225016667538044,0.14388031587536065
+19230,2013__picture-comedy,2013,picture-comedy,Picture – M/C,Les Misérables,Les Misérables,1.0,0.2,0.2857142857142857,0.1409923815932651,0.29446196299573096
+19231,2013__picture-comedy,2013,picture-comedy,Picture – M/C,Moonrise Kingdom,Moonrise Kingdom,0.0,0.2,0.07142857142857142,0.062448482418528746,0.06653050954723105
+19232,2013__picture-comedy,2013,picture-comedy,Picture – M/C,Salmon Fishing in the Yemen,Salmon Fishing in the Yemen,0.0,0.2,0.21428571428571427,0.10709556493717372,0.12660505875433575
+19233,2013__picture-comedy,2013,picture-comedy,Picture – M/C,Silver Linings Playbook,Silver Linings Playbook,0.0,0.2,0.2857142857142857,0.5937947717903822,0.41941256004369765
+19234,2013__picture-comedy,2013,picture-comedy,Picture – M/C,The Best Exotic Marigold Hotel,The Best Exotic Marigold Hotel,0.0,0.2,0.14285714285714285,0.09566879926065021,0.09298990865900447
+19225,2013__picture-drama,2013,picture-drama,Picture – Drama,Argo,Argo,1.0,0.2,0.20833333333333334,0.22259966025287395,0.17075609966760716
+19226,2013__picture-drama,2013,picture-drama,Picture – Drama,Django Unchained,Django Unchained,0.0,0.2,0.20833333333333334,0.18763551433489048,0.15915156379051132
+19227,2013__picture-drama,2013,picture-drama,Picture – Drama,Life of Pi,Life of Pi,0.0,0.2,0.125,0.10544950539919863,0.06715183617879714
+19228,2013__picture-drama,2013,picture-drama,Picture – Drama,Lincoln,Lincoln,0.0,0.2,0.2916666666666667,0.32260034178882785,0.46396474565864604
+19229,2013__picture-drama,2013,picture-drama,Picture – Drama,Zero Dark Thirty,Zero Dark Thirty,0.0,0.2,0.16666666666666666,0.16171497822420922,0.13897575470443838
+19292,2014__actor-comedy,2014,actor-comedy,Actor – M/C,American Hustle,Christian Bale,0.0,0.2,0.35,0.2667619462577161,0.4044163411738296
+19293,2014__actor-comedy,2014,actor-comedy,Actor – M/C,Her,Joaquin Phoenix,0.0,0.2,0.15,0.12313992802673336,0.15312082921435693
+19294,2014__actor-comedy,2014,actor-comedy,Actor – M/C,Inside Llewyn Davis,Oscar Isaac,0.0,0.2,0.15,0.05936369176586152,0.13639346138114103
+19295,2014__actor-comedy,2014,actor-comedy,Actor – M/C,Nebraska,Bruce Dern,0.0,0.2,0.25,0.4601920648262627,0.22176562330422703
+19291,2014__actor-comedy,2014,actor-comedy,Actor – M/C,The Wolf of Wall Street,Leonardo DiCaprio,1.0,0.2,0.1,0.09054236912342636,0.0843037449264455
+19287,2014__actor-drama,2014,actor-drama,Actor – Drama,12 Years a Slave,Chiwetel Ejiofor,0.0,0.2,0.3888888888888889,0.4805615535954914,0.44956723751957894
+19288,2014__actor-drama,2014,actor-drama,Actor – Drama,All Is Lost,Robert Redford,0.0,0.2,0.1111111111111111,0.08297800204031472,0.09751848785710888
+19289,2014__actor-drama,2014,actor-drama,Actor – Drama,Captain Phillips,Tom Hanks,0.0,0.2,0.2222222222222222,0.2661255165007684,0.24156480423262622
+19286,2014__actor-drama,2014,actor-drama,Actor – Drama,Dallas Buyers Club,Matthew McConaughey,1.0,0.2,0.1111111111111111,0.06534301489704689,0.08787311300014412
+19290,2014__actor-drama,2014,actor-drama,Actor – Drama,Mandela: Long Walk to Freedom,Idris Elba,0.0,0.2,0.16666666666666666,0.10499191296637858,0.12347635739054182
+19316,2014__actress-comedy,2014,actress-comedy,Actress – M/C,American Hustle,Amy Adams,1.0,0.2,0.5833333333333334,0.5193511092594917,0.5042877713302925
+19317,2014__actress-comedy,2014,actress-comedy,Actress – M/C,August: Osage County,Meryl Streep,0.0,0.2,0.16666666666666666,0.197830886841165,0.1252613626050022
+19318,2014__actress-comedy,2014,actress-comedy,Actress – M/C,Before Midnight,Julie Delpy,0.0,0.2,0.08333333333333333,0.09427266796644779,0.12348362202156844
+19319,2014__actress-comedy,2014,actress-comedy,Actress – M/C,Enough Said,Julia Louis-Dreyfus,0.0,0.2,0.08333333333333333,0.09427266796644779,0.12348362202156844
+19320,2014__actress-comedy,2014,actress-comedy,Actress – M/C,Frances Ha,Greta Gerwig,0.0,0.2,0.08333333333333333,0.09427266796644779,0.12348362202156844
+19311,2014__actress-drama,2014,actress-drama,Actress – Drama,Blue Jasmine,Cate Blanchett,1.0,0.2,0.18181818181818182,0.1172489688213252,0.11247914630011793
+19312,2014__actress-drama,2014,actress-drama,Actress – Drama,Gravity,Sandra Bullock,0.0,0.2,0.36363636363636365,0.4716147362724586,0.47268566537058215
+19313,2014__actress-drama,2014,actress-drama,Actress – Drama,Labor Day,Kate Winslet,0.0,0.2,0.09090909090909091,0.10577103525835653,0.09370941224418829
+19314,2014__actress-drama,2014,actress-drama,Actress – Drama,Philomena,Judi Dench,0.0,0.2,0.2727272727272727,0.2225770335869409,0.23117357564596722
+19315,2014__actress-drama,2014,actress-drama,Actress – Drama,Saving Mr. Banks,Emma Thompson,0.0,0.2,0.09090909090909091,0.08278822606091868,0.0899522004391444
+19340,2014__director,2014,director,Director,12 Years a Slave,Steve McQueen,0.0,0.2,0.25925925925925924,0.3284922361510958,0.32860043245442494
+19341,2014__director,2014,director,Director,American Hustle,David O. Russell,0.0,0.2,0.25925925925925924,0.17990837765392798,0.2361038373956417
+19342,2014__director,2014,director,Director,Captain Phillips,Paul Greengrass,0.0,0.2,0.14814814814814814,0.11002647719503228,0.10915942828564244
+19339,2014__director,2014,director,Director,Gravity,Alfonso Cuarón,1.0,0.2,0.14814814814814814,0.13236164880189255,0.11506838924209485
+19343,2014__director,2014,director,Director,Nebraska,Alexander Payne,0.0,0.2,0.18518518518518517,0.24921126019805148,0.21106791262219612
+19354,2014__picture-comedy,2014,picture-comedy,Picture – M/C,American Hustle,American Hustle,1.0,0.2,0.35,0.4322366357488066,0.5051324170038946
+19355,2014__picture-comedy,2014,picture-comedy,Picture – M/C,Her,Her,0.0,0.2,0.15,0.1640032614121738,0.129456540059002
+19356,2014__picture-comedy,2014,picture-comedy,Picture – M/C,Inside Llewyn Davis,Inside Llewyn Davis,0.0,0.2,0.15,0.03250647031688849,0.08787234647357059
+19357,2014__picture-comedy,2014,picture-comedy,Picture – M/C,Nebraska,Nebraska,0.0,0.2,0.25,0.33543865196940154,0.2185682148887363
+19358,2014__picture-comedy,2014,picture-comedy,Picture – M/C,The Wolf of Wall Street,The Wolf of Wall Street,0.0,0.2,0.1,0.035814980552729574,0.05897048157479647
+19349,2014__picture-drama,2014,picture-drama,Picture – Drama,12 Years a Slave,12 Years a Slave,1.0,0.2,0.35,0.448707030758948,0.5316668565392962
+19350,2014__picture-drama,2014,picture-drama,Picture – Drama,Captain Phillips,Captain Phillips,0.0,0.2,0.2,0.18148415021940267,0.13754916463093123
+19351,2014__picture-drama,2014,picture-drama,Picture – Drama,Gravity,Gravity,0.0,0.2,0.2,0.2183250974387742,0.1505710622246827
+19352,2014__picture-drama,2014,picture-drama,Picture – Drama,Philomena,Philomena,0.0,0.2,0.15,0.12208126355720068,0.13077427010962703
+19353,2014__picture-drama,2014,picture-drama,Picture – Drama,Rush,Rush,0.0,0.2,0.1,0.02940245802567453,0.049438646495462826
+19416,2015__actor-comedy,2015,actor-comedy,Actor – M/C,Big Eyes,Christoph Waltz,0.0,0.2,0.17647058823529413,0.11632497028073453,0.12259944334728758
+19415,2015__actor-comedy,2015,actor-comedy,Actor – M/C,Birdman,Michael Keaton,1.0,0.2,0.4117647058823529,0.3369558981875368,0.3703596286092655
+19417,2015__actor-comedy,2015,actor-comedy,Actor – M/C,Inherent Vice,Joaquin Phoenix,0.0,0.2,0.058823529411764705,0.10599814196733974,0.08946265984274694
+19418,2015__actor-comedy,2015,actor-comedy,Actor – M/C,St. Vincent,Bill Murray,0.0,0.2,0.11764705882352941,0.15930176862575643,0.16999960111589257
+19419,2015__actor-comedy,2015,actor-comedy,Actor – M/C,The Grand Budapest Hotel,Ralph Fiennes,0.0,0.2,0.23529411764705882,0.2814192209386325,0.24757866708480752
+19411,2015__actor-drama,2015,actor-drama,Actor – Drama,Foxcatcher,Steve Carell,0.0,0.2,0.17647058823529413,0.13533734986530663,0.1716904165265175
+19412,2015__actor-drama,2015,actor-drama,Actor – Drama,Nightcrawler,Jake Gyllenhaal,0.0,0.2,0.058823529411764705,0.08587089739252789,0.07572097891010542
+19413,2015__actor-drama,2015,actor-drama,Actor – Drama,Selma,David Oyelowo,0.0,0.2,0.23529411764705882,0.2889102815308724,0.223524857805311
+19414,2015__actor-drama,2015,actor-drama,Actor – Drama,The Imitation Game,Benedict Cumberbatch,0.0,0.2,0.29411764705882354,0.29403532098565954,0.3352081325037308
+19410,2015__actor-drama,2015,actor-drama,Actor – Drama,The Theory of Everything,Eddie Redmayne,1.0,0.2,0.23529411764705882,0.19584615022563356,0.19385561425433542
+19441,2015__actress-comedy,2015,actress-comedy,Actress – M/C,Annie,Quvenzhané Wallis,0.0,0.2,0.2,0.1538364329034278,0.14165549197789773
+19440,2015__actress-comedy,2015,actress-comedy,Actress – M/C,Big Eyes,Amy Adams,1.0,0.2,0.3,0.20678826556772903,0.28352053383254844
+19442,2015__actress-comedy,2015,actress-comedy,Actress – M/C,Into the Woods,Emily Blunt,0.0,0.2,0.3,0.2999153054114144,0.3319693112754656
+19443,2015__actress-comedy,2015,actress-comedy,Actress – M/C,Maps to the Stars,Julianne Moore,0.0,0.2,0.1,0.19986512217687796,0.14478129766162873
+19444,2015__actress-comedy,2015,actress-comedy,Actress – M/C,The Hundred-Foot Journey,Helen Mirren,0.0,0.2,0.1,0.13959487394055065,0.09807336525245933
+19436,2015__actress-drama,2015,actress-drama,Actress – Drama,Cake,Jennifer Aniston,0.0,0.2,0.09090909090909091,0.11933575908949509,0.09815263977086676
+19437,2015__actress-drama,2015,actress-drama,Actress – Drama,Gone Girl,Rosamund Pike,0.0,0.2,0.36363636363636365,0.3634159628638274,0.4111109159518821
+19435,2015__actress-drama,2015,actress-drama,Actress – Drama,Still Alice,Julianne Moore,1.0,0.2,0.09090909090909091,0.12833210965046682,0.10740455623365515
+19438,2015__actress-drama,2015,actress-drama,Actress – Drama,The Theory of Everything,Felicity Jones,0.0,0.2,0.36363636363636365,0.24850150325108464,0.28304719253607735
+19439,2015__actress-drama,2015,actress-drama,Actress – Drama,Wild,Reese Witherspoon,0.0,0.2,0.09090909090909091,0.14041466514512624,0.10028469550751862
+19466,2015__director,2015,director,Director,Birdman,Alejandro González Iñárritu,0.0,0.2,0.2916666666666667,0.2369426294284407,0.34907297391196107
+19465,2015__director,2015,director,Director,Boyhood,Richard Linklater,1.0,0.2,0.20833333333333334,0.17217360497254253,0.16878275871562742
+19467,2015__director,2015,director,Director,Gone Girl,David Fincher,0.0,0.2,0.16666666666666666,0.29733022710027096,0.17261178969715177
+19468,2015__director,2015,director,Director,Selma,Ava DuVernay,0.0,0.2,0.16666666666666666,0.18828022642723075,0.15905785397402278
+19469,2015__director,2015,director,Director,The Grand Budapest Hotel,Wes Anderson,0.0,0.2,0.16666666666666666,0.10527331207151507,0.15047462370123701
+19481,2015__picture-comedy,2015,picture-comedy,Picture – M/C,Birdman,Birdman,0.0,0.2,0.4117647058823529,0.475864267780703,0.5395709010472283
+19482,2015__picture-comedy,2015,picture-comedy,Picture – M/C,Into the Woods,Into the Woods,0.0,0.2,0.17647058823529413,0.07593917960395861,0.09797844087169578
+19483,2015__picture-comedy,2015,picture-comedy,Picture – M/C,Pride,Pride,0.0,0.2,0.058823529411764705,0.06832009518586589,0.07279968498530227
+19484,2015__picture-comedy,2015,picture-comedy,Picture – M/C,St. Vincent,St. Vincent,0.0,0.2,0.11764705882352941,0.07202896624885724,0.08563911980176094
+19480,2015__picture-comedy,2015,picture-comedy,Picture – M/C,The Grand Budapest Hotel,The Grand Budapest Hotel,1.0,0.2,0.23529411764705882,0.30784749118061516,0.20401185329401272
+19475,2015__picture-drama,2015,picture-drama,Picture – Drama,Boyhood,Boyhood,1.0,0.2,0.23809523809523808,0.37488242675384975,0.2823038041468574
+19476,2015__picture-drama,2015,picture-drama,Picture – Drama,Foxcatcher,Foxcatcher,0.0,0.2,0.14285714285714285,0.03756745872969009,0.08481823574592609
+19477,2015__picture-drama,2015,picture-drama,Picture – Drama,Selma,Selma,0.0,0.2,0.19047619047619047,0.24746636913612025,0.20610632980022353
+19478,2015__picture-drama,2015,picture-drama,Picture – Drama,The Imitation Game,The Imitation Game,0.0,0.2,0.23809523809523808,0.2774357132239863,0.3030814550190609
+19479,2015__picture-drama,2015,picture-drama,Picture – Drama,The Theory of Everything,The Theory of Everything,0.0,0.2,0.19047619047619047,0.06264803215635353,0.12369017528793211
+19542,2016__actor-comedy,2016,actor-comedy,Actor – M/C,Danny Collins,Al Pacino,0.0,0.2,0.07692307692307693,0.12978627110443564,0.0852290698801925
+19543,2016__actor-comedy,2016,actor-comedy,Actor – M/C,Infinitely Polar Bear,Mark Ruffalo,0.0,0.2,0.07692307692307693,0.10622120911292485,0.08155045919218294
+19544,2016__actor-comedy,2016,actor-comedy,Actor – M/C,The Big Short,Christian Bale,0.0,0.2,0.3076923076923077,0.27365818731636643,0.31348322044124427
+19545,2016__actor-comedy,2016,actor-comedy,Actor – M/C,The Big Short,Steve Carell,0.0,0.2,0.3076923076923077,0.23467430964092284,0.30423773703519097
+19541,2016__actor-comedy,2016,actor-comedy,Actor – M/C,The Martian,Matt Damon,1.0,0.2,0.23076923076923078,0.2556600228253503,0.21549951345118937
+19537,2016__actor-drama,2016,actor-drama,Actor – Drama,Concussion,Will Smith,0.0,0.2,0.07142857142857142,0.10964690952017331,0.0799565253622774
+19538,2016__actor-drama,2016,actor-drama,Actor – Drama,Steve Jobs,Michael Fassbender,0.0,0.2,0.2857142857142857,0.216054271286454,0.29947189071308844
+19539,2016__actor-drama,2016,actor-drama,Actor – Drama,The Danish Girl,Eddie Redmayne,0.0,0.2,0.21428571428571427,0.12048006600441723,0.1406620579556415
+19536,2016__actor-drama,2016,actor-drama,Actor – Drama,The Revenant,Leonardo DiCaprio,1.0,0.2,0.2857142857142857,0.43679020472910357,0.3649986706036223
+19540,2016__actor-drama,2016,actor-drama,Actor – Drama,Trumbo,Bryan Cranston,0.0,0.2,0.14285714285714285,0.11702854845985185,0.11491085536537037
+19567,2016__actress-comedy,2016,actress-comedy,Actress – M/C,Grandma,Lily Tomlin,0.0,0.2,0.125,0.15105787281846442,0.09767574891020317
+19566,2016__actress-comedy,2016,actress-comedy,Actress – M/C,Joy,Jennifer Lawrence,1.0,0.2,0.25,0.24967884860544864,0.26631292005394297
+19568,2016__actress-comedy,2016,actress-comedy,Actress – M/C,Spy,Melissa McCarthy,0.0,0.2,0.25,0.23638720274571193,0.2663460904821149
+19569,2016__actress-comedy,2016,actress-comedy,Actress – M/C,The Lady in the Van,Maggie Smith,0.0,0.2,0.125,0.12648887308466306,0.10331915007162418
+19570,2016__actress-comedy,2016,actress-comedy,Actress – M/C,Trainwreck,Amy Schumer,0.0,0.2,0.25,0.23638720274571193,0.2663460904821149
+19562,2016__actress-drama,2016,actress-drama,Actress – Drama,Brooklyn,Saoirse Ronan,0.0,0.2,0.058823529411764705,0.08160772608503478,0.07494965152017673
+19563,2016__actress-drama,2016,actress-drama,Actress – Drama,Carol,Cate Blanchett,0.0,0.2,0.29411764705882354,0.2771860835193344,0.3310140790241059
+19564,2016__actress-drama,2016,actress-drama,Actress – Drama,Carol,Rooney Mara,0.0,0.2,0.29411764705882354,0.4155010970978662,0.32473309590775973
+19561,2016__actress-drama,2016,actress-drama,Actress – Drama,Room,Brie Larson,1.0,0.2,0.17647058823529413,0.1572978503551801,0.16660893033830693
+19565,2016__actress-drama,2016,actress-drama,Actress – Drama,The Danish Girl,Alicia Vikander,0.0,0.2,0.17647058823529413,0.06840724294258455,0.10269424320965072
+19592,2016__director,2016,director,Director,Carol,Todd Haynes,0.0,0.2,0.29411764705882354,0.2617105962060798,0.4166219880978757
+19593,2016__director,2016,director,Director,Mad Max: Fury Road,George Miller,0.0,0.2,0.11764705882352941,0.14506791501596875,0.08699040160064248
+19594,2016__director,2016,director,Director,Spotlight,Tom McCarthy,0.0,0.2,0.17647058823529413,0.16843927651577348,0.146777634314357
+19595,2016__director,2016,director,Director,The Martian,Ridley Scott,0.0,0.2,0.17647058823529413,0.17694750138369694,0.14213835044760495
+19591,2016__director,2016,director,Director,The Revenant,Alejandro González Iñárritu,1.0,0.2,0.23529411764705882,0.24783471087848113,0.20747162553951984
+19607,2016__picture-comedy,2016,picture-comedy,Picture – M/C,Joy,Joy,0.0,0.2,0.15384615384615385,0.08252076693118124,0.11207268892322919
+19608,2016__picture-comedy,2016,picture-comedy,Picture – M/C,Spy,Spy,0.0,0.2,0.15384615384615385,0.08252076693118124,0.11207268892322919
+19609,2016__picture-comedy,2016,picture-comedy,Picture – M/C,The Big Short,The Big Short,0.0,0.2,0.3076923076923077,0.39076705653170984,0.4099207285151994
+19606,2016__picture-comedy,2016,picture-comedy,Picture – M/C,The Martian,The Martian,1.0,0.2,0.23076923076923078,0.36167064267474647,0.2538612047151129
+19610,2016__picture-comedy,2016,picture-comedy,Picture – M/C,Trainwreck,Trainwreck,0.0,0.2,0.15384615384615385,0.08252076693118124,0.11207268892322919
+19602,2016__picture-drama,2016,picture-drama,Picture – Drama,Carol,Carol,0.0,0.2,0.29411764705882354,0.254246068411374,0.4214033561184208
+19603,2016__picture-drama,2016,picture-drama,Picture – Drama,Mad Max: Fury Road,Mad Max: Fury Road,0.0,0.2,0.11764705882352941,0.1409302778722895,0.08376895532096662
+19604,2016__picture-drama,2016,picture-drama,Picture – Drama,Room,Room,0.0,0.2,0.17647058823529413,0.14198146291750524,0.13713071983726516
+19605,2016__picture-drama,2016,picture-drama,Picture – Drama,Spotlight,Spotlight,0.0,0.2,0.17647058823529413,0.23610212664809271,0.1538963275622063
+19601,2016__picture-drama,2016,picture-drama,Picture – Drama,The Revenant,The Revenant,1.0,0.2,0.23529411764705882,0.2267400641507384,0.20380064116114122
+19669,2017__actor-comedy,2017,actor-comedy,Actor – M/C,Deadpool,Ryan Reynolds,0.0,0.2,0.13333333333333333,0.1435719355880134,0.173653122259742
+19670,2017__actor-comedy,2017,actor-comedy,Actor – M/C,Florence Foster Jenkins,Hugh Grant,0.0,0.2,0.26666666666666666,0.14978448544765513,0.20976832664992442
+19668,2017__actor-comedy,2017,actor-comedy,Actor – M/C,La La Land,Ryan Gosling,1.0,0.2,0.4666666666666667,0.5431419745518525,0.37709928880684856
+19671,2017__actor-comedy,2017,actor-comedy,Actor – M/C,The Lobster,Colin Farrell,0.0,0.2,0.06666666666666667,0.07111303398221644,0.12173598347260083
+19672,2017__actor-comedy,2017,actor-comedy,Actor – M/C,War Dogs,Jonah Hill,0.0,0.2,0.06666666666666667,0.09238857043026243,0.11774327881088412
+19664,2017__actor-drama,2017,actor-drama,Actor – Drama,Captain Fantastic,Viggo Mortensen,0.0,0.2,0.07692307692307693,0.1059348767134919,0.10797190930109471
+19665,2017__actor-drama,2017,actor-drama,Actor – Drama,Fences,Denzel Washington,0.0,0.2,0.15384615384615385,0.11374654789158324,0.12209470793103158
+19666,2017__actor-drama,2017,actor-drama,Actor – Drama,Hacksaw Ridge,Andrew Garfield,0.0,0.2,0.23076923076923078,0.2582493404443683,0.28688827387882126
+19667,2017__actor-drama,2017,actor-drama,Actor – Drama,Loving,Joel Edgerton,0.0,0.2,0.15384615384615385,0.07284802719568913,0.11746351339545502
+19663,2017__actor-drama,2017,actor-drama,Actor – Drama,Manchester by the Sea,Casey Affleck,1.0,0.2,0.38461538461538464,0.4492212077548673,0.3655815954935974
+19694,2017__actress-comedy,2017,actress-comedy,Actress – M/C,20th Century Women,Annette Bening,0.0,0.2,0.13333333333333333,0.1277915231515062,0.19030187584340644
+19695,2017__actress-comedy,2017,actress-comedy,Actress – M/C,Florence Foster Jenkins,Meryl Streep,0.0,0.2,0.26666666666666666,0.22437165176189106,0.21103612866982394
+19693,2017__actress-comedy,2017,actress-comedy,Actress – M/C,La La Land,Emma Stone,1.0,0.2,0.4666666666666667,0.5285924924520116,0.37786152637353093
+19696,2017__actress-comedy,2017,actress-comedy,Actress – M/C,Rules Don't Apply,Lily Collins,0.0,0.2,0.06666666666666667,0.05962216631729554,0.11040023455661933
+19697,2017__actress-comedy,2017,actress-comedy,Actress – M/C,The Edge of Seventeen,Hailee Steinfeld,0.0,0.2,0.06666666666666667,0.05962216631729554,0.11040023455661933
+19689,2017__actress-drama,2017,actress-drama,Actress – Drama,Arrival,Amy Adams,0.0,0.2,0.25,0.22596724175102514,0.28494229172498226
+19688,2017__actress-drama,2017,actress-drama,Actress – Drama,Elle,Isabelle Huppert,1.0,0.2,0.25,0.28772570691842225,0.2639138344412154
+19690,2017__actress-drama,2017,actress-drama,Actress – Drama,Jackie,Natalie Portman,0.0,0.2,0.125,0.14640269833224284,0.11683889144154024
+19691,2017__actress-drama,2017,actress-drama,Actress – Drama,Loving,Ruth Negga,0.0,0.2,0.25,0.15846965140723118,0.24082871358732882
+19692,2017__actress-drama,2017,actress-drama,Actress – Drama,Miss Sloane,Jessica Chastain,0.0,0.2,0.125,0.1814347015910786,0.09347626880493334
+19720,2017__director,2017,director,Director,Hacksaw Ridge,Mel Gibson,0.0,0.2,0.125,0.16946681953088624,0.11544739534356988
+19719,2017__director,2017,director,Director,La La Land,Damien Chazelle,1.0,0.2,0.2916666666666667,0.2875695260727834,0.3305639362544465
+19721,2017__director,2017,director,Director,Manchester by the Sea,Kenneth Lonergan,0.0,0.2,0.20833333333333334,0.19980506074990245,0.20287870263708377
+19722,2017__director,2017,director,Director,Moonlight,Barry Jenkins,0.0,0.2,0.25,0.25123617028184797,0.23077754379808266
+19723,2017__director,2017,director,Director,Nocturnal Animals,Tom Ford,0.0,0.2,0.125,0.09192242336457987,0.1203324219668172
+19735,2017__picture-comedy,2017,picture-comedy,Picture – M/C,20th Century Women,20th Century Women,0.0,0.2,0.125,0.08034815972328423,0.097444574848497
+19736,2017__picture-comedy,2017,picture-comedy,Picture – M/C,Deadpool,Deadpool,0.0,0.2,0.125,0.08034815972328423,0.097444574848497
+19737,2017__picture-comedy,2017,picture-comedy,Picture – M/C,Florence Foster Jenkins,Florence Foster Jenkins,0.0,0.2,0.25,0.0866740114622988,0.16070159603583611
+19734,2017__picture-comedy,2017,picture-comedy,Picture – M/C,La La Land,La La Land,1.0,0.2,0.4375,0.6776317749029821,0.5531435176921302
+19738,2017__picture-comedy,2017,picture-comedy,Picture – M/C,Sing Street,Sing Street,0.0,0.2,0.0625,0.07499789418815071,0.0912657365750397
+19730,2017__picture-drama,2017,picture-drama,Picture – Drama,Hacksaw Ridge,Hacksaw Ridge,0.0,0.2,0.14285714285714285,0.14427636989270318,0.12232502018776593
+19731,2017__picture-drama,2017,picture-drama,Picture – Drama,Hell or High Water,Hell or High Water,0.0,0.2,0.14285714285714285,0.11518383846228605,0.11729987795907522
+19732,2017__picture-drama,2017,picture-drama,Picture – Drama,Lion,Lion,0.0,0.2,0.19047619047619047,0.047575158603069365,0.10702698115514109
+19733,2017__picture-drama,2017,picture-drama,Picture – Drama,Manchester by the Sea,Manchester by the Sea,0.0,0.2,0.23809523809523808,0.28803870978349844,0.23774334812445333
+19729,2017__picture-drama,2017,picture-drama,Picture – Drama,Moonlight,Moonlight,1.0,0.2,0.2857142857142857,0.40492592325844307,0.4156047725735645
+19796,2018__actor-comedy,2018,actor-comedy,Actor – M/C,Baby Driver,Ansel Elgort,0.0,0.2,0.1,0.07374452753040181,0.0796758950856202
+19797,2018__actor-comedy,2018,actor-comedy,Actor – M/C,Battle of the Sexes,Steve Carell,0.0,0.2,0.2,0.11322012455969113,0.13149809687878095
+19798,2018__actor-comedy,2018,actor-comedy,Actor – M/C,Get Out,Daniel Kaluuya,0.0,0.2,0.2,0.17994252740564512,0.22722665034073267
+19795,2018__actor-comedy,2018,actor-comedy,Actor – M/C,The Disaster Artist,James Franco,1.0,0.2,0.2,0.19378666796200034,0.2311356716264921
+19799,2018__actor-comedy,2018,actor-comedy,Actor – M/C,The Greatest Showman,Hugh Jackman,0.0,0.2,0.3,0.4393061525422615,0.3304636860683741
+19791,2018__actor-drama,2018,actor-drama,Actor – Drama,Call Me by Your Name,Timothée Chalamet,0.0,0.2,0.23076923076923078,0.14046788989723874,0.19955257410866914
+19790,2018__actor-drama,2018,actor-drama,Actor – Drama,Darkest Hour,Gary Oldman,1.0,0.2,0.07692307692307693,0.07645765221502124,0.10103076897093033
+19792,2018__actor-drama,2018,actor-drama,Actor – Drama,Phantom Thread,Daniel Day-Lewis,0.0,0.2,0.15384615384615385,0.14852357591431417,0.11964118245676138
+19793,2018__actor-drama,2018,actor-drama,Actor – Drama,"Roman J. Israel, Esq.",Denzel Washington,0.0,0.2,0.07692307692307693,0.08969860562499682,0.10458189708667325
+19794,2018__actor-drama,2018,actor-drama,Actor – Drama,The Post,Tom Hanks,0.0,0.2,0.46153846153846156,0.5448522763484289,0.47519357737696577
+19821,2018__actress-comedy,2018,actress-comedy,Actress – M/C,Battle of the Sexes,Emma Stone,0.0,0.2,0.18181818181818182,0.15117059410881342,0.13424742630496206
+19822,2018__actress-comedy,2018,actress-comedy,Actress – M/C,"I, Tonya",Margot Robbie,0.0,0.2,0.2727272727272727,0.24321987803777362,0.23588165084044077
+19820,2018__actress-comedy,2018,actress-comedy,Actress – M/C,Lady Bird,Saoirse Ronan,1.0,0.2,0.36363636363636365,0.3652702881872543,0.39835212815330967
+19823,2018__actress-comedy,2018,actress-comedy,Actress – M/C,The Leisure Seeker,Helen Mirren,0.0,0.2,0.09090909090909091,0.10845856423263267,0.11675296432877327
+19824,2018__actress-comedy,2018,actress-comedy,Actress – M/C,Victoria and Abdul,Judi Dench,0.0,0.2,0.09090909090909091,0.13188067543352577,0.11476583037251437
+19816,2018__actress-drama,2018,actress-drama,Actress – Drama,All the Money in the World,Michelle Williams,0.0,0.2,0.125,0.060722552577759166,0.09801616710462703
+19817,2018__actress-drama,2018,actress-drama,Actress – Drama,Molly's Game,Jessica Chastain,0.0,0.2,0.08333333333333333,0.04315920273423761,0.06966590180220292
+19818,2018__actress-drama,2018,actress-drama,Actress – Drama,The Post,Meryl Streep,0.0,0.2,0.25,0.47635222265218435,0.23004328518783912
+19819,2018__actress-drama,2018,actress-drama,Actress – Drama,The Shape of Water,Sally Hawkins,0.0,0.2,0.2916666666666667,0.1852917611031977,0.3837609647440721
+19815,2018__actress-drama,2018,actress-drama,Actress – Drama,"Three Billboards Outside Ebbing, Missouri",Frances McDormand,1.0,0.2,0.25,0.23447426093262114,0.21851368116125888
+19846,2018__director,2018,director,Director,All the Money in the World,Ridley Scott,0.0,0.2,0.12,0.1190340028152731,0.10744057309973513
+19847,2018__director,2018,director,Director,Dunkirk,Christopher Nolan,0.0,0.2,0.12,0.18781462561077897,0.1001412831531141
+19848,2018__director,2018,director,Director,The Post,Steven Spielberg,0.0,0.2,0.24,0.38507743312575543,0.2824739113876481
+19845,2018__director,2018,director,Director,The Shape of Water,Guillermo del Toro,1.0,0.2,0.28,0.1571460614389375,0.269815718157556
+19849,2018__director,2018,director,Director,"Three Billboards Outside Ebbing, Missouri",Martin McDonagh,0.0,0.2,0.24,0.15092787700925495,0.24012851420194667
+19861,2018__picture-comedy,2018,picture-comedy,Picture – M/C,Get Out,Get Out,0.0,0.2,0.14285714285714285,0.06932165572621078,0.09323197867735697
+19862,2018__picture-comedy,2018,picture-comedy,Picture – M/C,"I, Tonya","I, Tonya",0.0,0.2,0.21428571428571427,0.09530276228537646,0.16016988825779577
+19860,2018__picture-comedy,2018,picture-comedy,Picture – M/C,Lady Bird,Lady Bird,1.0,0.2,0.2857142857142857,0.6482240493600303,0.4774622209029099
+19863,2018__picture-comedy,2018,picture-comedy,Picture – M/C,The Disaster Artist,The Disaster Artist,0.0,0.2,0.14285714285714285,0.06932165572621078,0.09323197867735697
+19864,2018__picture-comedy,2018,picture-comedy,Picture – M/C,The Greatest Showman,The Greatest Showman,0.0,0.2,0.21428571428571427,0.1178298769021716,0.17590393348458033
+19856,2018__picture-drama,2018,picture-drama,Picture – Drama,Call Me by Your Name,Call Me by Your Name,0.0,0.2,0.12,0.018068873582912266,0.06368736054425823
+19857,2018__picture-drama,2018,picture-drama,Picture – Drama,Dunkirk,Dunkirk,0.0,0.2,0.12,0.14111273862403034,0.08110349265030359
+19858,2018__picture-drama,2018,picture-drama,Picture – Drama,The Post,The Post,0.0,0.2,0.24,0.3097376668204936,0.26209764755133
+19859,2018__picture-drama,2018,picture-drama,Picture – Drama,The Shape of Water,The Shape of Water,0.0,0.2,0.28,0.2659802828148706,0.3480223908905532
+19855,2018__picture-drama,2018,picture-drama,Picture – Drama,"Three Billboards Outside Ebbing, Missouri","Three Billboards Outside Ebbing, Missouri",1.0,0.2,0.24,0.26510043815769313,0.24508910836355485
+19922,2019__actor-comedy,2019,actor-comedy,Actor – M/C,Green Book,Viggo Mortensen,0.0,0.2,0.29411764705882354,0.38454011831169055,0.27467259667134164
+19923,2019__actor-comedy,2019,actor-comedy,Actor – M/C,Mary Poppins Returns,Lin-Manuel Miranda,0.0,0.2,0.23529411764705882,0.13007658948629416,0.19329738764082938
+19924,2019__actor-comedy,2019,actor-comedy,Actor – M/C,Stan and Ollie,John C. Reilly,0.0,0.2,0.058823529411764705,0.07694890428662825,0.07549186665048901
+19925,2019__actor-comedy,2019,actor-comedy,Actor – M/C,The Old Man & the Gun,Robert Redford,0.0,0.2,0.058823529411764705,0.049020771282067194,0.07797947280521446
+19921,2019__actor-comedy,2019,actor-comedy,Actor – M/C,Vice,Christian Bale,1.0,0.2,0.35294117647058826,0.3594136166333199,0.3785586762321255
+19917,2019__actor-drama,2019,actor-drama,Actor – Drama,A Star Is Born,Bradley Cooper,0.0,0.2,0.35714285714285715,0.36243610473144977,0.34280474008096146
+19918,2019__actor-drama,2019,actor-drama,Actor – Drama,At Eternity's Gate,Willem Dafoe,0.0,0.2,0.07142857142857142,0.19621030577548657,0.07525689084048603
+19919,2019__actor-drama,2019,actor-drama,Actor – Drama,BlacKkKlansman,John David Washington,0.0,0.2,0.2857142857142857,0.15529801953600675,0.31509114149065237
+19916,2019__actor-drama,2019,actor-drama,Actor – Drama,Bohemian Rhapsody,Rami Malek,1.0,0.2,0.14285714285714285,0.1698167941060778,0.1574642625970585
+19920,2019__actor-drama,2019,actor-drama,Actor – Drama,Boy Erased,Lucas Hedges,0.0,0.2,0.14285714285714285,0.116238775850979,0.10938296499084159
+19947,2019__actress-comedy,2019,actress-comedy,Actress – M/C,Crazy Rich Asians,Constance Wu,0.0,0.2,0.15384615384615385,0.17744600444502262,0.16174202535617907
+19948,2019__actress-comedy,2019,actress-comedy,Actress – M/C,Eighth Grade,Elsie Fisher,0.0,0.2,0.07692307692307693,0.0963186382926268,0.09789091327987216
+19949,2019__actress-comedy,2019,actress-comedy,Actress – M/C,Mary Poppins Returns,Emily Blunt,0.0,0.2,0.3076923076923077,0.3479348520357775,0.26113899403236845
+19946,2019__actress-comedy,2019,actress-comedy,Actress – M/C,The Favourite,Olivia Colman,1.0,0.2,0.38461538461538464,0.27948117519258925,0.3848623878252552
+19950,2019__actress-comedy,2019,actress-comedy,Actress – M/C,Tully,Charlize Theron,0.0,0.2,0.07692307692307693,0.0988193300339839,0.09436567950632496
+19942,2019__actress-drama,2019,actress-drama,Actress – Drama,A Private War,Rosamund Pike,0.0,0.2,0.18181818181818182,0.17229355744881414,0.14719633538148014
+19943,2019__actress-drama,2019,actress-drama,Actress – Drama,A Star Is Born,Lady Gaga,0.0,0.2,0.45454545454545453,0.33432957970016186,0.44603142429766324
+19944,2019__actress-drama,2019,actress-drama,Actress – Drama,Can You Ever Forgive Me?,Melissa McCarthy,0.0,0.2,0.18181818181818182,0.1401428431982208,0.13346614508785556
+19945,2019__actress-drama,2019,actress-drama,Actress – Drama,Destroyer,Nicole Kidman,0.0,0.2,0.09090909090909091,0.14670094743128903,0.1293064886943876
+19941,2019__actress-drama,2019,actress-drama,Actress – Drama,The Wife,Glenn Close,1.0,0.2,0.09090909090909091,0.2065330722215141,0.14399960653861346
+19972,2019__director,2019,director,Director,A Star Is Born,Bradley Cooper,0.0,0.2,0.21739130434782608,0.20570589069716397,0.22984930508299398
+19973,2019__director,2019,director,Director,BlacKkKlansman,Spike Lee,0.0,0.2,0.17391304347826086,0.08443502664335686,0.17054695143750956
+19974,2019__director,2019,director,Director,Green Book,Peter Farrelly,0.0,0.2,0.21739130434782608,0.19705533197742384,0.23237921893037378
+19971,2019__director,2019,director,Director,Roma,Alfonso Cuarón,1.0,0.2,0.13043478260869565,0.2373210835429599,0.11397013275262818
+19975,2019__director,2019,director,Director,Vice,Adam McKay,0.0,0.2,0.2608695652173913,0.27548266713909536,0.25325439179649445
+19987,2019__picture-comedy,2019,picture-comedy,Picture – M/C,Crazy Rich Asians,Crazy Rich Asians,0.0,0.2,0.09090909090909091,0.020906565268901195,0.062373978764816575
+19986,2019__picture-comedy,2019,picture-comedy,Picture – M/C,Green Book,Green Book,1.0,0.2,0.22727272727272727,0.3828433271895882,0.26697766602451
+19988,2019__picture-comedy,2019,picture-comedy,Picture – M/C,Mary Poppins Returns,Mary Poppins Returns,0.0,0.2,0.18181818181818182,0.034572756497379446,0.11239083368800118
+19989,2019__picture-comedy,2019,picture-comedy,Picture – M/C,The Favourite,The Favourite,0.0,0.2,0.22727272727272727,0.09175179156278779,0.22875645045170542
+19990,2019__picture-comedy,2019,picture-comedy,Picture – M/C,Vice,Vice,0.0,0.2,0.2727272727272727,0.46992555948134346,0.32950107107096693
+19982,2019__picture-drama,2019,picture-drama,Picture – Drama,A Star Is Born,A Star Is Born,0.0,0.2,0.29411764705882354,0.5323463284587465,0.4912944298203925
+19983,2019__picture-drama,2019,picture-drama,Picture – Drama,BlacKkKlansman,BlacKkKlansman,0.0,0.2,0.23529411764705882,0.1734946744283571,0.2398662826240607
+19984,2019__picture-drama,2019,picture-drama,Picture – Drama,Black Panther,Black Panther,0.0,0.2,0.17647058823529413,0.0576018709484766,0.08535556755423283
+19981,2019__picture-drama,2019,picture-drama,Picture – Drama,Bohemian Rhapsody,Bohemian Rhapsody,1.0,0.2,0.11764705882352941,0.03107249493908519,0.05440144703957956
+19985,2019__picture-drama,2019,picture-drama,Picture – Drama,If Beale Street Could Talk,If Beale Street Could Talk,0.0,0.2,0.17647058823529413,0.20548463122533453,0.12908227296173427
+20049,2020__actor-comedy,2020,actor-comedy,Actor – M/C,Dolemite Is My Name,Eddie Murphy,0.0,0.2,0.13333333333333333,0.12878058745011084,0.13937293600563647
+20050,2020__actor-comedy,2020,actor-comedy,Actor – M/C,Jojo Rabbit,Roman Griffin Davis,0.0,0.2,0.13333333333333333,0.11116745045021906,0.1351312849032199
+20051,2020__actor-comedy,2020,actor-comedy,Actor – M/C,Knives Out,Daniel Craig,0.0,0.2,0.2,0.12812722181495334,0.152502236082446
+20052,2020__actor-comedy,2020,actor-comedy,Actor – M/C,Once Upon a Time in Hollywood,Leonardo DiCaprio,0.0,0.2,0.3333333333333333,0.4790998347468264,0.40391976107513844
+20048,2020__actor-comedy,2020,actor-comedy,Actor – M/C,Rocketman,Taron Egerton,1.0,0.2,0.2,0.15282490553789027,0.16907378193355915
+20044,2020__actor-drama,2020,actor-drama,Actor – Drama,Ford v Ferrari,Christian Bale,0.0,0.2,0.058823529411764705,0.07924008362735104,0.07985309358761072
+20043,2020__actor-drama,2020,actor-drama,Actor – Drama,Joker,Joaquin Phoenix,1.0,0.2,0.23529411764705882,0.2237835829046508,0.24706628743006367
+20045,2020__actor-drama,2020,actor-drama,Actor – Drama,Marriage Story,Adam Driver,0.0,0.2,0.35294117647058826,0.1781119673252901,0.32297918412639964
+20046,2020__actor-drama,2020,actor-drama,Actor – Drama,Pain and Glory,Antonio Banderas,0.0,0.2,0.11764705882352941,0.3520173726954628,0.14062730879484547
+20047,2020__actor-drama,2020,actor-drama,Actor – Drama,The Two Popes,Jonathan Pryce,0.0,0.2,0.23529411764705882,0.1668469934472451,0.20947412606108043
+20074,2020__actress-comedy,2020,actress-comedy,Actress – M/C,Booksmart,Beanie Feldstein,0.0,0.2,0.125,0.1179653394857692,0.13912448011170128
+20075,2020__actress-comedy,2020,actress-comedy,Actress – M/C,Knives Out,Ana de Armas,0.0,0.2,0.375,0.2820035592347365,0.3485702300677014
+20076,2020__actress-comedy,2020,actress-comedy,Actress – M/C,Late Night,Emma Thompson,0.0,0.2,0.125,0.11699003596275534,0.13345007073322293
+20073,2020__actress-comedy,2020,actress-comedy,Actress – M/C,The Farewell,Awkwafina,1.0,0.2,0.25,0.32090226573320446,0.2368026740762774
+20077,2020__actress-comedy,2020,actress-comedy,Actress – M/C,"Where'd You Go, Bernadette",Cate Blanchett,0.0,0.2,0.125,0.1621387995835344,0.14205254501109707
+20069,2020__actress-drama,2020,actress-drama,Actress – Drama,Bombshell,Charlize Theron,0.0,0.2,0.15384615384615385,0.14597430016440127,0.1286639908777143
+20070,2020__actress-drama,2020,actress-drama,Actress – Drama,Harriet,Cynthia Erivo,0.0,0.2,0.15384615384615385,0.10903699575298789,0.14528465604626592
+20068,2020__actress-drama,2020,actress-drama,Actress – Drama,Judy,Renée Zellweger,1.0,0.2,0.07692307692307693,0.13293611424567317,0.127933169819063
+20071,2020__actress-drama,2020,actress-drama,Actress – Drama,Little Women,Saoirse Ronan,0.0,0.2,0.15384615384615385,0.19308642826924263,0.14405987093370673
+20072,2020__actress-drama,2020,actress-drama,Actress – Drama,Marriage Story,Scarlett Johansson,0.0,0.2,0.46153846153846156,0.418966161567695,0.4540583123232501
+20098,2020__director,2020,director,Director,1917,Sam Mendes,1.0,0.2,0.15,0.11570008324989435,0.13334429424108699
+20099,2020__director,2020,director,Director,Joker,Todd Phillips,0.0,0.2,0.2,0.1368363661602605,0.1850403043653377
+20100,2020__director,2020,director,Director,Once Upon a Time in Hollywood,Quentin Tarantino,0.0,0.2,0.25,0.17969467529896183,0.23814727479226608
+20101,2020__director,2020,director,Director,Parasite,Bong Joon-ho,0.0,0.2,0.15,0.20123322164478472,0.15404972866341443
+20102,2020__director,2020,director,Director,The Irishman,Martin Scorsese,0.0,0.2,0.25,0.3665356536460986,0.2894183979378948
+20114,2020__picture-comedy,2020,picture-comedy,Picture – M/C,Dolemite Is My Name,Dolemite Is My Name,0.0,0.2,0.13333333333333333,0.07065139696699228,0.09860861847078854
+20115,2020__picture-comedy,2020,picture-comedy,Picture – M/C,Jojo Rabbit,Jojo Rabbit,0.0,0.2,0.13333333333333333,0.07065139696699228,0.09860861847078854
+20116,2020__picture-comedy,2020,picture-comedy,Picture – M/C,Knives Out,Knives Out,0.0,0.2,0.2,0.08143001547723547,0.11879391732678043
+20113,2020__picture-comedy,2020,picture-comedy,Picture – M/C,Once Upon a Time in Hollywood,Once Upon a Time in Hollywood,1.0,0.2,0.3333333333333333,0.6801408013096122,0.5569342516215539
+20117,2020__picture-comedy,2020,picture-comedy,Picture – M/C,Rocketman,Rocketman,0.0,0.2,0.2,0.09712638927916789,0.12705459411008865
+20108,2020__picture-drama,2020,picture-drama,Picture – Drama,1917,1917,1.0,0.2,0.13636363636363635,0.163946744276206,0.11471849674194995
+20109,2020__picture-drama,2020,picture-drama,Picture – Drama,Joker,Joker,0.0,0.2,0.18181818181818182,0.16745557594968447,0.18844501870464814
+20110,2020__picture-drama,2020,picture-drama,Picture – Drama,Marriage Story,Marriage Story,0.0,0.2,0.2727272727272727,0.1944176595615693,0.2695021955250428
+20111,2020__picture-drama,2020,picture-drama,Picture – Drama,The Irishman,The Irishman,0.0,0.2,0.22727272727272727,0.33320518848906994,0.26419441237706615
+20112,2020__picture-drama,2020,picture-drama,Picture – Drama,The Two Popes,The Two Popes,0.0,0.2,0.18181818181818182,0.14097483172347022,0.16313987665129293
+20175,2021__actor-comedy,2021,actor-comedy,Actor – M/C,Borat Subsequent Moviefilm,Sacha Baron Cohen,1.0,0.2,0.3,0.2564099503105517,0.2587994962154115
+20176,2021__actor-comedy,2021,actor-comedy,Actor – M/C,Hamilton,Lin-Manuel Miranda,0.0,0.2,0.2,0.2201497846125392,0.21991754403795274
+20177,2021__actor-comedy,2021,actor-comedy,Actor – M/C,Palm Springs,Andy Samberg,0.0,0.2,0.2,0.2125006541025551,0.216241463693737
+20178,2021__actor-comedy,2021,actor-comedy,Actor – M/C,The Personal History of David Copperfield,Dev Patel,0.0,0.2,0.1,0.09843895687179892,0.08880003235916173
+20179,2021__actor-comedy,2021,actor-comedy,Actor – M/C,The Prom,James Corden,0.0,0.2,0.2,0.2125006541025551,0.216241463693737
+20170,2021__actor-drama,2021,actor-drama,Actor – Drama,Ma Rainey's Black Bottom,Chadwick Boseman,1.0,0.2,0.13333333333333333,0.07599776908363638,0.1095646975189979
+20171,2021__actor-drama,2021,actor-drama,Actor – Drama,Mank,Gary Oldman,0.0,0.2,0.4,0.527143820335082,0.4329900315880814
+20172,2021__actor-drama,2021,actor-drama,Actor – Drama,Sound of Metal,Riz Ahmed,0.0,0.2,0.06666666666666667,0.072128600113626,0.09655181669566903
+20173,2021__actor-drama,2021,actor-drama,Actor – Drama,The Father,Anthony Hopkins,0.0,0.2,0.26666666666666666,0.2487320413840193,0.2513287566782538
+20174,2021__actor-drama,2021,actor-drama,Actor – Drama,The Mauritanian,Tahar Rahim,0.0,0.2,0.13333333333333333,0.07599776908363638,0.1095646975189979
+20201,2021__actress-comedy,2021,actress-comedy,Actress – M/C,Borat Subsequent Moviefilm,Maria Bakalova,0.0,0.2,0.375,0.3197252055495834,0.31730673168695817
+20202,2021__actress-comedy,2021,actress-comedy,Actress – M/C,Emma,Anya Taylor-Joy,0.0,0.2,0.125,0.13205464999662073,0.1255465957199199
+20203,2021__actress-comedy,2021,actress-comedy,Actress – M/C,French Exit,Michelle Pfeiffer,0.0,0.2,0.125,0.14702469753365205,0.13307622047152537
+20200,2021__actress-comedy,2021,actress-comedy,Actress – M/C,I Care a Lot,Rosamund Pike,1.0,0.2,0.125,0.1368080624345276,0.12822292488830161
+20204,2021__actress-comedy,2021,actress-comedy,Actress – M/C,Music,Kate Hudson,0.0,0.2,0.25,0.26438738448561633,0.29584752723329505
+20196,2021__actress-drama,2021,actress-drama,Actress – Drama,Ma Rainey's Black Bottom,Viola Davis,0.0,0.2,0.15384615384615385,0.09067104769991037,0.09892022784689458
+20197,2021__actress-drama,2021,actress-drama,Actress – Drama,Nomadland,Frances McDormand,0.0,0.2,0.3076923076923077,0.3713842809115979,0.3680337373057359
+20198,2021__actress-drama,2021,actress-drama,Actress – Drama,Pieces of a Woman,Vanessa Kirby,0.0,0.2,0.07692307692307693,0.11387627199410831,0.08972078616640601
+20199,2021__actress-drama,2021,actress-drama,Actress – Drama,Promising Young Woman,Carey Mulligan,0.0,0.2,0.3076923076923077,0.3681656093294951,0.33958503204768264
+20195,2021__actress-drama,2021,actress-drama,Actress – Drama,The United States vs. Billie Holiday,Andra Day,1.0,0.2,0.15384615384615385,0.0559027900648883,0.10374021663328095
+20226,2021__director,2021,director,Director,Mank,David Fincher,0.0,0.2,0.2727272727272727,0.42535632991848044,0.2795444332178737
+20225,2021__director,2021,director,Director,Nomadland,Chloé Zhao,1.0,0.2,0.18181818181818182,0.10855380446821725,0.16588820136590998
+20227,2021__director,2021,director,Director,One Night in Miami...,Regina King,0.0,0.2,0.13636363636363635,0.10416779130977008,0.11782773256215227
+20228,2021__director,2021,director,Director,Promising Young Woman,Emerald Fennell,0.0,0.2,0.18181818181818182,0.12361087395114814,0.17010074971422445
+20229,2021__director,2021,director,Director,The Trial of the Chicago 7,Aaron Sorkin,0.0,0.2,0.22727272727272727,0.23831120035238404,0.2666388831398396
+20240,2021__picture-comedy,2021,picture-comedy,Picture – M/C,Borat Subsequent Moviefilm,Borat Subsequent Moviefilm,1.0,0.2,0.2727272727272727,0.3116810597552308,0.3300870955569261
+20241,2021__picture-comedy,2021,picture-comedy,Picture – M/C,Hamilton,Hamilton,0.0,0.2,0.18181818181818182,0.17207973506119228,0.16747822611076846
+20242,2021__picture-comedy,2021,picture-comedy,Picture – M/C,Music,Music,0.0,0.2,0.18181818181818182,0.17207973506119228,0.16747822611076846
+20243,2021__picture-comedy,2021,picture-comedy,Picture – M/C,Palm Springs,Palm Springs,0.0,0.2,0.18181818181818182,0.17207973506119228,0.16747822611076846
+20244,2021__picture-comedy,2021,picture-comedy,Picture – M/C,The Prom,The Prom,0.0,0.2,0.18181818181818182,0.17207973506119228,0.16747822611076846
+20236,2021__picture-drama,2021,picture-drama,Picture – Drama,Mank,Mank,0.0,0.2,0.2608695652173913,0.3542113775697593,0.2848552956322721
+20235,2021__picture-drama,2021,picture-drama,Picture – Drama,Nomadland,Nomadland,1.0,0.2,0.17391304347826086,0.1430754100803397,0.15731992912059004
+20237,2021__picture-drama,2021,picture-drama,Picture – Drama,Promising Young Woman,Promising Young Woman,0.0,0.2,0.17391304347826086,0.16292083513413635,0.14941419234785092
+20238,2021__picture-drama,2021,picture-drama,Picture – Drama,The Father,The Father,0.0,0.2,0.17391304347826086,0.08162096075350235,0.12670065011490064
+20239,2021__picture-drama,2021,picture-drama,Picture – Drama,The Trial of the Chicago 7,The Trial of the Chicago 7,0.0,0.2,0.21739130434782608,0.25817141646226216,0.2817099327843864
+20303,2022__actor-comedy,2022,actor-comedy,Actor – M/C,Cyrano,Peter Dinklage,0.0,0.2,0.15384615384615385,0.15857055869228204,0.16442806028681023
+20304,2022__actor-comedy,2022,actor-comedy,Actor – M/C,Don't Look Up,Leonardo DiCaprio,0.0,0.2,0.3076923076923077,0.32803660188026185,0.29904167133029247
+20305,2022__actor-comedy,2022,actor-comedy,Actor – M/C,In the Heights,Anthony Ramos,0.0,0.2,0.07692307692307693,0.0952653726444164,0.08110577398779673
+20306,2022__actor-comedy,2022,actor-comedy,Actor – M/C,Licorice Pizza,Cooper Hoffman,0.0,0.2,0.3076923076923077,0.25545762562206326,0.28529928466329113
+20302,2022__actor-comedy,2022,actor-comedy,Actor – M/C,"tick, tick... BOOM!",Andrew Garfield,1.0,0.2,0.15384615384615385,0.1626698411609764,0.17012520973180947
+20298,2022__actor-drama,2022,actor-drama,Actor – Drama,Being the Ricardos,Javier Bardem,0.0,0.2,0.1875,0.13106348975374832,0.1506556140851018
+20297,2022__actor-drama,2022,actor-drama,Actor – Drama,King Richard,Will Smith,1.0,0.2,0.25,0.2053970636902417,0.20609407330156906
+20299,2022__actor-drama,2022,actor-drama,Actor – Drama,Swan Song,Mahershala Ali,0.0,0.2,0.0625,0.08883197392919108,0.11586282630037024
+20300,2022__actor-drama,2022,actor-drama,Actor – Drama,The Power of the Dog,Benedict Cumberbatch,0.0,0.2,0.4375,0.48099958962273726,0.40478803514967937
+20301,2022__actor-drama,2022,actor-drama,Actor – Drama,The Tragedy of Macbeth,Denzel Washington,0.0,0.2,0.0625,0.09370788300408173,0.1225994511632795
+20328,2022__actress-comedy,2022,actress-comedy,Actress – M/C,Annette,Marion Cotillard,0.0,0.2,0.07142857142857142,0.11666594778377817,0.09433719538571804
+20329,2022__actress-comedy,2022,actress-comedy,Actress – M/C,Cruella,Emma Stone,0.0,0.2,0.07142857142857142,0.1161806897042609,0.08171253914349273
+20330,2022__actress-comedy,2022,actress-comedy,Actress – M/C,Don't Look Up,Jennifer Lawrence,0.0,0.2,0.2857142857142857,0.2641714111984735,0.27670166061308066
+20331,2022__actress-comedy,2022,actress-comedy,Actress – M/C,Licorice Pizza,Alana Haim,0.0,0.2,0.2857142857142857,0.22783494067161264,0.2705674473934883
+20327,2022__actress-comedy,2022,actress-comedy,Actress – M/C,West Side Story,Rachel Zegler,1.0,0.2,0.2857142857142857,0.27514701064187486,0.27668115746422023
+20322,2022__actress-drama,2022,actress-drama,Actress – Drama,Being the Ricardos,Nicole Kidman,1.0,0.2,0.375,0.31292309982030925,0.35889645223636174
+20323,2022__actress-drama,2022,actress-drama,Actress – Drama,House of Gucci,Lady Gaga,0.0,0.2,0.125,0.14648379406826678,0.1276536149425621
+20324,2022__actress-drama,2022,actress-drama,Actress – Drama,Spencer,Kristen Stewart,0.0,0.2,0.125,0.10172562365814822,0.12201824034195019
+20325,2022__actress-drama,2022,actress-drama,Actress – Drama,The Eyes of Tammy Faye,Jessica Chastain,0.0,0.2,0.125,0.16154943466861382,0.13159465420786623
+20326,2022__actress-drama,2022,actress-drama,Actress – Drama,The Lost Daughter,Olivia Colman,0.0,0.2,0.25,0.27731804778466196,0.2598370382712597
+20353,2022__director,2022,director,Director,Belfast,Kenneth Branagh,0.0,0.2,0.30434782608695654,0.2408128564248683,0.2980919350287512
+20354,2022__director,2022,director,Director,Dune,Denis Villeneuve,0.0,0.2,0.13043478260869565,0.17911141596516306,0.13477431003290313
+20355,2022__director,2022,director,Director,The Lost Daughter,Maggie Gyllenhaal,0.0,0.2,0.08695652173913043,0.118535530965897,0.10297736416479579
+20352,2022__director,2022,director,Director,The Power of the Dog,Jane Campion,1.0,0.2,0.30434782608695654,0.27136497646937885,0.30957677211315476
+20356,2022__director,2022,director,Director,West Side Story,Steven Spielberg,0.0,0.2,0.17391304347826086,0.19017522017469282,0.1545796186603951
+20368,2022__picture-comedy,2022,picture-comedy,Picture – M/C,Cyrano,Cyrano,0.0,0.2,0.125,0.06162892669004306,0.08349524913475272
+20369,2022__picture-comedy,2022,picture-comedy,Picture – M/C,Don't Look Up,Don't Look Up,0.0,0.2,0.25,0.27332769281901453,0.2725031467367381
+20370,2022__picture-comedy,2022,picture-comedy,Picture – M/C,Licorice Pizza,Licorice Pizza,0.0,0.2,0.25,0.27332769281901453,0.2725031467367381
+20367,2022__picture-comedy,2022,picture-comedy,Picture – M/C,West Side Story,West Side Story,1.0,0.2,0.25,0.33008676098188483,0.2880032082570184
+20371,2022__picture-comedy,2022,picture-comedy,Picture – M/C,"tick, tick... BOOM!","tick, tick... BOOM!",0.0,0.2,0.125,0.06162892669004306,0.08349524913475272
+20363,2022__picture-drama,2022,picture-drama,Picture – Drama,Belfast,Belfast,0.0,0.2,0.30434782608695654,0.3385227300609153,0.3713580053950067
+20364,2022__picture-drama,2022,picture-drama,Picture – Drama,CODA,CODA,0.0,0.2,0.08695652173913043,0.039556284612182725,0.06501755441059572
+20365,2022__picture-drama,2022,picture-drama,Picture – Drama,Dune,Dune,0.0,0.2,0.13043478260869565,0.19265520840184747,0.11684864538821273
+20366,2022__picture-drama,2022,picture-drama,Picture – Drama,King Richard,King Richard,0.0,0.2,0.17391304347826086,0.05263160804441247,0.08071353050984952
+20362,2022__picture-drama,2022,picture-drama,Picture – Drama,The Power of the Dog,The Power of the Dog,1.0,0.2,0.30434782608695654,0.37663416888064183,0.3660622642963353
+20428,2023__actor-comedy,2023,actor-comedy,Actor – M/C,Babylon,Diego Calva,0.0,0.2,0.2777777777777778,0.117688201889979,0.17786232431203253
+20429,2023__actor-comedy,2023,actor-comedy,Actor – M/C,Glass Onion: A Knives Out Mystery,Daniel Craig,0.0,0.2,0.1111111111111111,0.09535979943284735,0.1562425543427528
+20427,2023__actor-comedy,2023,actor-comedy,Actor – M/C,The Banshees of Inisherin,Colin Farrell,1.0,0.2,0.4444444444444444,0.6704934937865055,0.4695247254773319
+20430,2023__actor-comedy,2023,actor-comedy,Actor – M/C,The Menu,Ralph Fiennes,0.0,0.2,0.1111111111111111,0.07992035218365896,0.10892633051798997
+20431,2023__actor-comedy,2023,actor-comedy,Actor – M/C,White Noise,Adam Driver,0.0,0.2,0.05555555555555555,0.036538152707009275,0.08744406534989277
+20422,2023__actor-drama,2023,actor-drama,Actor – Drama,Elvis,Austin Butler,1.0,0.2,0.42857142857142855,0.5355525466555383,0.5206215408079898
+20423,2023__actor-drama,2023,actor-drama,Actor – Drama,Living,Bill Nighy,0.0,0.2,0.14285714285714285,0.13459726095239313,0.12082342817976321
+20424,2023__actor-drama,2023,actor-drama,Actor – Drama,The Inspection,Jeremy Pope,0.0,0.2,0.14285714285714285,0.13459726095239313,0.12082342817976321
+20425,2023__actor-drama,2023,actor-drama,Actor – Drama,The Son,Hugh Jackman,0.0,0.2,0.14285714285714285,0.10536340226188777,0.11916380802771077
+20426,2023__actor-drama,2023,actor-drama,Actor – Drama,The Whale,Brendan Fraser,0.0,0.2,0.14285714285714285,0.08988952917778763,0.11856779480477313
+20453,2023__actress-comedy,2023,actress-comedy,Actress – M/C,Babylon,Margot Robbie,0.0,0.2,0.3333333333333333,0.2162588842558156,0.24386553379952927
+20452,2023__actress-comedy,2023,actress-comedy,Actress – M/C,Everything Everywhere All at Once,Michelle Yeoh,1.0,0.2,0.4,0.4890783443831181,0.4515267674236824
+20454,2023__actress-comedy,2023,actress-comedy,Actress – M/C,"Good Luck to You, Leo Grande",Emma Thompson,0.0,0.2,0.06666666666666667,0.10397204115527803,0.09798225909197024
+20455,2023__actress-comedy,2023,actress-comedy,Actress – M/C,Mrs. Harris Goes to Paris,Lesley Manville,0.0,0.2,0.06666666666666667,0.09218825275514297,0.09733513757464358
+20456,2023__actress-comedy,2023,actress-comedy,Actress – M/C,The Menu,Anya Taylor-Joy,0.0,0.2,0.13333333333333333,0.09850247745064525,0.10929030211017463
+20448,2023__actress-drama,2023,actress-drama,Actress – Drama,Blonde,Ana de Armas,0.0,0.2,0.09090909090909091,0.04202822628119856,0.10376811307604875
+20449,2023__actress-drama,2023,actress-drama,Actress – Drama,Empire of Light,Olivia Colman,0.0,0.2,0.09090909090909091,0.0778943495113086,0.09840493380877147
+20450,2023__actress-drama,2023,actress-drama,Actress – Drama,The Fabelmans,Michelle Williams,0.0,0.2,0.45454545454545453,0.4836431861927176,0.42190186498310306
+20451,2023__actress-drama,2023,actress-drama,Actress – Drama,The Woman King,Viola Davis,0.0,0.2,0.09090909090909091,0.07736616392584486,0.09840493380877147
+20447,2023__actress-drama,2023,actress-drama,Actress – Drama,Tár,Cate Blanchett,1.0,0.2,0.2727272727272727,0.3190680740889304,0.2775201543233053
+20478,2023__director,2023,director,Director,Avatar: The Way of Water,James Cameron,0.0,0.2,0.08333333333333333,0.13920841673766213,0.07638260721903067
+20479,2023__director,2023,director,Director,Elvis,Baz Luhrmann,0.0,0.2,0.125,0.13640860466812868,0.10109769857610061
+20480,2023__director,2023,director,Director,Everything Everywhere All at Once,Dan Kwan|Daniel Scheinert,0.0,0.2,0.25,0.17517482445553476,0.1847144704098842
+20481,2023__director,2023,director,Director,The Banshees of Inisherin,Martin McDonagh,0.0,0.2,0.3333333333333333,0.30334309045232044,0.4402868820513083
+20477,2023__director,2023,director,Director,The Fabelmans,Steven Spielberg,1.0,0.2,0.20833333333333334,0.24586506368635402,0.1975183417436763
+20493,2023__picture-comedy,2023,picture-comedy,Picture – M/C,Babylon,Babylon,0.0,0.2,0.21739130434782608,0.04639426605147363,0.09481325526597453
+20494,2023__picture-comedy,2023,picture-comedy,Picture – M/C,Everything Everywhere All at Once,Everything Everywhere All at Once,0.0,0.2,0.2608695652173913,0.3721077462161384,0.20378230089254853
+20495,2023__picture-comedy,2023,picture-comedy,Picture – M/C,Glass Onion: A Knives Out Mystery,Glass Onion: A Knives Out Mystery,0.0,0.2,0.08695652173913043,0.03415692131871498,0.05955934033096866
+20492,2023__picture-comedy,2023,picture-comedy,Picture – M/C,The Banshees of Inisherin,The Banshees of Inisherin,1.0,0.2,0.34782608695652173,0.5137146859070881,0.5813917686952534
+20496,2023__picture-comedy,2023,picture-comedy,Picture – M/C,Triangle of Sadness,Triangle of Sadness,0.0,0.2,0.08695652173913043,0.03362638050658503,0.06045333481525482
+20488,2023__picture-drama,2023,picture-drama,Picture – Drama,Avatar: The Way of Water,Avatar: The Way of Water,0.0,0.2,0.13333333333333333,0.15239572607309917,0.09643778572900644
+20489,2023__picture-drama,2023,picture-drama,Picture – Drama,Elvis,Elvis,0.0,0.2,0.2,0.18201456042932673,0.149956660584554
+20487,2023__picture-drama,2023,picture-drama,Picture – Drama,The Fabelmans,The Fabelmans,1.0,0.2,0.3333333333333333,0.5057843526375292,0.5474486101126839
+20490,2023__picture-drama,2023,picture-drama,Picture – Drama,Top Gun: Maverick,Top Gun: Maverick,0.0,0.2,0.13333333333333333,0.03137768745751992,0.05898627280788175
+20491,2023__picture-drama,2023,picture-drama,Picture – Drama,Tár,Tár,0.0,0.2,0.2,0.12842767340252498,0.14717067076587392
+20566,2024__actor-comedy,2024,actor-comedy,Actor – M/C,Air,Matt Damon,0.0,0.16666666666666666,0.2,0.23555331778622657,0.21860798690007413
+20567,2024__actor-comedy,2024,actor-comedy,Actor – M/C,American Fiction,Jeffrey Wright,0.0,0.16666666666666666,0.2,0.18395072695242318,0.2158590841968289
+20568,2024__actor-comedy,2024,actor-comedy,Actor – M/C,Beau Is Afraid,Joaquin Phoenix,0.0,0.16666666666666666,0.1,0.10368261506423358,0.0978172157528053
+20569,2024__actor-comedy,2024,actor-comedy,Actor – M/C,Dream Scenario,Nicolas Cage,0.0,0.16666666666666666,0.1,0.08744386259203099,0.09048875766825944
+20565,2024__actor-comedy,2024,actor-comedy,Actor – M/C,The Holdovers,Paul Giamatti,1.0,0.16666666666666666,0.3,0.3073131972362347,0.28503998116929297
+20570,2024__actor-comedy,2024,actor-comedy,Actor – M/C,Wonka,Timothée Chalamet,0.0,0.16666666666666666,0.1,0.08205628036885096,0.0921869743127394
+20560,2024__actor-drama,2024,actor-drama,Actor – Drama,All of Us Strangers,Andrew Scott,0.0,0.16666666666666666,0.041666666666666664,0.03655306647607658,0.05107907513497603
+20561,2024__actor-drama,2024,actor-drama,Actor – Drama,Killers of the Flower Moon,Leonardo DiCaprio,0.0,0.16666666666666666,0.2916666666666667,0.3903199224883965,0.2634488410758474
+20562,2024__actor-drama,2024,actor-drama,Actor – Drama,Maestro,Bradley Cooper,0.0,0.16666666666666666,0.16666666666666666,0.09728384352231757,0.15215721097402443
+20559,2024__actor-drama,2024,actor-drama,Actor – Drama,Oppenheimer,Cillian Murphy,1.0,0.16666666666666666,0.3333333333333333,0.3884497458216435,0.3760084189182961
+20563,2024__actor-drama,2024,actor-drama,Actor – Drama,Rustin,Colman Domingo,0.0,0.16666666666666666,0.08333333333333333,0.04787560706482333,0.08071834293363524
+20564,2024__actor-drama,2024,actor-drama,Actor – Drama,Saltburn,Barry Keoghan,0.0,0.16666666666666666,0.08333333333333333,0.03951781462674248,0.07658811096322074
+20596,2024__actress-comedy,2024,actress-comedy,Actress – M/C,Barbie,Margot Robbie,0.0,0.16666666666666666,0.36,0.6052344641863898,0.358082446040677
+20597,2024__actress-comedy,2024,actress-comedy,Actress – M/C,Fallen Leaves,Alma Pöysti,0.0,0.16666666666666666,0.08,0.04890953003083379,0.10343408464493054
+20598,2024__actress-comedy,2024,actress-comedy,Actress – M/C,May December,Natalie Portman,0.0,0.16666666666666666,0.16,0.03987121496695437,0.12525117099985833
+20599,2024__actress-comedy,2024,actress-comedy,Actress – M/C,No Hard Feelings,Jennifer Lawrence,0.0,0.16666666666666666,0.04,0.0331053313275371,0.0744745017280016
+20595,2024__actress-comedy,2024,actress-comedy,Actress – M/C,Poor Things,Emma Stone,1.0,0.16666666666666666,0.28,0.24437932566873624,0.25758470121525456
+20600,2024__actress-comedy,2024,actress-comedy,Actress – M/C,The Color Purple,Fantasia Barrino,0.0,0.16666666666666666,0.08,0.028500133819548593,0.08117309537127773
+20590,2024__actress-drama,2024,actress-drama,Actress – Drama,Anatomy of a Fall,Sandra Hüller,0.0,0.16666666666666666,0.17391304347826086,0.19438583022893122,0.16646010481280188
+20589,2024__actress-drama,2024,actress-drama,Actress – Drama,Killers of the Flower Moon,Lily Gladstone,1.0,0.16666666666666666,0.30434782608695654,0.2960757754153135,0.31713826390914607
+20591,2024__actress-drama,2024,actress-drama,Actress – Drama,Maestro,Carey Mulligan,0.0,0.16666666666666666,0.17391304347826086,0.09950372646735633,0.15245192717297434
+20592,2024__actress-drama,2024,actress-drama,Actress – Drama,Nyad,Annette Bening,0.0,0.16666666666666666,0.08695652173913043,0.039960678185085315,0.07826531006720175
+20593,2024__actress-drama,2024,actress-drama,Actress – Drama,Past Lives,Greta Lee,0.0,0.16666666666666666,0.21739130434782608,0.30915219737824007,0.2224476254509139
+20594,2024__actress-drama,2024,actress-drama,Actress – Drama,Priscilla,Cailee Spaeny,0.0,0.16666666666666666,0.043478260869565216,0.060921792325073526,0.06323676858696216
+20626,2024__director,2024,director,Director,Barbie,Greta Gerwig,0.0,0.16666666666666666,0.225,0.31557512303970725,0.24663108867802083
+20627,2024__director,2024,director,Director,Killers of the Flower Moon,Martin Scorsese,0.0,0.16666666666666666,0.175,0.14422639513335844,0.1673625627203018
+20628,2024__director,2024,director,Director,Maestro,Bradley Cooper,0.0,0.16666666666666666,0.1,0.042766547022517594,0.08077034382988489
+20625,2024__director,2024,director,Director,Oppenheimer,Christopher Nolan,1.0,0.16666666666666666,0.2,0.231701987603161,0.20611700165028743
+20629,2024__director,2024,director,Director,Past Lives,Celine Song,0.0,0.16666666666666666,0.125,0.1138325472503721,0.11701240069426071
+20630,2024__director,2024,director,Director,Poor Things,Yorgos Lanthimos,0.0,0.16666666666666666,0.175,0.15189739995088364,0.1821066024272442
+20644,2024__picture-comedy,2024,picture-comedy,Picture – M/C,Air,Air,0.0,0.16666666666666666,0.07407407407407407,0.01781128608799578,0.05238859079731606
+20645,2024__picture-comedy,2024,picture-comedy,Picture – M/C,American Fiction,American Fiction,0.0,0.16666666666666666,0.07407407407407407,0.01781128608799578,0.05238859079731606
+20646,2024__picture-comedy,2024,picture-comedy,Picture – M/C,Barbie,Barbie,0.0,0.16666666666666666,0.3333333333333333,0.6511438919632376,0.5734419389390889
+20647,2024__picture-comedy,2024,picture-comedy,Picture – M/C,May December,May December,0.0,0.16666666666666666,0.14814814814814814,0.012734269083370586,0.057523176598473856
+20643,2024__picture-comedy,2024,picture-comedy,Picture – M/C,Poor Things,Poor Things,1.0,0.16666666666666666,0.25925925925925924,0.2815920506184459,0.2100838188804416
+20648,2024__picture-comedy,2024,picture-comedy,Picture – M/C,The Holdovers,The Holdovers,0.0,0.16666666666666666,0.1111111111111111,0.018907216158954385,0.05417388398736373
+20638,2024__picture-drama,2024,picture-drama,Picture – Drama,Anatomy of a Fall,Anatomy of a Fall,0.0,0.16666666666666666,0.12903225806451613,0.14433180973412374,0.12887467553523627
+20639,2024__picture-drama,2024,picture-drama,Picture – Drama,Killers of the Flower Moon,Killers of the Flower Moon,0.0,0.16666666666666666,0.22580645161290322,0.21507896639333807,0.23737104981391974
+20640,2024__picture-drama,2024,picture-drama,Picture – Drama,Maestro,Maestro,0.0,0.16666666666666666,0.12903225806451613,0.05048004857553864,0.1021678829901458
+20637,2024__picture-drama,2024,picture-drama,Picture – Drama,Oppenheimer,Oppenheimer,1.0,0.16666666666666666,0.25806451612903225,0.3310871273397177,0.28726295250416856
+20641,2024__picture-drama,2024,picture-drama,Picture – Drama,Past Lives,Past Lives,0.0,0.16666666666666666,0.16129032258064516,0.23645355510950344,0.17582316138189946
+20642,2024__picture-drama,2024,picture-drama,Picture – Drama,The Zone of Interest,The Zone of Interest,0.0,0.16666666666666666,0.0967741935483871,0.02256849284777826,0.06850027777463032
+20729,2025__actor-comedy,2025,actor-comedy,Actor – M/C,A Different Man,Sebastian Stan,1.0,0.16666666666666666,0.1111111111111111,0.16494830280728867,0.14402276192610158
+20730,2025__actor-comedy,2025,actor-comedy,Actor – M/C,A Real Pain,Jesse Eisenberg,0.0,0.16666666666666666,0.4444444444444444,0.2922582177933839,0.3875588417399657
+20731,2025__actor-comedy,2025,actor-comedy,Actor – M/C,Heretic,Hugh Grant,0.0,0.16666666666666666,0.1111111111111111,0.12385768421444135,0.10703916219713747
+20732,2025__actor-comedy,2025,actor-comedy,Actor – M/C,Hit Man,Glen Powell,0.0,0.16666666666666666,0.1111111111111111,0.10690523066757639,0.10867823610534683
+20733,2025__actor-comedy,2025,actor-comedy,Actor – M/C,Kinds of Kindness,Jesse Plemons,0.0,0.16666666666666666,0.1111111111111111,0.20512533384973333,0.14402276192610158
+20734,2025__actor-comedy,2025,actor-comedy,Actor – M/C,Saturday Night,Gabriel LaBelle,0.0,0.16666666666666666,0.1111111111111111,0.10690523066757639,0.10867823610534683
+20724,2025__actor-drama,2025,actor-drama,Actor – Drama,A Complete Unknown,Timothée Chalamet,0.0,0.16666666666666666,0.15,0.10456261253255274,0.11465447487724673
+20725,2025__actor-drama,2025,actor-drama,Actor – Drama,Conclave,Ralph Fiennes,0.0,0.16666666666666666,0.3,0.39626741974911317,0.3289736409535153
+20726,2025__actor-drama,2025,actor-drama,Actor – Drama,Queer,Daniel Craig,0.0,0.16666666666666666,0.05,0.02617757201936113,0.057702141969740814
+20727,2025__actor-drama,2025,actor-drama,Actor – Drama,Sing Sing,Colman Domingo,0.0,0.16666666666666666,0.05,0.038913991029125176,0.059478089707708
+20728,2025__actor-drama,2025,actor-drama,Actor – Drama,The Apprentice,Sebastian Stan,0.0,0.16666666666666666,0.1,0.022406713568649983,0.06587565144102113
+20723,2025__actor-drama,2025,actor-drama,Actor – Drama,The Brutalist,Adrien Brody,1.0,0.16666666666666666,0.35,0.41167169110119783,0.37331600105076806
+20760,2025__actress-comedy,2025,actress-comedy,Actress – M/C,Anora,Mikey Madison,0.0,0.16666666666666666,0.1724137931034483,0.12754446125779043,0.12938786798801855
+20761,2025__actress-comedy,2025,actress-comedy,Actress – M/C,Challengers,Zendaya,0.0,0.16666666666666666,0.13793103448275862,0.05350490563724543,0.10310248350920122
+20762,2025__actress-comedy,2025,actress-comedy,Actress – M/C,Emilia Pérez,Karla Sofía Gascón,0.0,0.16666666666666666,0.3448275862068966,0.6240263295103873,0.47769157141097324
+20763,2025__actress-comedy,2025,actress-comedy,Actress – M/C,Nightbitch,Amy Adams,0.0,0.16666666666666666,0.034482758620689655,0.025669970514371126,0.05254925668522803
+20759,2025__actress-comedy,2025,actress-comedy,Actress – M/C,The Substance,Demi Moore,1.0,0.16666666666666666,0.1724137931034483,0.12251952201864008,0.1378275447635565
+20764,2025__actress-comedy,2025,actress-comedy,Actress – M/C,Wicked,Cynthia Erivo,0.0,0.16666666666666666,0.13793103448275862,0.046734811061565636,0.09944127564302242
+20754,2025__actress-drama,2025,actress-drama,Actress – Drama,Babygirl,Nicole Kidman,0.0,0.16666666666666666,0.125,0.21438188038418335,0.13224048950639772
+20753,2025__actress-drama,2025,actress-drama,Actress – Drama,I'm Still Here,Fernanda Torres,1.0,0.16666666666666666,0.25,0.26318092308176966,0.3072102204453658
+20755,2025__actress-drama,2025,actress-drama,Actress – Drama,Lee,Kate Winslet,0.0,0.16666666666666666,0.125,0.12172915554602226,0.10275925044138369
+20756,2025__actress-drama,2025,actress-drama,Actress – Drama,Maria,Angelina Jolie,0.0,0.16666666666666666,0.125,0.06998578181659992,0.0923834501456637
+20757,2025__actress-drama,2025,actress-drama,Actress – Drama,The Last Showgirl,Pamela Anderson,0.0,0.16666666666666666,0.25,0.18860884385654844,0.26116728725173527
+20758,2025__actress-drama,2025,actress-drama,Actress – Drama,The Room Next Door,Tilda Swinton,0.0,0.16666666666666666,0.125,0.1421134153148765,0.10423930220945382
+20790,2025__director,2025,director,Director,All We Imagine as Light,Payal Kapadia,0.0,0.16666666666666666,0.05714285714285714,0.07003043517168135,0.08022283253813703
+20791,2025__director,2025,director,Director,Anora,Sean Baker,0.0,0.16666666666666666,0.14285714285714285,0.10959078585983482,0.12270909100694904
+20792,2025__director,2025,director,Director,Conclave,Edward Berger,0.0,0.16666666666666666,0.17142857142857143,0.18284102636829488,0.12841925741380242
+20793,2025__director,2025,director,Director,Emilia Pérez,Jacques Audiard,0.0,0.16666666666666666,0.2857142857142857,0.3512868620454307,0.37104665914076534
+20789,2025__director,2025,director,Director,The Brutalist,Brady Corbet,1.0,0.16666666666666666,0.2,0.18334937063406467,0.17489306889339704
+20794,2025__director,2025,director,Director,The Substance,Coralie Fargeat,0.0,0.16666666666666666,0.14285714285714285,0.10290151992069363,0.12270909100694904
+20808,2025__picture-comedy,2025,picture-comedy,Picture – M/C,A Real Pain,A Real Pain,0.0,0.16666666666666666,0.125,0.06603229140084893,0.06898905529208879
+20809,2025__picture-comedy,2025,picture-comedy,Picture – M/C,Anora,Anora,0.0,0.16666666666666666,0.15625,0.1806431437824047,0.12042029117519522
+20810,2025__picture-comedy,2025,picture-comedy,Picture – M/C,Challengers,Challengers,0.0,0.16666666666666666,0.125,0.023441688940247712,0.05163617928164744
+20807,2025__picture-comedy,2025,picture-comedy,Picture – M/C,Emilia Pérez,Emilia Pérez,1.0,0.16666666666666666,0.3125,0.5407025524581981,0.5870324941628852
+20811,2025__picture-comedy,2025,picture-comedy,Picture – M/C,The Substance,The Substance,0.0,0.16666666666666666,0.15625,0.16961694281703785,0.12042029117519522
+20812,2025__picture-comedy,2025,picture-comedy,Picture – M/C,Wicked,Wicked,0.0,0.16666666666666666,0.125,0.019563380601262614,0.05150168891298816
+20802,2025__picture-drama,2025,picture-drama,Picture – Drama,A Complete Unknown,A Complete Unknown,0.0,0.16666666666666666,0.15,0.03189073303216319,0.047112441482052146
+20803,2025__picture-drama,2025,picture-drama,Picture – Drama,Conclave,Conclave,0.0,0.16666666666666666,0.3,0.35322436811541286,0.37145759952018703
+20804,2025__picture-drama,2025,picture-drama,Picture – Drama,Dune: Part Two,Dune: Part Two,0.0,0.16666666666666666,0.1,0.03535153896048989,0.04359875207536494
+20805,2025__picture-drama,2025,picture-drama,Picture – Drama,Nickel Boys,Nickel Boys,0.0,0.16666666666666666,0.05,0.026482025391419646,0.03853070776969338
+20806,2025__picture-drama,2025,picture-drama,Picture – Drama,September 5,September 5,0.0,0.16666666666666666,0.05,0.026482025391419646,0.03853070776969338
+20801,2025__picture-drama,2025,picture-drama,Picture – Drama,The Brutalist,The Brutalist,1.0,0.16666666666666666,0.35,0.5265693091090948,0.4607697913830091
+20896,2026__actor-comedy,2026,actor-comedy,Actor – M/C,Blue Moon,Ethan Hawke,0.0,0.16666666666666666,0.09090909090909091,0.09132280764758186,0.14824820616965562
+20897,2026__actor-comedy,2026,actor-comedy,Actor – M/C,Bugonia,Jesse Plemons,0.0,0.16666666666666666,0.13636363636363635,0.06069537039547025,0.10028439133081384
+20898,2026__actor-comedy,2026,actor-comedy,Actor – M/C,Jay Kelly,George Clooney,0.0,0.16666666666666666,0.09090909090909091,0.0367774374153036,0.0713996061234779
+20895,2026__actor-comedy,2026,actor-comedy,Actor – M/C,Marty Supreme,Timothée Chalamet,1.0,0.16666666666666666,0.13636363636363635,0.15830429830166612,0.1307445637418182
+20899,2026__actor-comedy,2026,actor-comedy,Actor – M/C,No Other Choice,Lee Byung-hun,0.0,0.16666666666666666,0.13636363636363635,0.09926926969768839,0.10961526709466649
+20900,2026__actor-comedy,2026,actor-comedy,Actor – M/C,One Battle After Another,Leonardo DiCaprio,0.0,0.16666666666666666,0.4090909090909091,0.5536308165422898,0.4397079655395678
+20890,2026__actor-drama,2026,actor-drama,Actor – Drama,Frankenstein,Oscar Isaac,0.0,0.16666666666666666,0.25,0.09614694642386581,0.1791739065204829
+20891,2026__actor-drama,2026,actor-drama,Actor – Drama,Sinners,Michael B. Jordan,0.0,0.16666666666666666,0.35,0.41800490486928177,0.41123313162071534
+20892,2026__actor-drama,2026,actor-drama,Actor – Drama,Springsteen: Deliver Me from Nowhere,Jeremy Allen White,0.0,0.16666666666666666,0.05,0.03256639765418166,0.04980316583315461
+20889,2026__actor-drama,2026,actor-drama,Actor – Drama,The Secret Agent,Wagner Moura,1.0,0.16666666666666666,0.15,0.3504603608089244,0.1890390287899995
+20893,2026__actor-drama,2026,actor-drama,Actor – Drama,The Smashing Machine,Dwayne Johnson,0.0,0.16666666666666666,0.1,0.05834116523247525,0.09112390193453959
+20894,2026__actor-drama,2026,actor-drama,Actor – Drama,Train Dreams,Joel Edgerton,0.0,0.16666666666666666,0.1,0.044480225011271086,0.07962686530110795
+20926,2026__actress-comedy,2026,actress-comedy,Actress – M/C,Bugonia,Emma Stone,0.0,0.16666666666666666,0.15,0.09133005121424641,0.1327704139186765
+20925,2026__actress-comedy,2026,actress-comedy,Actress – M/C,If I Had Legs I'd Kick You,Rose Byrne,1.0,0.16666666666666666,0.05,0.14419638766504678,0.11555677660556865
+20927,2026__actress-comedy,2026,actress-comedy,Actress – M/C,One Battle After Another,Chase Infiniti,0.0,0.16666666666666666,0.45,0.45819875282234424,0.46114455549757144
+20928,2026__actress-comedy,2026,actress-comedy,Actress – M/C,Song Sung Blue,Kate Hudson,0.0,0.16666666666666666,0.05,0.07431306430802058,0.07418161880464885
+20929,2026__actress-comedy,2026,actress-comedy,Actress – M/C,The Testament of Ann Lee,Amanda Seyfried,0.0,0.16666666666666666,0.05,0.04467842345641817,0.0736925601361427
+20930,2026__actress-comedy,2026,actress-comedy,Actress – M/C,Wicked: For Good,Cynthia Erivo,0.0,0.16666666666666666,0.25,0.18728332053392385,0.14265407503739191
+20920,2026__actress-drama,2026,actress-drama,Actress – Drama,After the Hunt,Julia Roberts,0.0,0.16666666666666666,0.05555555555555555,0.07559858392280285,0.0717715502761665
+20921,2026__actress-drama,2026,actress-drama,Actress – Drama,Die My Love,Jennifer Lawrence,0.0,0.16666666666666666,0.05555555555555555,0.04976818943810871,0.0713570623177039
+20919,2026__actress-drama,2026,actress-drama,Actress – Drama,Hamnet,Jessie Buckley,1.0,0.16666666666666666,0.3333333333333333,0.36645900700897427,0.3101045658932821
+20922,2026__actress-drama,2026,actress-drama,Actress – Drama,Hedda,Tessa Thompson,0.0,0.16666666666666666,0.05555555555555555,0.06673518229396126,0.06687440241113858
+20923,2026__actress-drama,2026,actress-drama,Actress – Drama,Sentimental Value,Renate Reinsve,0.0,0.16666666666666666,0.4444444444444444,0.37470385504219167,0.4130180166905704
+20924,2026__actress-drama,2026,actress-drama,Actress – Drama,"Sorry, Baby",Eva Victor,0.0,0.16666666666666666,0.05555555555555555,0.06673518229396126,0.06687440241113858
+20956,2026__director,2026,director,Director,Frankenstein,Guillermo del Toro,0.0,0.16666666666666666,0.1282051282051282,0.07923587232827747,0.10058903527334959
+20957,2026__director,2026,director,Director,Hamnet,Chloé Zhao,0.0,0.16666666666666666,0.15384615384615385,0.16177329962248596,0.13882828968695865
+20958,2026__director,2026,director,Director,It Was Just an Accident,Jafar Panahi,0.0,0.16666666666666666,0.10256410256410256,0.14706085566569363,0.0956246399013774
+20955,2026__director,2026,director,Director,One Battle After Another,Paul Thomas Anderson,1.0,0.16666666666666666,0.23076923076923078,0.2294257381300319,0.22449168026790214
+20959,2026__director,2026,director,Director,Sentimental Value,Joachim Trier,0.0,0.16666666666666666,0.20512820512820512,0.15915184137324911,0.24649505449773254
+20960,2026__director,2026,director,Director,Sinners,Ryan Coogler,0.0,0.16666666666666666,0.1794871794871795,0.22335239288026199,0.19397130037267973
+20974,2026__picture-comedy,2026,picture-comedy,Picture – M/C,Blue Moon,Blue Moon,0.0,0.16666666666666666,0.09523809523809523,0.044387756253764905,0.07884708474737617
+20975,2026__picture-comedy,2026,picture-comedy,Picture – M/C,Bugonia,Bugonia,0.0,0.16666666666666666,0.14285714285714285,0.02847651508045109,0.05785396086516468
+20976,2026__picture-comedy,2026,picture-comedy,Picture – M/C,Marty Supreme,Marty Supreme,0.0,0.16666666666666666,0.14285714285714285,0.19785134331443047,0.09229864989917506
+20977,2026__picture-comedy,2026,picture-comedy,Picture – M/C,No Other Choice,No Other Choice,0.0,0.16666666666666666,0.14285714285714285,0.047644083156805205,0.06191244246484346
+20978,2026__picture-comedy,2026,picture-comedy,Picture – M/C,Nouvelle Vague,Nouvelle Vague,0.0,0.16666666666666666,0.047619047619047616,0.023960566385715112,0.0504694971396159
+20973,2026__picture-comedy,2026,picture-comedy,Picture – M/C,One Battle After Another,One Battle After Another,1.0,0.16666666666666666,0.42857142857142855,0.6576797358088332,0.6586183648838246
+20968,2026__picture-drama,2026,picture-drama,Picture – Drama,Frankenstein,Frankenstein,0.0,0.16666666666666666,0.15151515151515152,0.06216858225199689,0.10206152783057194
+20967,2026__picture-drama,2026,picture-drama,Picture – Drama,Hamnet,Hamnet,1.0,0.16666666666666666,0.18181818181818182,0.17879764353179728,0.15617157685898383
+20969,2026__picture-drama,2026,picture-drama,Picture – Drama,It Was Just an Accident,It Was Just an Accident,0.0,0.16666666666666666,0.12121212121212122,0.2018529766054041,0.09810810020733587
+20970,2026__picture-drama,2026,picture-drama,Picture – Drama,Sentimental Value,Sentimental Value,0.0,0.16666666666666666,0.24242424242424243,0.23519448754977082,0.3252755253121112
+20971,2026__picture-drama,2026,picture-drama,Picture – Drama,Sinners,Sinners,0.0,0.16666666666666666,0.21212121212121213,0.29387382486746444,0.2672498115425228
+20972,2026__picture-drama,2026,picture-drama,Picture – Drama,The Secret Agent,The Secret Agent,0.0,0.16666666666666666,0.09090909090909091,0.028112485193566517,0.05113345824847433

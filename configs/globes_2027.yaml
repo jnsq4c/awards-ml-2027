@@ -1,0 +1,138 @@
+# Configuration for the 84th Golden Globes (2027) ML Prediction Pipeline
+# Designed to be cloned/extended for Oscar Nominations (Jan 21) and Oscars (Mar 14)
+# without rewriting the core ingestion, feature engineering, modeling, or eval code.
+
+event:
+  id: "globes_2027"
+  name: "84th Annual Golden Globe Awards"
+  award_name: "Golden Globes"
+  predict_year: 2027
+  ceremony_date: "2027-01-10"
+  ballot_lock_date: "2027-01-02"
+  post_hfpa_start_year: 2024  # 81st Globes onward: expanded 300-400+ international voting body
+
+data_sources:
+  film_awards_db:
+    repo: "fluzao/film-awards-db"
+    branch: "main"
+    files:
+      awards_db: "data/awards-db.csv"
+      category_map: "data/category-map.csv"
+      category_groups: "data/category-groups.csv"
+  swarm_baselines:
+    repo: "jnsq4c/golden-globes-2027-swarm"
+    branch: "main"
+    files:
+      ground_truth: "benchmarks/globes-2027-ground-truth.json"
+      sweep_v1_2_n100: "public/data/sweep_v1_2_n100.json"
+      sweep_v1_1: "public/data/sweep_v1_1.json"
+      sweep_v1_0: "public/data/sweep_v1_0.json"
+
+paths:
+  raw_dir: "data/raw"
+  baselines_dir: "data/raw/baselines"
+  processed_dir: "data/processed"
+  outputs_dir: "outputs"
+
+# Strict Point-in-Time Firewall Rules
+firewall:
+  # Only film categories (`scope == "main"`). Excludes TV, podcasts, career honours, parallel sidebars.
+  allowed_scope: "main"
+  # Festivals occurring strictly before Jan ceremony_year (Cannes=May, Venice=Sep, Berlin=Feb of year < Y).
+  allowed_precursor_awards:
+    - "Cannes"
+    - "Venice"
+    - "Berlin"
+  # Lookback window for festival eligibility relative to Golden Globes ceremony_year Y:
+  # Includes Y-1 (same release year festivals) and Y-2 (prior year festival premieres held for next season).
+  festival_lookback_years: 2
+  # Strictly excluded from same-season Golden Globes features because they happen AFTER Jan Globes voting.
+  forbidden_same_season_awards:
+    - "BAFTA"
+    - "Oscars"
+    - "Academy Awards"
+  # Read-only comparison columns that must NEVER appear inside the ML feature matrix.
+  forbidden_baseline_columns:
+    - "kalshi"
+    - "kalshi_pct"
+    - "polymarket"
+    - "polymarket_pct"
+    - "swarm_pct"
+    - "swarm_v1_2_pct"
+    - "avg_vote_share_pct"
+    - "result"
+    - "won"
+
+# Exact 7 core film categories matching golden-globes-2027-swarm
+categories:
+  - id: "picture-drama"
+    display_name: "Picture – Drama"
+    source_category: "Best Motion Picture – Drama"
+    kind: "picture"
+    is_person_category: false
+  - id: "picture-comedy"
+    display_name: "Picture – M/C"
+    source_category: "Best Motion Picture – Musical or Comedy"
+    kind: "picture"
+    is_person_category: false
+  - id: "director"
+    display_name: "Director"
+    source_category: "Best Director"
+    kind: "director"
+    is_person_category: true
+  - id: "actor-drama"
+    display_name: "Actor – Drama"
+    source_category: "Best Actor in a Motion Picture – Drama"
+    kind: "acting"
+    is_person_category: true
+  - id: "actress-drama"
+    display_name: "Actress – Drama"
+    source_category: "Best Actress in a Motion Picture – Drama"
+    kind: "acting"
+    is_person_category: true
+  - id: "actor-comedy"
+    display_name: "Actor – M/C"
+    source_category: "Best Actor in a Motion Picture – Musical or Comedy"
+    kind: "acting"
+    is_person_category: true
+  - id: "actress-comedy"
+    display_name: "Actress – M/C"
+    source_category: "Best Actress in a Motion Picture – Musical or Comedy"
+    kind: "acting"
+    is_person_category: true
+
+# Explicit mapping for 2027 baseline JSON nominee names whose spelling differs from film-awards-db
+baseline_name_aliases:
+  "ambrossi & calvo": "javier ambrossi|javier calvo"
+  "alejandro g. inarritu": "alejandro gonzalez inarritu"
+
+evaluation:
+  # 1944-1956 has multiple winners-only years (no non-winning nominees recorded).
+  # 1957 onward is an unbroken annual panel of all 7 core categories with full nominee slates.
+  # Note: 1944-1956 rows are STILL used when computing prior career nominations/wins!
+  min_train_year: 1957
+  cv_start_year: 2010
+  cv_end_year: 2026
+  post_hfpa_start_year: 2024
+  calibration_bins: 5
+
+models:
+  logistic_regression:
+    # L2 regularization strengths under Gelman scaling (C = 1 / lambda; smaller C = stronger shrinkage)
+    c_grid: [0.05, 0.1, 0.25, 0.5, 1.0, 2.0, 5.0]
+    # Per-race softmax temperature tuning bounds (T > 1 softens probabilities, T < 1 sharpens)
+    temperature_bounds: [0.25, 4.0]
+    random_state: 42
+  lightgbm:
+    # Conservative shallow trees + strong regularization to prevent overfitting on ~2,500 rows
+    n_estimators: 120
+    learning_rate: 0.03
+    num_leaves: 7
+    max_depth: 3
+    min_child_samples: 35
+    subsample: 0.8
+    colsample_bytree: 0.8
+    reg_alpha: 1.0
+    reg_lambda: 5.0
+    random_state: 42
+    temperature_bounds: [0.25, 4.0]

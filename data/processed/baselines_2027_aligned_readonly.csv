@@ -1,0 +1,43 @@
+row_id,race_id,category_id,baseline_nominee_id,baseline_name,db_nominee_display,db_film,imdb,swarm_v1_2_pct,swarm_v1_2_vote_share_pct,kalshi_pct,polymarket_pct,kalshi_norm_pct
+21067,2027__actor-comedy,actor-comedy,yura-borisov,Yura Borisov,Yura Borisov,Artificial,tt37171180,0.0,3.7,1.5,,1.3953488372093024
+21068,2027__actor-comedy,actor-comedy,tom-cruise,Tom Cruise,Tom Cruise,Digger,tt31450459,0.0,2.7,3.0,3.0,2.7906976744186047
+21069,2027__actor-comedy,actor-comedy,anthony-ippolito,Anthony Ippolito,Anthony Ippolito,I Play Rocky,tt11995650,0.0,12.6,11.0,,10.232558139534884
+21070,2027__actor-comedy,actor-comedy,ryan-gosling,Ryan Gosling,Ryan Gosling,Project Hail Mary,tt12042730,2.0,7.9,2.0,,1.8604651162790697
+21071,2027__actor-comedy,actor-comedy,seth-rogen,Seth Rogen,Seth Rogen,The Invite,tt14173636,0.0,3.3,2.0,2.0,1.8604651162790697
+21072,2027__actor-comedy,actor-comedy,john-malkovich,John Malkovich,John Malkovich,Wild Horse Nine,tt15799564,98.0,69.7,88.0,86.0,81.86046511627907
+21061,2027__actor-drama,actor-drama,pedro-pascal,Pedro Pascal,Pedro Pascal,Behemoth!,tt36415529,0.0,5.0,1.0,,0.9345794392523364
+21062,2027__actor-drama,actor-drama,andrew-scott,Andrew Scott,Andrew Scott,Elsinore,tt37363222,81.0,48.6,78.0,82.0,72.89719626168224
+21063,2027__actor-drama,actor-drama,sebastian-stan,Sebastian Stan,Sebastian Stan,Fjord,tt35410859,0.0,5.0,3.0,3.0,2.803738317757009
+21064,2027__actor-drama,actor-drama,robert-pattinson,Robert Pattinson,Robert Pattinson,Primetime,tt34206385,0.0,4.2,4.0,3.0,3.7383177570093458
+21065,2027__actor-drama,actor-drama,matt-damon,Matt Damon,Matt Damon,The Odyssey,tt33764258,15.0,20.0,12.0,,11.214953271028037
+21066,2027__actor-drama,actor-drama,john-turturro,John Turturro,John Turturro,The Only Living Pickpocket In New York,tt36482679,4.0,17.1,9.0,,8.411214953271028
+21097,2027__actress-comedy,actress-comedy,inde-navarrette,Inde Navarrette,Inde Navarrette,Obsession,tt37287335,22.0,29.8,14.0,,12.556053811659194
+21098,2027__actress-comedy,actress-comedy,hannah-einbinder,Hannah Einbinder,Hannah Einbinder,Teenage Sex and Death at Camp Miasma,tt35298123,0.0,2.7,2.0,,1.7937219730941705
+21099,2027__actress-comedy,actress-comedy,julianne-moore,Julianne Moore,Julianne Moore,The Debut,tt34718200,78.0,55.5,88.0,,78.9237668161435
+21100,2027__actress-comedy,actress-comedy,zendaya,Zendaya,Zendaya,The Drama,tt33071426,0.0,4.6,3.0,3.0,2.690582959641256
+21101,2027__actress-comedy,actress-comedy,olivia-wilde-act,Olivia Wilde,Olivia Wilde,The Invite,tt14173636,0.0,4.3,3.0,,2.690582959641256
+21102,2027__actress-comedy,actress-comedy,olivia-colman,Olivia Colman,Olivia Colman,Wicker,tt29611136,0.0,3.1,1.5,,1.345291479820628
+21091,2027__actress-drama,actress-drama,virginie-efira,Virginie Efira,Virginie Efira,All of a Sudden,tt36834996,1.0,9.2,9.0,10.0,8.294930875576037
+21092,2027__actress-drama,actress-drama,emily-blunt,Emily Blunt,Emily Blunt,Disclosure Day,tt15047880,0.0,2.2,1.5,,1.3824884792626728
+21093,2027__actress-drama,actress-drama,renate-reinsve,Renate Reinsve,Renate Reinsve,Fjord,tt35410859,0.0,3.8,2.0,4.0,1.8433179723502304
+21094,2027__actress-drama,actress-drama,lea-seydoux,Lea Seydoux,Léa Seydoux,Gentle Monster,tt37020296,0.0,0.5,2.0,2.0,1.8433179723502304
+21095,2027__actress-drama,actress-drama,jeon-do-yeon,Jeon Do-yeon,Jeon Do-yeon,Possible Love,tt37803364,96.0,64.9,75.0,69.0,69.12442396313364
+21096,2027__actress-drama,actress-drama,sandra-huller,Sandra Huller,Sandra Hüller,Rose,tt25399154,3.0,19.3,19.0,18.0,17.51152073732719
+21127,2027__director,director,alejandro-inarritu,Alejandro G. Inarritu,Alejandro González Iñárritu,Digger,tt31450459,0.0,0.5,4.0,10.0,3.669724770642202
+21128,2027__director,director,ambrossi-calvo,Ambrossi & Calvo,Javier Ambrossi|Javier Calvo,La bola negra,tt35511966,13.0,31.0,24.0,25.0,22.01834862385321
+21129,2027__director,director,jesse-eisenberg,Jesse Eisenberg,Jesse Eisenberg,The Debut,tt34718200,0.0,0.5,2.0,,1.834862385321101
+21130,2027__director,director,olivia-wilde-dir,Olivia Wilde,Olivia Wilde,The Invite,tt14173636,0.0,2.3,5.0,5.0,4.587155963302752
+21131,2027__director,director,christopher-nolan,Christopher Nolan,Christopher Nolan,The Odyssey,tt33764258,87.0,62.3,71.0,72.0,65.13761467889908
+21132,2027__director,director,martin-mcdonagh,Martin McDonagh,Martin McDonagh,Wild Horse Nine,tt15799564,0.0,3.4,3.0,10.5,2.7522935779816513
+21145,2027__picture-comedy,picture-comedy,i-play-rocky,I Play Rocky,I Play Rocky,I Play Rocky,tt11995650,0.0,2.0,5.0,,4.8076923076923075
+21146,2027__picture-comedy,picture-comedy,obsession,Obsession,Obsession,Obsession,tt37287335,0.0,2.4,2.0,2.0,1.9230769230769231
+21147,2027__picture-comedy,picture-comedy,project-hail-mary,Project Hail Mary,Project Hail Mary,Project Hail Mary,tt12042730,9.0,17.7,7.0,,6.730769230769231
+21148,2027__picture-comedy,picture-comedy,the-debut,The Debut,The Debut,The Debut,tt34718200,0.0,2.3,4.0,,3.8461538461538463
+21149,2027__picture-comedy,picture-comedy,the-invite,The Invite,The Invite,The Invite,tt14173636,57.0,42.1,50.0,44.0,48.07692307692308
+21150,2027__picture-comedy,picture-comedy,wild-horse-nine,Wild Horse Nine,Wild Horse Nine,Wild Horse Nine,tt15799564,34.0,33.5,36.0,,34.61538461538461
+21139,2027__picture-drama,picture-drama,all-of-a-sudden,All of a Sudden,All of a Sudden,All of a Sudden,tt36834996,0.0,4.6,3.0,2.0,2.7027027027027026
+21140,2027__picture-drama,picture-drama,club-kid,Club Kid,Club Kid,Club Kid,tt38058097,0.0,0.0,2.0,2.0,1.8018018018018018
+21141,2027__picture-drama,picture-drama,fjord,Fjord,Fjord,Fjord,tt35410859,0.0,2.4,1.0,6.0,0.9009009009009009
+21142,2027__picture-drama,picture-drama,la-bola-negra,La bola negra,La bola negra,La bola negra,tt35511966,53.0,41.3,47.0,42.0,42.34234234234234
+21143,2027__picture-drama,picture-drama,possible-love,Possible Love,Possible Love,Possible Love,tt37803364,0.0,8.7,4.0,6.0,3.6036036036036037
+21144,2027__picture-drama,picture-drama,the-odyssey,The Odyssey,The Odyssey,The Odyssey,tt33764258,47.0,42.9,54.0,42.0,48.648648648648646
