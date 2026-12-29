@@ -7,14 +7,20 @@ STRICT ZERO-LEAKAGE RULES ENFORCED HERE:
 2. Precursor festival features (Cannes, Venice, Berlin) ONLY include rows with
    `festival.ceremony_year < target_year` (specifically `[Y - lookback, Y - 1]`).
    Same-season BAFTA and Oscar rows are explicitly dropped before any computation.
-3. Historical career priors ONLY include Golden Globes rows with
-   `ceremony_year < target_year`.
-4. Read-only comparison baselines (Swarm, Kalshi, Polymarket) are NEVER accepted
+3. Tier 1 December critics' precursors (NYFCC, LAFCA, NBR winners + Critics' Choice
+   NOMINATIONS ONLY) strictly enforce `award_year == target_year - 1` (Dec Y-1 < Jan 2 Y).
+   Critics' Choice WINNERS (Jan 3+ post-lock) are actively blocked and raise if present.
+4. Tier 2 film metadata (Wikidata release date, runtime, language, country, distributor,
+   Rotten Tomatoes Tomatometer) uses strictly release-locked film properties.
+5. Historical career priors ONLY include Golden Globes rows with `ceremony_year < target_year`.
+6. Read-only comparison baselines (Swarm, Kalshi, Polymarket) are NEVER accepted
    as inputs to this module and are actively blocked by column firewall assertions.
 """
 
 from __future__ import annotations
 
+import re
+import unicodedata
 from typing import Any
 
 import numpy as np
@@ -51,6 +57,24 @@ FEATURE_DESCRIPTIONS: dict[str, str] = {
     "fest_acting_prize_won": "Nominee won Best Actor/Actress/Leading Performance at Cannes, Venice, or Berlin",
     "fest_any_prize_won": "Film won any official main-competition prize at Cannes, Venice, or Berlin",
     "fest_prize_relative_to_race": "Film's festival prize flag minus the average of competitors in this race",
+    # --- Tier 1: Strictly Pre-Jan 2 December Critics' Precursors (NYFCC, LAFCA, NBR, CCA noms) ---
+    "critics_big3_exact_win_count": "Wins across NYFCC, LAFCA, and NBR in this exact role (Dec Y-1)",
+    "critics_big3_any_exact_win": "Won at least one of NYFCC, LAFCA, or NBR in this exact role (Dec Y-1)",
+    "critics_big3_film_win_count": "Film's Best Film wins across NYFCC, LAFCA, and NBR (Dec Y-1)",
+    "critics_lafca_runner_up": "Named LAFCA Best Lead Performance runner-up (Dec Y-1)",
+    "nbr_top_ten_flag": "Film named to National Board of Review Top Ten Films (Dec Y-1)",
+    "cca_nom_same_role": "Received Critics' Choice nomination in this exact role (Dec Y-1; noms only)",
+    "cca_film_pic_nom": "Film received Critics' Choice Best Picture nomination (Dec Y-1; noms only)",
+    "critics_exact_wins_vs_race_avg": "Nominee's Big-3 critics wins minus the average of rivals in this race",
+    "cca_nom_vs_race_avg": "Nominee's Critics' Choice nod relative to rivals in this race",
+    # --- Tier 2: Release-Locked Film Metadata & Critical Consensus (Wikidata) ---
+    "rt_score_race_zscore": "Rotten Tomatoes Tomatometer Z-score relative to competitors in this race",
+    "rt_score_minus_race_max": "Gap between film's Rotten Tomatoes score and the race leader (0-100 scale)",
+    "film_duration_zscore_race": "Film runtime Z-score relative to competitors in this race",
+    "is_q4_release": "Film premiered/released in Q4 awards window (Oct–Dec)",
+    "is_english_language": "Film's original language includes English (Wikidata P364)",
+    "is_us_production": "Film's country of origin includes the United States (Wikidata P495)",
+    "is_major_prestige_distributor": "Distributed by a major studio or prestige awards campaigner (Wikidata P750)",
     # --- Historical Career Priors (strictly < Y) ---
     "prior_gg_noms_count": "Nominee's prior Golden Globe film nominations (years < Y)",
     "prior_gg_wins_count": "Nominee's prior Golden Globe film wins (years < Y)",
@@ -64,6 +88,52 @@ FEATURE_DESCRIPTIONS: dict[str, str] = {
 }
 
 FEATURE_COLUMNS: list[str] = list(FEATURE_DESCRIPTIONS.keys())
+
+BASE_FEATURE_COLUMNS: list[str] = [
+    c
+    for c in FEATURE_COLUMNS
+    if c
+    not in {
+        "critics_big3_exact_win_count",
+        "critics_big3_any_exact_win",
+        "critics_big3_film_win_count",
+        "critics_lafca_runner_up",
+        "nbr_top_ten_flag",
+        "cca_nom_same_role",
+        "cca_film_pic_nom",
+        "critics_exact_wins_vs_race_avg",
+        "cca_nom_vs_race_avg",
+        "rt_score_race_zscore",
+        "rt_score_minus_race_max",
+        "film_duration_zscore_race",
+        "is_q4_release",
+        "is_english_language",
+        "is_us_production",
+        "is_major_prestige_distributor",
+    }
+]
+
+TIER1_FEATURE_COLUMNS: list[str] = [
+    "critics_big3_exact_win_count",
+    "critics_big3_any_exact_win",
+    "critics_big3_film_win_count",
+    "critics_lafca_runner_up",
+    "nbr_top_ten_flag",
+    "cca_nom_same_role",
+    "cca_film_pic_nom",
+    "critics_exact_wins_vs_race_avg",
+    "cca_nom_vs_race_avg",
+]
+
+TIER2_FEATURE_COLUMNS: list[str] = [
+    "rt_score_race_zscore",
+    "rt_score_minus_race_max",
+    "film_duration_zscore_race",
+    "is_q4_release",
+    "is_english_language",
+    "is_us_production",
+    "is_major_prestige_distributor",
+]
 
 ACTING_CATEGORIES = {
     "Best Actor in a Motion Picture – Drama",
@@ -84,6 +154,38 @@ PICTURE_CATEGORIES = {
     "Best Picture",
 }
 
+MAJOR_PRESTIGE_DISTRIBUTORS = (
+    "universal",
+    "warner",
+    "sony",
+    "columbia",
+    "tristar",
+    "paramount",
+    "searchlight",
+    "20th century",
+    "twentieth century",
+    "disney",
+    "walt disney",
+    "buena vista",
+    "miramax",
+    "focus features",
+    "a24",
+    "neon",
+    "netflix",
+    "amazon",
+    "mgm",
+    "metro-goldwyn-mayer",
+    "apple",
+    "lionsgate",
+    "mubi",
+    "orion",
+    "united artists",
+    "dreamworks",
+    "weinstein",
+    "new line",
+    "fox",
+)
+
 
 def _split_ids(val: Any) -> list[str]:
     """Split pipe-delimited IMDb person IDs (e.g., directing duos 'nm1|nm2') cleanly."""
@@ -92,20 +194,119 @@ def _split_ids(val: Any) -> list[str]:
     return [tok.strip() for tok in str(val).split("|") if tok.strip()]
 
 
+def _norm_key(val: Any) -> str:
+    """Fold accents, punctuation, and whitespace for robust cross-source title/person matching."""
+    if pd.isna(val) or not str(val).strip():
+        return ""
+    s = unicodedata.normalize("NFKD", str(val))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = s.lower().strip()
+    s = re.sub(r"['’`\".,:;!?()\[\]]+", "", s)
+    s = re.sub(r"\s+", " ", s)
+    return s
+
+
 def _assert_no_forbidden_columns(df: pd.DataFrame, config: dict[str, Any]) -> None:
     """Firewall guard: reject DataFrames containing read-only baseline odds or target leaks."""
     forbidden = {c.lower() for c in config["firewall"]["forbidden_baseline_columns"]}
-    # Exclude target/result columns from this check ONLY on raw awards inputs;
-    # on the final feature matrix, NONE of `forbidden` may appear in FEATURE_COLUMNS.
     leak_cols = [c for c in FEATURE_COLUMNS if c.lower() in forbidden]
     if leak_cols:
         raise ValueError(f"LEAKAGE DETECTED: forbidden columns in FEATURE_COLUMNS: {leak_cols}")
+
+
+def _build_tier1_indices(
+    tier1_df: pd.DataFrame | None,
+) -> tuple[
+    dict[tuple[int, str, str], set[str]],
+    dict[tuple[int, str, str], set[str]],
+    dict[tuple[int, str, str], set[str]],
+]:
+    """Pre-index Tier 1 December critics' records by `(award_year, award_group, role_status)`.
+
+    Returns 3 lookup dicts mapping `(award_year, award_group, role_status)` to sets of:
+    - `film_wiki_idx`: normalized Wikipedia page titles of films
+    - `film_text_idx`: normalized display titles of films
+    - `entity_text_idx`: normalized person/film display names
+    """
+    film_wiki_idx: dict[tuple[int, str, str], set[str]] = {}
+    film_text_idx: dict[tuple[int, str, str], set[str]] = {}
+    entity_text_idx: dict[tuple[int, str, str], set[str]] = {}
+
+    if tier1_df is None or len(tier1_df) == 0:
+        return film_wiki_idx, film_text_idx, entity_text_idx
+
+    # Hard firewall check: Critics' Choice MUST NEVER carry winner status!
+    cca_non_nom = tier1_df[
+        (tier1_df["award_group"] == "cca") & (tier1_df["status"] != "nominated")
+    ]
+    if len(cca_non_nom) > 0:
+        raise ValueError(
+            f"LEAKAGE DETECTED: Critics' Choice rows with non-nominated status ({len(cca_non_nom)})"
+        )
+
+    for row in tier1_df.itertuples(index=False):
+        yr = int(row.award_year)
+        grp = str(row.award_group).strip().lower()
+        role = str(row.award_role).strip().lower()
+        status = str(row.status).strip().lower()
+        key = (yr, grp, f"{role}:{status}")
+
+        fw = _norm_key(getattr(row, "film_wiki", ""))
+        ft = _norm_key(getattr(row, "film_text", ""))
+        et = _norm_key(getattr(row, "entity_text", ""))
+
+        if fw:
+            film_wiki_idx.setdefault(key, set()).add(fw)
+        if ft:
+            film_text_idx.setdefault(key, set()).add(ft)
+        if et:
+            entity_text_idx.setdefault(key, set()).add(et)
+            # Also index individual tokens for directing duos like "Javier Ambrossi and Javier Calvo"
+            for part in re.split(r"\band\b|&|\|", et):
+                p = part.strip()
+                if len(p) >= 4:
+                    entity_text_idx.setdefault(key, set()).add(p)
+
+    return film_wiki_idx, film_text_idx, entity_text_idx
+
+
+def _tier1_matches_film(
+    award_year: int,
+    group: str,
+    role_status: str,
+    film_wiki_norm: str,
+    film_title_norm: str,
+    film_wiki_idx: dict[tuple[int, str, str], set[str]],
+    film_text_idx: dict[tuple[int, str, str], set[str]],
+) -> bool:
+    key = (award_year, group, role_status)
+    if film_wiki_norm and film_wiki_norm in film_wiki_idx.get(key, ()):
+        return True
+    if film_title_norm and film_title_norm in film_text_idx.get(key, ()):
+        return True
+    return False
+
+
+def _tier1_matches_person(
+    award_year: int,
+    group: str,
+    role_status: str,
+    nominee_names_norm: list[str],
+    entity_text_idx: dict[tuple[int, str, str], set[str]],
+) -> bool:
+    key = (award_year, group, role_status)
+    candidates = entity_text_idx.get(key, ())
+    if not candidates:
+        return False
+    return any(n in candidates for n in nominee_names_norm if n)
 
 
 def build_feature_table(
     main_df: pd.DataFrame,
     core7_df: pd.DataFrame,
     config: dict[str, Any],
+    tier1_critics_df: pd.DataFrame | None = None,
+    tier2_metadata_df: pd.DataFrame | None = None,
 ) -> pd.DataFrame:
     """Build the complete point-in-time feature table for every row in `core7_df`.
 
@@ -113,10 +314,12 @@ def build_feature_table(
         main_df: All `scope == 'main'` rows from `film-awards-db` (with `category_group`).
         core7_df: Filtered 7-core-category Golden Globes modeling panel (1957-2027).
         config: Loaded YAML config dictionary.
+        tier1_critics_df: Optional DataFrame of pre-Jan 2 December critics' precursors.
+        tier2_metadata_df: Optional DataFrame of Wikidata release-locked film metadata.
 
     Returns:
         DataFrame containing identifier columns, `won` target (NaN for 2027), and all
-        33 leak-free columns in `FEATURE_COLUMNS`.
+        leak-free columns in `FEATURE_COLUMNS`.
     """
     _assert_no_forbidden_columns(core7_df, config)
 
@@ -126,7 +329,6 @@ def build_feature_table(
     fest_lookback = int(config["firewall"]["festival_lookback_years"])
     post_hfpa_start = int(config["event"]["post_hfpa_start_year"])
 
-    # Verify firewall config never accidentally allows BAFTA/Oscars as Golden Globes precursors
     overlap = allowed_festivals & forbidden_awards
     if overlap:
         raise ValueError(f"Firewall violation: forbidden awards in precursor list: {overlap}")
@@ -140,7 +342,6 @@ def build_feature_table(
     # 1A. Same-year film nomination structure — STRICTLY uses nominations, NEVER `result`!
     gg_noms_only = gg_all.drop(columns=["result"]).copy()
 
-    # Film-level aggregates per (ceremony_year, imdb)
     gg_noms_only["is_dir"] = (gg_noms_only["category"] == "Best Director").astype(int)
     gg_noms_only["is_sp"] = (gg_noms_only["category"] == "Best Screenplay").astype(int)
     gg_noms_only["is_pic"] = gg_noms_only["category"].isin(PICTURE_CATEGORIES).astype(int)
@@ -166,8 +367,7 @@ def build_feature_table(
         & (film_year_stats["film_has_screenplay_nod"] == 0)
     ).astype(int)
 
-    # 1B. Same-year person nomination counts (to detect double-nominated actors/directors)
-    # Explode pipe-separated `nominee_imdb` tokens so directing duos get exact per-person counts.
+    # 1B. Same-year person nomination counts (vote-splitting signal)
     person_year_all_counts: dict[tuple[int, str], int] = {}
     person_year_act_dir_counts: dict[tuple[int, str], int] = {}
 
@@ -182,8 +382,7 @@ def build_feature_table(
             if cat in ACTING_OR_DIR_CATEGORIES:
                 person_year_act_dir_counts[key] = person_year_act_dir_counts.get(key, 0) + 1
 
-    # 1C. Historical career index per person (strictly keyed by ceremony_year so lookups
-    # can enforce `prior_year < target_year` with zero chance of same-year or future leakage!)
+    # 1C. Historical career index per person (strictly `< target_year` on lookup)
     person_history: dict[str, list[tuple[int, bool]]] = {}
     for yr, res, nimdb in zip(
         gg_all["ceremony_year"], gg_all["result"], gg_all["nominee_imdb"]
@@ -194,13 +393,11 @@ def build_feature_table(
 
     # -------------------------------------------------------------------------
     # 2. Pre-index Pre-Globes Major Festivals ONLY (Cannes, Venice, Berlin)
-    # STRICT FIREWALL: BAFTA and Oscars are completely excluded here.
     # -------------------------------------------------------------------------
     fest_df = main_df[main_df["award"].isin(allowed_festivals)].copy()
     fest_df = fest_df[~fest_df["award"].isin(forbidden_awards)].copy()
     fest_df["ceremony_year"] = fest_df["ceremony_year"].astype(int)
 
-    # Index festival events by film IMDb ID -> list of dicts with year, group, result, person_ids
     film_fest_events: dict[str, list[dict[str, Any]]] = {}
     for yr, grp, res, film_imdb, nimdb in zip(
         fest_df["ceremony_year"],
@@ -221,12 +418,16 @@ def build_feature_table(
         )
 
     # -------------------------------------------------------------------------
-    # 3. Assemble per-row features on `core7_df`
+    # 3. Pre-index Tier 1 December Critics' Precursors & Tier 2 Wikidata Metadata
+    # -------------------------------------------------------------------------
+    film_wiki_idx, film_text_idx, entity_text_idx = _build_tier1_indices(tier1_critics_df)
+
+    # -------------------------------------------------------------------------
+    # 4. Assemble per-row features on `core7_df`
     # -------------------------------------------------------------------------
     df = core7_df.copy()
     df = df.merge(film_year_stats, on=["ceremony_year", "imdb"], how="left")
 
-    # Fill any edge-case NaNs cleanly (though our audit showed 0 missing film IMDb IDs)
     for col in [
         "film_total_gg_noms",
         "film_has_director_nod",
@@ -238,7 +439,22 @@ def build_feature_table(
     ]:
         df[col] = df[col].fillna(0).astype(int)
 
-    # Compute person double-nom flags, festival signals, and strictly-prior career priors
+    # Merge Tier 2 Wikidata metadata by exact `wikidata` QID
+    if tier2_metadata_df is not None and len(tier2_metadata_df) > 0:
+        t2 = tier2_metadata_df.drop_duplicates(subset=["wikidata"], keep="last").copy()
+        df = df.merge(t2, on="wikidata", how="left")
+    else:
+        for col in [
+            "min_pub_date",
+            "duration_min",
+            "original_languages",
+            "countries",
+            "distributors",
+            "rt_tomatometer",
+            "metacritic_score",
+        ]:
+            df[col] = np.nan
+
     person_double_nom = []
     person_other_act_dir = []
 
@@ -248,6 +464,14 @@ def build_feature_table(
     fest_dir_prize = []
     fest_act_prize = []
     fest_any_prize = []
+
+    t1_exact_wins = []
+    t1_any_exact_win = []
+    t1_film_wins = []
+    t1_lafca_ru = []
+    t1_nbr_top10 = []
+    t1_cca_same = []
+    t1_cca_pic = []
 
     prior_noms = []
     prior_wins = []
@@ -261,6 +485,7 @@ def build_feature_table(
 
     for row in df.itertuples(index=False):
         target_year = int(row.ceremony_year)
+        precursor_year = target_year - 1  # Strictly Dec of Y-1 (< Jan 2 of Y!)
         film_imdb = str(row.imdb).strip() if pd.notna(row.imdb) else ""
         is_person = bool(row.is_person_category)
         pids = _split_ids(row.nominee_imdb) if is_person else []
@@ -305,18 +530,10 @@ def build_feature_table(
                 if grp in jury_groups:
                     jury_won = 1
                 if grp == "Best Director":
-                    # For Director races, match if film won OR director IDs overlap
                     dir_won = 1
-                if grp in acting_groups:
-                    # For acting prizes, require person ID match on acting rows (so a film's
-                    # Best Actor Volpi Cup doesn't falsely boost the film's Best Actress nominee!)
-                    if row.category_kind == "acting":
-                        if pid_set and (pid_set & ev["person_ids"]):
-                            act_won = 1
-                    else:
-                        # For non-acting rows (Picture/Director), film having a festival acting prize
-                        # is a general film prestige signal — keep act_won focused on person-matched acting!
-                        pass
+                if grp in acting_groups and row.category_kind == "acting":
+                    if pid_set and (pid_set & ev["person_ids"]):
+                        act_won = 1
 
         fest_in_comp.append(in_comp)
         fest_top_prize.append(top_won)
@@ -325,9 +542,87 @@ def build_feature_table(
         fest_act_prize.append(act_won)
         fest_any_prize.append(any_won)
 
+        # --- Tier 1 December Critics' Precursors (STRICTLY `award_year == target_year - 1`) ---
+        film_wiki_n = _norm_key(getattr(row, "wikipedia", ""))
+        film_title_n = _norm_key(row.film)
+        nom_names_n = [_norm_key(p) for p in str(row.nominee_display).split("|") if p.strip()]
+        cid = str(row.category_id)
+
+        # Film-level Big-3 Best Film wins + NBR Top 10 + CCA Best Picture nomination
+        f_wins = 0
+        for g in ("nyfcc", "lafca", "nbr"):
+            if _tier1_matches_film(
+                precursor_year, g, "film:won", film_wiki_n, film_title_n, film_wiki_idx, film_text_idx
+            ):
+                f_wins += 1
+        nbr10 = int(
+            _tier1_matches_film(
+                precursor_year, "nbr", "top_ten:won", film_wiki_n, film_title_n, film_wiki_idx, film_text_idx
+            )
+            or _tier1_matches_film(
+                precursor_year, "nbr", "film:won", film_wiki_n, film_title_n, film_wiki_idx, film_text_idx
+            )
+        )
+        cca_pic = int(
+            _tier1_matches_film(
+                precursor_year, "cca", "film:nominated", film_wiki_n, film_title_n, film_wiki_idx, film_text_idx
+            )
+        )
+
+        # Role-specific Big-3 wins + CCA same-role nomination + LAFCA runner-up
+        exact_wins = 0
+        lafca_ru = 0
+        cca_same = 0
+
+        if row.category_kind == "picture":
+            exact_wins = f_wins
+            cca_same = cca_pic
+        elif row.category_kind == "director":
+            for g in ("nyfcc", "lafca", "nbr"):
+                if _tier1_matches_person(
+                    precursor_year, g, "director:won", nom_names_n, entity_text_idx
+                ):
+                    exact_wins += 1
+            cca_same = int(
+                _tier1_matches_person(
+                    precursor_year, "cca", "director:nominated", nom_names_n, entity_text_idx
+                )
+            )
+        else:
+            # Acting: map actor-* -> "actor", actress-* -> "actress"
+            act_role = "actor" if cid.startswith("actor") else "actress"
+            for g in ("nyfcc", "nbr"):
+                if _tier1_matches_person(
+                    precursor_year, g, f"{act_role}:won", nom_names_n, entity_text_idx
+                ):
+                    exact_wins += 1
+            # LAFCA used gendered actor/actress through 2021, then lead_performance from 2022+
+            if _tier1_matches_person(
+                precursor_year, "lafca", f"{act_role}:won", nom_names_n, entity_text_idx
+            ) or _tier1_matches_person(
+                precursor_year, "lafca", "lead_performance:won", nom_names_n, entity_text_idx
+            ):
+                exact_wins += 1
+            if _tier1_matches_person(
+                precursor_year, "lafca", "lead_performance:runner_up", nom_names_n, entity_text_idx
+            ):
+                lafca_ru = 1
+            cca_same = int(
+                _tier1_matches_person(
+                    precursor_year, "cca", f"{act_role}:nominated", nom_names_n, entity_text_idx
+                )
+            )
+
+        t1_exact_wins.append(exact_wins)
+        t1_any_exact_win.append(1 if exact_wins >= 1 else 0)
+        t1_film_wins.append(f_wins)
+        t1_lafca_ru.append(lafca_ru)
+        t1_nbr_top10.append(nbr10)
+        t1_cca_same.append(cca_same)
+        t1_cca_pic.append(cca_pic)
+
         # --- Historical Career Priors (STRICTLY `prior_year < target_year`) ---
         if is_person and pids:
-            # For directing duos (e.g., Ambrossi|Calvo), take max prior experience across credited members
             best_noms = 0
             best_wins = 0
             most_recent_win_year: int | None = None
@@ -374,6 +669,14 @@ def build_feature_table(
     df["fest_acting_prize_won"] = fest_act_prize
     df["fest_any_prize_won"] = fest_any_prize
 
+    df["critics_big3_exact_win_count"] = t1_exact_wins
+    df["critics_big3_any_exact_win"] = t1_any_exact_win
+    df["critics_big3_film_win_count"] = t1_film_wins
+    df["critics_lafca_runner_up"] = t1_lafca_ru
+    df["nbr_top_ten_flag"] = t1_nbr_top10
+    df["cca_nom_same_role"] = t1_cca_same
+    df["cca_film_pic_nom"] = t1_cca_pic
+
     df["prior_gg_noms_count"] = prior_noms
     df["prior_gg_wins_count"] = prior_wins
     df["has_prior_gg_win"] = has_prior_win
@@ -382,21 +685,44 @@ def build_feature_table(
     df["is_overdue_veteran"] = overdue_vet
 
     # -------------------------------------------------------------------------
-    # 4. Relative-to-Field Race Normalization (computed strictly within `race_id`)
-    # Why? A film with 5 nominations is a runaway frontrunner in a weak year where
-    # rivals have 2-3 nods, but an underdog in a year where rivals have 9-10 nods!
+    # 5. Tier 2 Release-Locked Metadata Features (Wikidata)
+    # -------------------------------------------------------------------------
+    # Parse release month from ISO date string `YYYY-MM-DD`
+    pub_month = pd.to_numeric(
+        df["min_pub_date"].astype(str).str.slice(5, 7), errors="coerce"
+    )
+    df["is_q4_release"] = pub_month.isin([10, 11, 12]).astype(int)
+
+    langs_lower = df["original_languages"].fillna("").astype(str).str.lower()
+    df["is_english_language"] = langs_lower.str.contains("english", regex=False).astype(int)
+
+    countries_lower = df["countries"].fillna("").astype(str).str.lower()
+    df["is_us_production"] = countries_lower.str.contains("united states", regex=False).astype(int)
+
+    dist_lower = df["distributors"].fillna("").astype(str).str.lower()
+    df["is_major_prestige_distributor"] = dist_lower.apply(
+        lambda s: 1 if any(tok in s for tok in MAJOR_PRESTIGE_DISTRIBUTORS) else 0
+    ).astype(int)
+
+    # Impute missing RT scores and runtimes with the *within-race mean* (neutral 0 relative edge!)
+    rt_num = pd.to_numeric(df["rt_tomatometer"], errors="coerce")
+    race_rt_mean = rt_num.groupby(df["race_id"]).transform("mean").fillna(80.0)
+    rt_imputed = rt_num.fillna(race_rt_mean)
+
+    dur_num = pd.to_numeric(df["duration_min"], errors="coerce")
+    race_dur_mean = dur_num.groupby(df["race_id"]).transform("mean").fillna(115.0)
+    dur_imputed = dur_num.fillna(race_dur_mean)
+
+    # -------------------------------------------------------------------------
+    # 6. Relative-to-Field Race Normalization (computed strictly within `race_id`)
     # -------------------------------------------------------------------------
     grp = df.groupby("race_id")
     df["num_nominees_in_race"] = grp["row_id"].transform("count").astype(int)
-
-    # Descending rank: 1.0 = most nominated film in the race (ties get average rank)
     df["film_noms_race_rank"] = grp["film_total_gg_noms"].rank(ascending=False, method="average")
 
-    # Share of total nominations held by nominees in this race
     race_noms_sum = grp["film_total_gg_noms"].transform("sum").clip(lower=1)
     df["film_noms_race_share"] = df["film_total_gg_noms"] / race_noms_sum
 
-    # Within-race Z-score (0.0 when all nominees in a race have identical nomination counts)
     race_noms_mean = grp["film_total_gg_noms"].transform("mean")
     race_noms_std = grp["film_total_gg_noms"].transform("std").fillna(0.0)
     df["film_noms_race_zscore"] = np.where(
@@ -405,35 +731,58 @@ def build_feature_table(
         0.0,
     )
 
-    # Gap to the top-nominated film in the race (0 = leader, negative = trailing)
     race_noms_max = grp["film_total_gg_noms"].transform("max")
     df["film_noms_minus_race_max"] = df["film_total_gg_noms"] - race_noms_max
 
-    # Sole leader flag: equals race_max AND only 1 nominee in the race achieved race_max
     is_at_max = (df["film_total_gg_noms"] == race_noms_max).astype(int)
     n_at_max = is_at_max.groupby(df["race_id"]).transform("sum")
     df["is_sole_noms_leader"] = ((is_at_max == 1) & (n_at_max == 1)).astype(int)
 
-    # Relative Picture-nod advantage and relative festival-prize advantage
     race_pic_avg = grp["film_has_picture_nod"].transform("mean")
     df["film_has_picture_nod_vs_race_avg"] = df["film_has_picture_nod"] - race_pic_avg
 
     race_fest_avg = grp["fest_any_prize_won"].transform("mean")
     df["fest_prize_relative_to_race"] = df["fest_any_prize_won"] - race_fest_avg
 
-    # Domain interaction terms (crucial for linear Logistic Regression!)
+    # Relative Tier 1 Critics signals within each race
+    race_crit_avg = grp["critics_big3_exact_win_count"].transform("mean")
+    df["critics_exact_wins_vs_race_avg"] = df["critics_big3_exact_win_count"] - race_crit_avg
+
+    race_cca_avg = grp["cca_nom_same_role"].transform("mean")
+    df["cca_nom_vs_race_avg"] = df["cca_nom_same_role"] - race_cca_avg
+
+    # Relative Tier 2 RT score & runtime within each race
+    rt_mean_r = rt_imputed.groupby(df["race_id"]).transform("mean")
+    rt_std_r = rt_imputed.groupby(df["race_id"]).transform("std").fillna(0.0)
+    df["rt_score_race_zscore"] = np.where(
+        rt_std_r > 1e-9,
+        (rt_imputed - rt_mean_r) / rt_std_r,
+        0.0,
+    )
+    rt_max_r = rt_imputed.groupby(df["race_id"]).transform("max")
+    df["rt_score_minus_race_max"] = rt_imputed - rt_max_r
+
+    dur_mean_r = dur_imputed.groupby(df["race_id"]).transform("mean")
+    dur_std_r = dur_imputed.groupby(df["race_id"]).transform("std").fillna(0.0)
+    df["film_duration_zscore_race"] = np.where(
+        dur_std_r > 1e-9,
+        (dur_imputed - dur_mean_r) / dur_std_r,
+        0.0,
+    )
+
+    # Domain interaction terms
     is_picture = (df["category_kind"] == "picture").astype(int)
     is_acting = (df["category_kind"] == "acting").astype(int)
     df["picture_x_missing_dir_and_sp"] = is_picture * df["film_missing_dir_and_sp"]
     df["acting_x_has_picture_nod"] = is_acting * df["film_has_picture_nod"]
 
     # -------------------------------------------------------------------------
-    # 5. Era Flag (post-2023 expanded voting body vs legacy HFPA)
+    # 7. Era Flag (post-2023 expanded voting body vs legacy HFPA)
     # -------------------------------------------------------------------------
     df["is_post_hfpa_era"] = (df["ceremony_year"] >= post_hfpa_start).astype(int)
     df["post_hfpa_x_non_english"] = df["is_post_hfpa_era"] * df["film_is_non_english_nod"]
 
-    # Final safety verification: no NaNs or infs in any feature column
+    # Final safety verification
     feat_matrix = df[FEATURE_COLUMNS]
     if feat_matrix.isna().any().any():
         bad_cols = feat_matrix.columns[feat_matrix.isna().any()].tolist()

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T07:37:37.530361+00:00",
+  "generated_at_utc": "2026-12-29T22:41:15.172817+00:00",
   "event": {
     "id": "globes_2027",
     "name": "84th Annual Golden Globe Awards",
@@ -196,94 +196,94 @@
       "model_1_logistic": {
         "n_races": 119,
         "n_nominees": 617,
-        "brier_nominee": 0.13627,
-        "brier_race": 0.70652,
-        "log_loss_race": 1.39132,
-        "log_loss_nominee": 0.42835,
-        "top1_accuracy": 0.4202,
-        "ece": 0.02774,
+        "brier_nominee": 0.12182,
+        "brier_race": 0.63162,
+        "log_loss_race": 1.27233,
+        "log_loss_nominee": 0.39124,
+        "top1_accuracy": 0.5126,
+        "ece": 0.0182,
         "calibration_bins": [
           {
             "bucket": "0%–10%",
-            "count": 161,
-            "mean_pred_pct": 6.4,
-            "actual_win_pct": 4.3,
-            "gap_pp": -2.0
+            "count": 278,
+            "mean_pred_pct": 4.5,
+            "actual_win_pct": 6.5,
+            "gap_pp": 2.0
           },
           {
             "bucket": "10%–20%",
-            "count": 229,
-            "mean_pred_pct": 14.6,
-            "actual_win_pct": 13.5,
-            "gap_pp": -1.1
+            "count": 126,
+            "mean_pred_pct": 14.1,
+            "actual_win_pct": 11.9,
+            "gap_pp": -2.2
           },
           {
             "bucket": "20%–35%",
-            "count": 146,
-            "mean_pred_pct": 26.2,
-            "actual_win_pct": 31.5,
-            "gap_pp": 5.3
+            "count": 98,
+            "mean_pred_pct": 27.4,
+            "actual_win_pct": 27.6,
+            "gap_pp": 0.1
           },
           {
             "bucket": "35%–50%",
             "count": 58,
-            "mean_pred_pct": 41.0,
-            "actual_win_pct": 36.2,
-            "gap_pp": -4.8
+            "mean_pred_pct": 41.9,
+            "actual_win_pct": 39.7,
+            "gap_pp": -2.3
           },
           {
             "bucket": "50%–100%",
-            "count": 23,
-            "mean_pred_pct": 57.4,
-            "actual_win_pct": 60.9,
-            "gap_pp": 3.5
+            "count": 57,
+            "mean_pred_pct": 65.9,
+            "actual_win_pct": 63.2,
+            "gap_pp": -2.7
           }
         ]
       },
       "model_2_lightgbm": {
         "n_races": 119,
         "n_nominees": 617,
-        "brier_nominee": 0.13898,
-        "brier_race": 0.7206,
-        "log_loss_race": 1.43356,
-        "log_loss_nominee": 0.4382,
-        "top1_accuracy": 0.395,
-        "ece": 0.02427,
+        "brier_nominee": 0.1237,
+        "brier_race": 0.64135,
+        "log_loss_race": 1.28545,
+        "log_loss_nominee": 0.39625,
+        "top1_accuracy": 0.4706,
+        "ece": 0.02022,
         "calibration_bins": [
           {
             "bucket": "0%–10%",
-            "count": 130,
-            "mean_pred_pct": 7.8,
-            "actual_win_pct": 3.1,
-            "gap_pp": -4.7
+            "count": 299,
+            "mean_pred_pct": 5.2,
+            "actual_win_pct": 6.7,
+            "gap_pp": 1.5
           },
           {
             "bucket": "10%–20%",
-            "count": 259,
-            "mean_pred_pct": 13.6,
-            "actual_win_pct": 14.7,
-            "gap_pp": 1.0
+            "count": 123,
+            "mean_pred_pct": 14.0,
+            "actual_win_pct": 15.4,
+            "gap_pp": 1.4
           },
           {
             "bucket": "20%–35%",
-            "count": 154,
-            "mean_pred_pct": 26.6,
-            "actual_win_pct": 27.9,
-            "gap_pp": 1.3
+            "count": 74,
+            "mean_pred_pct": 27.0,
+            "actual_win_pct": 27.0,
+            "gap_pp": -0.0
           },
           {
             "bucket": "35%–50%",
-            "count": 59,
+            "count": 54,
             "mean_pred_pct": 41.3,
-            "actual_win_pct": 39.0,
-            "gap_pp": -2.3
+            "actual_win_pct": 37.0,
+            "gap_pp": -4.3
           },
           {
             "bucket": "50%–100%",
-            "count": 15,
-            "mean_pred_pct": 54.9,
-            "actual_win_pct": 73.3,
-            "gap_pp": 18.4
+            "count": 67,
+            "mean_pred_pct": 65.5,
+            "actual_win_pct": 59.7,
+            "gap_pp": -5.8
           }
         ]
       }
@@ -386,94 +386,94 @@
       "model_1_logistic": {
         "n_races": 21,
         "n_nominees": 126,
-        "brier_nominee": 0.11621,
-        "brier_race": 0.69723,
-        "log_loss_race": 1.29087,
-        "log_loss_nominee": 0.3546,
-        "top1_accuracy": 0.381,
-        "ece": 0.06711,
+        "brier_nominee": 0.09585,
+        "brier_race": 0.57511,
+        "log_loss_race": 1.11815,
+        "log_loss_nominee": 0.30752,
+        "top1_accuracy": 0.5238,
+        "ece": 0.06024,
         "calibration_bins": [
           {
             "bucket": "0%–10%",
-            "count": 57,
-            "mean_pred_pct": 4.9,
-            "actual_win_pct": 0.0,
-            "gap_pp": -4.9
+            "count": 61,
+            "mean_pred_pct": 5.0,
+            "actual_win_pct": 1.6,
+            "gap_pp": -3.4
           },
           {
             "bucket": "10%–20%",
-            "count": 31,
-            "mean_pred_pct": 14.9,
-            "actual_win_pct": 19.4,
-            "gap_pp": 4.5
+            "count": 27,
+            "mean_pred_pct": 13.8,
+            "actual_win_pct": 7.4,
+            "gap_pp": -6.4
           },
           {
             "bucket": "20%–35%",
-            "count": 20,
-            "mean_pred_pct": 25.8,
-            "actual_win_pct": 40.0,
-            "gap_pp": 14.2
+            "count": 22,
+            "mean_pred_pct": 27.8,
+            "actual_win_pct": 36.4,
+            "gap_pp": 8.6
           },
           {
             "bucket": "35%–50%",
-            "count": 11,
-            "mean_pred_pct": 38.7,
-            "actual_win_pct": 36.4,
-            "gap_pp": -2.4
+            "count": 6,
+            "mean_pred_pct": 37.4,
+            "actual_win_pct": 50.0,
+            "gap_pp": 12.6
           },
           {
             "bucket": "50%–100%",
-            "count": 7,
-            "mean_pred_pct": 59.4,
-            "actual_win_pct": 42.9,
-            "gap_pp": -16.6
+            "count": 10,
+            "mean_pred_pct": 58.5,
+            "actual_win_pct": 70.0,
+            "gap_pp": 11.5
           }
         ]
       },
       "model_2_lightgbm": {
         "n_races": 21,
         "n_nominees": 126,
-        "brier_nominee": 0.11707,
-        "brier_race": 0.70241,
-        "log_loss_race": 1.38375,
-        "log_loss_nominee": 0.3686,
-        "top1_accuracy": 0.4286,
-        "ece": 0.08259,
+        "brier_nominee": 0.0979,
+        "brier_race": 0.58738,
+        "log_loss_race": 1.18124,
+        "log_loss_nominee": 0.31924,
+        "top1_accuracy": 0.5238,
+        "ece": 0.05135,
         "calibration_bins": [
           {
             "bucket": "0%–10%",
-            "count": 48,
-            "mean_pred_pct": 6.9,
-            "actual_win_pct": 0.0,
-            "gap_pp": -6.9
+            "count": 64,
+            "mean_pred_pct": 5.9,
+            "actual_win_pct": 1.6,
+            "gap_pp": -4.4
           },
           {
             "bucket": "10%–20%",
-            "count": 43,
+            "count": 28,
             "mean_pred_pct": 13.3,
-            "actual_win_pct": 16.3,
-            "gap_pp": 2.9
+            "actual_win_pct": 17.9,
+            "gap_pp": 4.5
           },
           {
             "bucket": "20%–35%",
-            "count": 20,
-            "mean_pred_pct": 26.2,
-            "actual_win_pct": 45.0,
-            "gap_pp": 18.8
+            "count": 16,
+            "mean_pred_pct": 27.8,
+            "actual_win_pct": 25.0,
+            "gap_pp": -2.8
           },
           {
             "bucket": "35%–50%",
-            "count": 12,
-            "mean_pred_pct": 40.8,
-            "actual_win_pct": 25.0,
-            "gap_pp": -15.8
+            "count": 10,
+            "mean_pred_pct": 40.6,
+            "actual_win_pct": 50.0,
+            "gap_pp": 9.4
           },
           {
             "bucket": "50%–100%",
-            "count": 3,
-            "mean_pred_pct": 60.6,
-            "actual_win_pct": 66.7,
-            "gap_pp": 6.0
+            "count": 8,
+            "mean_pred_pct": 62.1,
+            "actual_win_pct": 75.0,
+            "gap_pp": 12.9
           }
         ]
       }
@@ -1145,329 +1145,329 @@
         "actor-comedy": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.1405,
-          "brier_race": 0.72731,
-          "log_loss_race": 1.44636,
-          "log_loss_nominee": 0.4417,
-          "top1_accuracy": 0.4118,
-          "ece": 0.05538,
+          "brier_nominee": 0.11592,
+          "brier_race": 0.60006,
+          "log_loss_race": 1.22071,
+          "log_loss_nominee": 0.37582,
+          "top1_accuracy": 0.5882,
+          "ece": 0.10229,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 20,
-              "mean_pred_pct": 7.6,
-              "actual_win_pct": 5.0,
-              "gap_pp": -2.6
+              "count": 39,
+              "mean_pred_pct": 3.8,
+              "actual_win_pct": 7.7,
+              "gap_pp": 3.9
             },
             {
               "bucket": "10%–20%",
-              "count": 35,
-              "mean_pred_pct": 13.7,
-              "actual_win_pct": 20.0,
-              "gap_pp": 6.3
+              "count": 19,
+              "mean_pred_pct": 13.4,
+              "actual_win_pct": 0.0,
+              "gap_pp": -13.4
             },
             {
               "bucket": "20%–35%",
-              "count": 23,
-              "mean_pred_pct": 25.8,
-              "actual_win_pct": 21.7,
-              "gap_pp": -4.1
+              "count": 17,
+              "mean_pred_pct": 25.4,
+              "actual_win_pct": 41.2,
+              "gap_pp": 15.8
             },
             {
               "bucket": "35%–50%",
-              "count": 7,
-              "mean_pred_pct": 42.5,
-              "actual_win_pct": 28.6,
-              "gap_pp": -14.0
+              "count": 2,
+              "mean_pred_pct": 35.6,
+              "actual_win_pct": 50.0,
+              "gap_pp": 14.4
             },
             {
               "bucket": "50%–100%",
-              "count": 3,
-              "mean_pred_pct": 58.9,
-              "actual_win_pct": 66.7,
-              "gap_pp": 7.8
+              "count": 11,
+              "mean_pred_pct": 72.4,
+              "actual_win_pct": 54.5,
+              "gap_pp": -17.8
             }
           ]
         },
         "actor-drama": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.14025,
-          "brier_race": 0.726,
-          "log_loss_race": 1.45003,
-          "log_loss_nominee": 0.44346,
-          "top1_accuracy": 0.4118,
-          "ece": 0.03371,
+          "brier_nominee": 0.13288,
+          "brier_race": 0.68785,
+          "log_loss_race": 1.4337,
+          "log_loss_nominee": 0.42946,
+          "top1_accuracy": 0.4706,
+          "ece": 0.08417,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 29,
-              "mean_pred_pct": 6.9,
-              "actual_win_pct": 10.3,
-              "gap_pp": 3.4
+              "count": 46,
+              "mean_pred_pct": 4.4,
+              "actual_win_pct": 8.7,
+              "gap_pp": 4.3
             },
             {
               "bucket": "10%–20%",
-              "count": 28,
-              "mean_pred_pct": 13.8,
-              "actual_win_pct": 10.7,
-              "gap_pp": -3.1
+              "count": 11,
+              "mean_pred_pct": 14.4,
+              "actual_win_pct": 27.3,
+              "gap_pp": 12.9
             },
             {
               "bucket": "20%–35%",
-              "count": 14,
-              "mean_pred_pct": 25.6,
-              "actual_win_pct": 28.6,
-              "gap_pp": 3.0
+              "count": 11,
+              "mean_pred_pct": 28.2,
+              "actual_win_pct": 9.1,
+              "gap_pp": -19.1
             },
             {
               "bucket": "35%–50%",
-              "count": 12,
-              "mean_pred_pct": 41.0,
-              "actual_win_pct": 41.7,
-              "gap_pp": 0.7
+              "count": 13,
+              "mean_pred_pct": 43.1,
+              "actual_win_pct": 30.8,
+              "gap_pp": -12.3
             },
             {
               "bucket": "50%–100%",
-              "count": 5,
-              "mean_pred_pct": 52.4,
-              "actual_win_pct": 40.0,
-              "gap_pp": -12.4
+              "count": 7,
+              "mean_pred_pct": 67.2,
+              "actual_win_pct": 71.4,
+              "gap_pp": 4.2
             }
           ]
         },
         "actress-comedy": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.13402,
-          "brier_race": 0.69375,
-          "log_loss_race": 1.32534,
-          "log_loss_nominee": 0.41619,
-          "top1_accuracy": 0.5294,
-          "ece": 0.05215,
+          "brier_nominee": 0.09174,
+          "brier_race": 0.4749,
+          "log_loss_race": 0.91935,
+          "log_loss_nominee": 0.299,
+          "top1_accuracy": 0.6471,
+          "ece": 0.0712,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 21,
-              "mean_pred_pct": 6.9,
-              "actual_win_pct": 0.0,
-              "gap_pp": -6.9
+              "count": 45,
+              "mean_pred_pct": 4.6,
+              "actual_win_pct": 2.2,
+              "gap_pp": -2.4
             },
             {
               "bucket": "10%–20%",
-              "count": 32,
-              "mean_pred_pct": 14.3,
-              "actual_win_pct": 12.5,
-              "gap_pp": -1.8
+              "count": 13,
+              "mean_pred_pct": 14.8,
+              "actual_win_pct": 15.4,
+              "gap_pp": 0.6
             },
             {
               "bucket": "20%–35%",
-              "count": 28,
-              "mean_pred_pct": 26.4,
-              "actual_win_pct": 32.1,
-              "gap_pp": 5.7
+              "count": 14,
+              "mean_pred_pct": 29.0,
+              "actual_win_pct": 14.3,
+              "gap_pp": -14.7
             },
             {
               "bucket": "35%–50%",
-              "count": 3,
-              "mean_pred_pct": 43.8,
-              "actual_win_pct": 66.7,
-              "gap_pp": 22.9
+              "count": 7,
+              "mean_pred_pct": 42.8,
+              "actual_win_pct": 71.4,
+              "gap_pp": 28.7
             },
             {
               "bucket": "50%–100%",
-              "count": 4,
-              "mean_pred_pct": 56.9,
-              "actual_win_pct": 50.0,
-              "gap_pp": -6.9
+              "count": 9,
+              "mean_pred_pct": 66.2,
+              "actual_win_pct": 77.8,
+              "gap_pp": 11.6
             }
           ]
         },
         "actress-drama": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.1521,
-          "brier_race": 0.78734,
-          "log_loss_race": 1.56549,
-          "log_loss_nominee": 0.47414,
-          "top1_accuracy": 0.2941,
-          "ece": 0.05984,
+          "brier_nominee": 0.13344,
+          "brier_race": 0.69074,
+          "log_loss_race": 1.42279,
+          "log_loss_nominee": 0.43069,
+          "top1_accuracy": 0.4706,
+          "ece": 0.0475,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 19,
-              "mean_pred_pct": 6.9,
-              "actual_win_pct": 5.3,
-              "gap_pp": -1.6
+              "count": 40,
+              "mean_pred_pct": 4.8,
+              "actual_win_pct": 10.0,
+              "gap_pp": 5.2
             },
             {
               "bucket": "10%–20%",
-              "count": 38,
-              "mean_pred_pct": 14.7,
-              "actual_win_pct": 15.8,
-              "gap_pp": 1.1
+              "count": 13,
+              "mean_pred_pct": 13.8,
+              "actual_win_pct": 7.7,
+              "gap_pp": -6.1
             },
             {
               "bucket": "20%–35%",
-              "count": 18,
-              "mean_pred_pct": 26.5,
-              "actual_win_pct": 38.9,
-              "gap_pp": 12.4
+              "count": 19,
+              "mean_pred_pct": 26.2,
+              "actual_win_pct": 21.1,
+              "gap_pp": -5.2
             },
             {
               "bucket": "35%–50%",
-              "count": 13,
-              "mean_pred_pct": 41.0,
-              "actual_win_pct": 23.1,
-              "gap_pp": -17.9
+              "count": 7,
+              "mean_pred_pct": 42.6,
+              "actual_win_pct": 42.9,
+              "gap_pp": 0.3
             },
             {
               "bucket": "50%–100%",
-              "count": 0,
-              "mean_pred_pct": null,
-              "actual_win_pct": null,
-              "gap_pp": null
+              "count": 9,
+              "mean_pred_pct": 59.0,
+              "actual_win_pct": 55.6,
+              "gap_pp": -3.5
             }
           ]
         },
         "director": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.15656,
-          "brier_race": 0.81041,
-          "log_loss_race": 1.6136,
-          "log_loss_nominee": 0.4861,
-          "top1_accuracy": 0.1765,
-          "ece": 0.06486,
+          "brier_nominee": 0.13956,
+          "brier_race": 0.7224,
+          "log_loss_race": 1.43003,
+          "log_loss_nominee": 0.44022,
+          "top1_accuracy": 0.4118,
+          "ece": 0.03185,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 5,
-              "mean_pred_pct": 7.4,
-              "actual_win_pct": 0.0,
-              "gap_pp": -7.4
+              "count": 32,
+              "mean_pred_pct": 5.6,
+              "actual_win_pct": 9.4,
+              "gap_pp": 3.7
             },
             {
               "bucket": "10%–20%",
-              "count": 50,
-              "mean_pred_pct": 15.1,
-              "actual_win_pct": 14.0,
-              "gap_pp": -1.1
+              "count": 28,
+              "mean_pred_pct": 14.6,
+              "actual_win_pct": 10.7,
+              "gap_pp": -3.9
             },
             {
               "bucket": "20%–35%",
-              "count": 28,
-              "mean_pred_pct": 25.5,
-              "actual_win_pct": 35.7,
-              "gap_pp": 10.2
+              "count": 13,
+              "mean_pred_pct": 29.2,
+              "actual_win_pct": 30.8,
+              "gap_pp": 1.6
             },
             {
               "bucket": "35%–50%",
-              "count": 5,
-              "mean_pred_pct": 38.7,
-              "actual_win_pct": 0.0,
-              "gap_pp": -38.7
+              "count": 10,
+              "mean_pred_pct": 42.2,
+              "actual_win_pct": 40.0,
+              "gap_pp": -2.2
             },
             {
               "bucket": "50%–100%",
-              "count": 0,
-              "mean_pred_pct": null,
-              "actual_win_pct": null,
-              "gap_pp": null
+              "count": 5,
+              "mean_pred_pct": 61.9,
+              "actual_win_pct": 60.0,
+              "gap_pp": -1.9
             }
           ]
         },
         "picture-comedy": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.0999,
-          "brier_race": 0.51711,
-          "log_loss_race": 0.95926,
-          "log_loss_nominee": 0.31848,
+          "brier_nominee": 0.09357,
+          "brier_race": 0.48438,
+          "log_loss_race": 0.90519,
+          "log_loss_nominee": 0.29764,
           "top1_accuracy": 0.6471,
-          "ece": 0.07449,
+          "ece": 0.07552,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 45,
-              "mean_pred_pct": 5.9,
-              "actual_win_pct": 2.2,
-              "gap_pp": -3.7
+              "count": 44,
+              "mean_pred_pct": 3.8,
+              "actual_win_pct": 2.3,
+              "gap_pp": -1.6
             },
             {
               "bucket": "10%–20%",
-              "count": 17,
-              "mean_pred_pct": 15.4,
-              "actual_win_pct": 5.9,
-              "gap_pp": -9.6
+              "count": 15,
+              "mean_pred_pct": 13.6,
+              "actual_win_pct": 0.0,
+              "gap_pp": -13.6
             },
             {
               "bucket": "20%–35%",
-              "count": 7,
-              "mean_pred_pct": 30.2,
-              "actual_win_pct": 57.1,
-              "gap_pp": 27.0
+              "count": 10,
+              "mean_pred_pct": 28.6,
+              "actual_win_pct": 60.0,
+              "gap_pp": 31.4
             },
             {
               "bucket": "35%–50%",
               "count": 11,
-              "mean_pred_pct": 42.2,
-              "actual_win_pct": 45.5,
-              "gap_pp": 3.2
+              "mean_pred_pct": 41.8,
+              "actual_win_pct": 36.4,
+              "gap_pp": -5.4
             },
             {
               "bucket": "50%–100%",
               "count": 8,
-              "mean_pred_pct": 62.0,
+              "mean_pred_pct": 72.8,
               "actual_win_pct": 75.0,
-              "gap_pp": 13.0
+              "gap_pp": 2.2
             }
           ]
         },
         "picture-drama": {
           "n_races": 17,
           "n_nominees": 89,
-          "brier_nominee": 0.1306,
-          "brier_race": 0.68373,
-          "log_loss_race": 1.37919,
-          "log_loss_nominee": 0.4185,
-          "top1_accuracy": 0.4706,
-          "ece": 0.041,
+          "brier_nominee": 0.14536,
+          "brier_race": 0.76099,
+          "log_loss_race": 1.57456,
+          "log_loss_nominee": 0.46505,
+          "top1_accuracy": 0.3529,
+          "ece": 0.05936,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 22,
-              "mean_pred_pct": 4.2,
-              "actual_win_pct": 4.5,
-              "gap_pp": 0.4
+              "count": 32,
+              "mean_pred_pct": 4.9,
+              "actual_win_pct": 6.2,
+              "gap_pp": 1.4
             },
             {
               "bucket": "10%–20%",
-              "count": 29,
-              "mean_pred_pct": 15.6,
-              "actual_win_pct": 10.3,
-              "gap_pp": -5.2
+              "count": 27,
+              "mean_pred_pct": 14.1,
+              "actual_win_pct": 22.2,
+              "gap_pp": 8.1
             },
             {
               "bucket": "20%–35%",
-              "count": 28,
-              "mean_pred_pct": 26.1,
-              "actual_win_pct": 25.0,
-              "gap_pp": -1.1
+              "count": 14,
+              "mean_pred_pct": 26.7,
+              "actual_win_pct": 21.4,
+              "gap_pp": -5.3
             },
             {
               "bucket": "35%–50%",
-              "count": 7,
-              "mean_pred_pct": 38.4,
-              "actual_win_pct": 57.1,
-              "gap_pp": 18.7
+              "count": 8,
+              "mean_pred_pct": 40.2,
+              "actual_win_pct": 25.0,
+              "gap_pp": -15.2
             },
             {
               "bucket": "50%–100%",
-              "count": 3,
-              "mean_pred_pct": 52.2,
-              "actual_win_pct": 66.7,
-              "gap_pp": 14.5
+              "count": 8,
+              "mean_pred_pct": 58.6,
+              "actual_win_pct": 50.0,
+              "gap_pp": -8.6
             }
           ]
         }
@@ -1476,329 +1476,329 @@
         "actor-comedy": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.14714,
-          "brier_race": 0.76165,
-          "log_loss_race": 1.5299,
-          "log_loss_nominee": 0.46308,
-          "top1_accuracy": 0.4118,
-          "ece": 0.02479,
+          "brier_nominee": 0.1303,
+          "brier_race": 0.67447,
+          "log_loss_race": 1.32947,
+          "log_loss_nominee": 0.41035,
+          "top1_accuracy": 0.4706,
+          "ece": 0.03999,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 16,
-              "mean_pred_pct": 8.4,
-              "actual_win_pct": 6.2,
-              "gap_pp": -2.1
+              "count": 39,
+              "mean_pred_pct": 4.7,
+              "actual_win_pct": 7.7,
+              "gap_pp": 3.0
             },
             {
               "bucket": "10%–20%",
-              "count": 36,
-              "mean_pred_pct": 13.8,
-              "actual_win_pct": 16.7,
-              "gap_pp": 2.9
+              "count": 22,
+              "mean_pred_pct": 14.2,
+              "actual_win_pct": 13.6,
+              "gap_pp": -0.6
             },
             {
               "bucket": "20%–35%",
-              "count": 26,
-              "mean_pred_pct": 26.0,
-              "actual_win_pct": 23.1,
-              "gap_pp": -2.9
+              "count": 13,
+              "mean_pred_pct": 26.2,
+              "actual_win_pct": 30.8,
+              "gap_pp": 4.6
             },
             {
               "bucket": "35%–50%",
-              "count": 10,
-              "mean_pred_pct": 39.6,
-              "actual_win_pct": 40.0,
-              "gap_pp": 0.4
+              "count": 3,
+              "mean_pred_pct": 38.9,
+              "actual_win_pct": 33.3,
+              "gap_pp": -5.5
             },
             {
               "bucket": "50%–100%",
-              "count": 0,
-              "mean_pred_pct": null,
-              "actual_win_pct": null,
-              "gap_pp": null
+              "count": 11,
+              "mean_pred_pct": 67.9,
+              "actual_win_pct": 54.5,
+              "gap_pp": -13.4
             }
           ]
         },
         "actor-drama": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.14164,
-          "brier_race": 0.7332,
-          "log_loss_race": 1.45888,
-          "log_loss_nominee": 0.44584,
-          "top1_accuracy": 0.4706,
-          "ece": 0.05668,
+          "brier_nominee": 0.1422,
+          "brier_race": 0.73611,
+          "log_loss_race": 1.49019,
+          "log_loss_nominee": 0.45172,
+          "top1_accuracy": 0.3529,
+          "ece": 0.07072,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 18,
-              "mean_pred_pct": 7.6,
-              "actual_win_pct": 5.6,
-              "gap_pp": -2.0
+              "count": 48,
+              "mean_pred_pct": 4.9,
+              "actual_win_pct": 10.4,
+              "gap_pp": 5.5
             },
             {
               "bucket": "10%–20%",
-              "count": 38,
-              "mean_pred_pct": 13.0,
-              "actual_win_pct": 15.8,
-              "gap_pp": 2.8
+              "count": 11,
+              "mean_pred_pct": 14.0,
+              "actual_win_pct": 18.2,
+              "gap_pp": 4.1
             },
             {
               "bucket": "20%–35%",
-              "count": 19,
-              "mean_pred_pct": 27.0,
-              "actual_win_pct": 15.8,
+              "count": 6,
+              "mean_pred_pct": 27.9,
+              "actual_win_pct": 16.7,
               "gap_pp": -11.2
             },
             {
               "bucket": "35%–50%",
-              "count": 10,
-              "mean_pred_pct": 40.0,
-              "actual_win_pct": 50.0,
-              "gap_pp": 10.0
+              "count": 15,
+              "mean_pred_pct": 40.6,
+              "actual_win_pct": 33.3,
+              "gap_pp": -7.3
             },
             {
               "bucket": "50%–100%",
-              "count": 3,
-              "mean_pred_pct": 51.6,
-              "actual_win_pct": 66.7,
-              "gap_pp": 15.1
+              "count": 8,
+              "mean_pred_pct": 66.8,
+              "actual_win_pct": 50.0,
+              "gap_pp": -16.8
             }
           ]
         },
         "actress-comedy": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.12749,
-          "brier_race": 0.65994,
-          "log_loss_race": 1.2921,
-          "log_loss_nominee": 0.40401,
-          "top1_accuracy": 0.4706,
-          "ece": 0.07198,
+          "brier_nominee": 0.08007,
+          "brier_race": 0.41447,
+          "log_loss_race": 0.8433,
+          "log_loss_nominee": 0.27219,
+          "top1_accuracy": 0.7059,
+          "ece": 0.07448,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 15,
-              "mean_pred_pct": 8.6,
+              "count": 44,
+              "mean_pred_pct": 4.8,
               "actual_win_pct": 0.0,
-              "gap_pp": -8.6
+              "gap_pp": -4.8
             },
             {
               "bucket": "10%–20%",
-              "count": 38,
-              "mean_pred_pct": 12.8,
-              "actual_win_pct": 7.9,
-              "gap_pp": -4.9
+              "count": 16,
+              "mean_pred_pct": 14.3,
+              "actual_win_pct": 18.8,
+              "gap_pp": 4.5
             },
             {
               "bucket": "20%–35%",
-              "count": 26,
-              "mean_pred_pct": 27.1,
-              "actual_win_pct": 30.8,
-              "gap_pp": 3.6
+              "count": 12,
+              "mean_pred_pct": 27.2,
+              "actual_win_pct": 25.0,
+              "gap_pp": -2.2
             },
             {
               "bucket": "35%–50%",
-              "count": 8,
-              "mean_pred_pct": 41.0,
-              "actual_win_pct": 62.5,
-              "gap_pp": 21.5
+              "count": 7,
+              "mean_pred_pct": 41.1,
+              "actual_win_pct": 28.6,
+              "gap_pp": -12.5
             },
             {
               "bucket": "50%–100%",
-              "count": 1,
-              "mean_pred_pct": 50.4,
+              "count": 9,
+              "mean_pred_pct": 71.5,
               "actual_win_pct": 100.0,
-              "gap_pp": 49.6
+              "gap_pp": 28.5
             }
           ]
         },
         "actress-drama": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.15261,
-          "brier_race": 0.78996,
-          "log_loss_race": 1.56834,
-          "log_loss_nominee": 0.4747,
-          "top1_accuracy": 0.2941,
-          "ece": 0.08067,
+          "brier_nominee": 0.13221,
+          "brier_race": 0.68438,
+          "log_loss_race": 1.37648,
+          "log_loss_nominee": 0.42358,
+          "top1_accuracy": 0.4118,
+          "ece": 0.04067,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 18,
-              "mean_pred_pct": 8.4,
-              "actual_win_pct": 0.0,
-              "gap_pp": -8.4
+              "count": 46,
+              "mean_pred_pct": 5.7,
+              "actual_win_pct": 8.7,
+              "gap_pp": 3.0
             },
             {
               "bucket": "10%–20%",
-              "count": 38,
-              "mean_pred_pct": 13.1,
-              "actual_win_pct": 21.1,
-              "gap_pp": 7.9
+              "count": 13,
+              "mean_pred_pct": 15.7,
+              "actual_win_pct": 7.7,
+              "gap_pp": -8.0
             },
             {
               "bucket": "20%–35%",
-              "count": 20,
-              "mean_pred_pct": 27.3,
-              "actual_win_pct": 30.0,
-              "gap_pp": 2.7
+              "count": 13,
+              "mean_pred_pct": 27.7,
+              "actual_win_pct": 30.8,
+              "gap_pp": 3.1
             },
             {
               "bucket": "35%–50%",
-              "count": 12,
-              "mean_pred_pct": 42.0,
-              "actual_win_pct": 25.0,
-              "gap_pp": -17.0
+              "count": 7,
+              "mean_pred_pct": 42.9,
+              "actual_win_pct": 42.9,
+              "gap_pp": -0.0
             },
             {
               "bucket": "50%–100%",
-              "count": 0,
-              "mean_pred_pct": null,
-              "actual_win_pct": null,
-              "gap_pp": null
+              "count": 9,
+              "mean_pred_pct": 63.9,
+              "actual_win_pct": 55.6,
+              "gap_pp": -8.4
             }
           ]
         },
         "director": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.16272,
-          "brier_race": 0.8423,
-          "log_loss_race": 1.68732,
-          "log_loss_nominee": 0.50448,
-          "top1_accuracy": 0.1176,
-          "ece": 0.06472,
+          "brier_nominee": 0.13167,
+          "brier_race": 0.68159,
+          "log_loss_race": 1.3583,
+          "log_loss_nominee": 0.4186,
+          "top1_accuracy": 0.4118,
+          "ece": 0.04055,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 6,
-              "mean_pred_pct": 8.2,
-              "actual_win_pct": 0.0,
-              "gap_pp": -8.2
+              "count": 33,
+              "mean_pred_pct": 6.3,
+              "actual_win_pct": 6.1,
+              "gap_pp": -0.2
             },
             {
               "bucket": "10%–20%",
-              "count": 49,
-              "mean_pred_pct": 14.6,
-              "actual_win_pct": 20.4,
-              "gap_pp": 5.8
+              "count": 28,
+              "mean_pred_pct": 13.6,
+              "actual_win_pct": 14.3,
+              "gap_pp": 0.7
             },
             {
               "bucket": "20%–35%",
-              "count": 28,
-              "mean_pred_pct": 25.9,
-              "actual_win_pct": 25.0,
-              "gap_pp": -0.9
+              "count": 12,
+              "mean_pred_pct": 28.4,
+              "actual_win_pct": 41.7,
+              "gap_pp": 13.3
             },
             {
               "bucket": "35%–50%",
-              "count": 5,
-              "mean_pred_pct": 41.9,
-              "actual_win_pct": 0.0,
-              "gap_pp": -41.9
+              "count": 7,
+              "mean_pred_pct": 43.2,
+              "actual_win_pct": 28.6,
+              "gap_pp": -14.6
             },
             {
               "bucket": "50%–100%",
-              "count": 0,
-              "mean_pred_pct": null,
-              "actual_win_pct": null,
-              "gap_pp": null
+              "count": 8,
+              "mean_pred_pct": 58.6,
+              "actual_win_pct": 50.0,
+              "gap_pp": -8.6
             }
           ]
         },
         "picture-comedy": {
           "n_races": 17,
           "n_nominees": 88,
-          "brier_nominee": 0.10221,
-          "brier_race": 0.52906,
-          "log_loss_race": 1.04534,
-          "log_loss_nominee": 0.33643,
-          "top1_accuracy": 0.6471,
-          "ece": 0.1116,
+          "brier_nominee": 0.09604,
+          "brier_race": 0.49712,
+          "log_loss_race": 0.93651,
+          "log_loss_nominee": 0.30697,
+          "top1_accuracy": 0.5882,
+          "ece": 0.04658,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 36,
-              "mean_pred_pct": 7.6,
-              "actual_win_pct": 2.8,
-              "gap_pp": -4.8
+              "count": 46,
+              "mean_pred_pct": 4.6,
+              "actual_win_pct": 2.2,
+              "gap_pp": -2.4
             },
             {
               "bucket": "10%–20%",
-              "count": 23,
-              "mean_pred_pct": 13.9,
-              "actual_win_pct": 0.0,
-              "gap_pp": -13.9
+              "count": 15,
+              "mean_pred_pct": 13.1,
+              "actual_win_pct": 13.3,
+              "gap_pp": 0.2
             },
             {
               "bucket": "20%–35%",
-              "count": 15,
-              "mean_pred_pct": 26.0,
-              "actual_win_pct": 46.7,
-              "gap_pp": 20.7
+              "count": 9,
+              "mean_pred_pct": 26.1,
+              "actual_win_pct": 22.2,
+              "gap_pp": -3.8
             },
             {
               "bucket": "35%–50%",
-              "count": 6,
-              "mean_pred_pct": 43.9,
-              "actual_win_pct": 50.0,
-              "gap_pp": 6.1
+              "count": 7,
+              "mean_pred_pct": 42.6,
+              "actual_win_pct": 71.4,
+              "gap_pp": 28.9
             },
             {
               "bucket": "50%–100%",
-              "count": 8,
-              "mean_pred_pct": 56.9,
-              "actual_win_pct": 75.0,
-              "gap_pp": 18.1
+              "count": 11,
+              "mean_pred_pct": 69.0,
+              "actual_win_pct": 63.6,
+              "gap_pp": -5.4
             }
           ]
         },
         "picture-drama": {
           "n_races": 17,
           "n_nominees": 89,
-          "brier_nominee": 0.13907,
-          "brier_race": 0.7281,
-          "log_loss_race": 1.45301,
-          "log_loss_nominee": 0.43886,
+          "brier_nominee": 0.15306,
+          "brier_race": 0.80132,
+          "log_loss_race": 1.66388,
+          "log_loss_nominee": 0.48926,
           "top1_accuracy": 0.3529,
-          "ece": 0.02212,
+          "ece": 0.09271,
           "calibration_bins": [
             {
               "bucket": "0%–10%",
-              "count": 21,
-              "mean_pred_pct": 6.6,
-              "actual_win_pct": 4.8,
-              "gap_pp": -1.9
+              "count": 43,
+              "mean_pred_pct": 5.6,
+              "actual_win_pct": 11.6,
+              "gap_pp": 6.0
             },
             {
               "bucket": "10%–20%",
-              "count": 37,
-              "mean_pred_pct": 14.1,
-              "actual_win_pct": 13.5,
-              "gap_pp": -0.6
+              "count": 18,
+              "mean_pred_pct": 13.7,
+              "actual_win_pct": 22.2,
+              "gap_pp": 8.6
             },
             {
               "bucket": "20%–35%",
-              "count": 20,
-              "mean_pred_pct": 26.9,
-              "actual_win_pct": 30.0,
-              "gap_pp": 3.1
+              "count": 9,
+              "mean_pred_pct": 25.8,
+              "actual_win_pct": 11.1,
+              "gap_pp": -14.7
             },
             {
               "bucket": "35%–50%",
               "count": 8,
-              "mean_pred_pct": 42.0,
-              "actual_win_pct": 37.5,
-              "gap_pp": -4.5
+              "mean_pred_pct": 39.7,
+              "actual_win_pct": 25.0,
+              "gap_pp": -14.7
             },
             {
               "bucket": "50%–100%",
-              "count": 3,
-              "mean_pred_pct": 54.5,
-              "actual_win_pct": 66.7,
-              "gap_pp": 12.2
+              "count": 11,
+              "mean_pred_pct": 60.3,
+              "actual_win_pct": 45.5,
+              "gap_pp": -14.8
             }
           ]
         }
@@ -1809,183 +1809,165 @@
         "eval_year": 2010,
         "train_rows": 1955,
         "train_years_max": 2009,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.293,
-        "gbm_temperature": 1.3101
+        "lr_best_c": 0.1,
+        "lr_temperature": 1.0375,
+        "gbm_temperature": 0.9372
       },
       {
         "eval_year": 2011,
         "train_rows": 1990,
         "train_years_max": 2010,
-        "lr_best_c": 0.25,
-        "lr_temperature": 1.4386,
-        "gbm_temperature": 1.5597
+        "lr_best_c": 0.05,
+        "lr_temperature": 1.0402,
+        "gbm_temperature": 1.038
       },
       {
         "eval_year": 2012,
         "train_rows": 2025,
         "train_years_max": 2011,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.5154,
-        "gbm_temperature": 1.6071
+        "lr_best_c": 0.1,
+        "lr_temperature": 1.058,
+        "gbm_temperature": 1.008
       },
       {
         "eval_year": 2013,
         "train_rows": 2061,
         "train_years_max": 2012,
-        "lr_best_c": 5.0,
-        "lr_temperature": 1.2783,
-        "gbm_temperature": 1.4122
+        "lr_best_c": 0.1,
+        "lr_temperature": 0.8994,
+        "gbm_temperature": 0.9025
       },
       {
         "eval_year": 2014,
         "train_rows": 2096,
         "train_years_max": 2013,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.1802,
-        "gbm_temperature": 1.3193
+        "lr_best_c": 0.25,
+        "lr_temperature": 0.878,
+        "gbm_temperature": 0.8875
       },
       {
         "eval_year": 2015,
         "train_rows": 2131,
         "train_years_max": 2014,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.3597,
-        "gbm_temperature": 1.4801
+        "lr_best_c": 0.1,
+        "lr_temperature": 0.9532,
+        "gbm_temperature": 0.9471
       },
       {
         "eval_year": 2016,
         "train_rows": 2166,
         "train_years_max": 2015,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.4906,
-        "gbm_temperature": 1.6759
+        "lr_best_c": 0.1,
+        "lr_temperature": 1.0037,
+        "gbm_temperature": 0.9808
       },
       {
         "eval_year": 2017,
         "train_rows": 2201,
         "train_years_max": 2016,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.344,
-        "gbm_temperature": 1.6006
+        "lr_best_c": 0.1,
+        "lr_temperature": 1.0095,
+        "gbm_temperature": 0.9939
       },
       {
         "eval_year": 2018,
         "train_rows": 2236,
         "train_years_max": 2017,
-        "lr_best_c": 1.0,
-        "lr_temperature": 1.1472,
-        "gbm_temperature": 1.4014
+        "lr_best_c": 0.1,
+        "lr_temperature": 0.9843,
+        "gbm_temperature": 0.9736
       },
       {
         "eval_year": 2019,
         "train_rows": 2271,
         "train_years_max": 2018,
-        "lr_best_c": 2.0,
-        "lr_temperature": 1.1475,
-        "gbm_temperature": 1.3878
+        "lr_best_c": 0.1,
+        "lr_temperature": 1.0876,
+        "gbm_temperature": 1.0732
       },
       {
         "eval_year": 2020,
         "train_rows": 2306,
         "train_years_max": 2019,
-        "lr_best_c": 1.0,
-        "lr_temperature": 1.2477,
-        "gbm_temperature": 1.6244
+        "lr_best_c": 0.05,
+        "lr_temperature": 1.2071,
+        "gbm_temperature": 1.2663
       },
       {
         "eval_year": 2021,
         "train_rows": 2341,
         "train_years_max": 2020,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.1916,
-        "gbm_temperature": 1.5258
+        "lr_best_c": 0.05,
+        "lr_temperature": 1.3786,
+        "gbm_temperature": 1.4219
       },
       {
         "eval_year": 2022,
         "train_rows": 2376,
         "train_years_max": 2021,
-        "lr_best_c": 0.25,
-        "lr_temperature": 1.2637,
-        "gbm_temperature": 1.6183
+        "lr_best_c": 0.05,
+        "lr_temperature": 1.4412,
+        "gbm_temperature": 1.4674
       },
       {
         "eval_year": 2023,
         "train_rows": 2411,
         "train_years_max": 2022,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.0964,
-        "gbm_temperature": 1.3165
+        "lr_best_c": 0.05,
+        "lr_temperature": 1.238,
+        "gbm_temperature": 1.292
       },
       {
         "eval_year": 2024,
         "train_rows": 2446,
         "train_years_max": 2023,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.038,
-        "gbm_temperature": 1.2407
+        "lr_best_c": 0.05,
+        "lr_temperature": 1.2685,
+        "gbm_temperature": 1.3143
       },
       {
         "eval_year": 2025,
         "train_rows": 2488,
         "train_years_max": 2024,
-        "lr_best_c": 0.25,
-        "lr_temperature": 1.0336,
-        "gbm_temperature": 1.2041
+        "lr_best_c": 0.05,
+        "lr_temperature": 1.2879,
+        "gbm_temperature": 1.3216
       },
       {
         "eval_year": 2026,
         "train_rows": 2530,
         "train_years_max": 2025,
-        "lr_best_c": 0.5,
-        "lr_temperature": 1.0771,
-        "gbm_temperature": 1.1977
+        "lr_best_c": 0.05,
+        "lr_temperature": 1.2598,
+        "gbm_temperature": 1.2841
       }
     ]
   },
   "head_to_head_2027_summary": {
-    "mae_ml_vs_kalshi_pp": 15.74,
-    "mae_ml_vs_kalshi_vig_free_pp": 14.93,
-    "mae_ml_vs_swarm_pp": 18.35,
-    "leader_agreement_ml_vs_kalshi": 3,
-    "leader_agreement_ml_vs_swarm": 4,
+    "mae_ml_vs_kalshi_pp": 12.24,
+    "mae_ml_vs_kalshi_vig_free_pp": 11.31,
+    "mae_ml_vs_swarm_pp": 15.25,
+    "leader_agreement_ml_vs_kalshi": 5,
+    "leader_agreement_ml_vs_swarm": 5,
     "total_categories": 7
   },
   "top_2027_disagreements": [
-    {
-      "category_id": "actress-drama",
-      "category_display": "Actress – Drama",
-      "nominee": "Jeon Do-yeon",
-      "film": "Possible Love",
-      "ml_primary_pct": 7.9,
-      "swarm_v1_2_pct": 96.0,
-      "kalshi_pct": 75.0,
-      "polymarket_pct": 69.0,
-      "delta_ml_vs_kalshi_pp": -67.1,
-      "delta_ml_vs_swarm_pp": -88.1,
-      "max_abs_disagreement_pp": 88.1,
-      "top_3_ml_drivers_text": [
-        "-0.69 Major fest Jury Prize (1)",
-        "+0.39 Non-English nod (1)",
-        "-0.31 Fest Acting prize win (0)"
-      ]
-    },
     {
       "category_id": "actor-drama",
       "category_display": "Actor – Drama",
       "nominee": "Andrew Scott",
       "film": "Elsinore",
-      "ml_primary_pct": 6.9,
+      "ml_primary_pct": 15.3,
       "swarm_v1_2_pct": 81.0,
       "kalshi_pct": 78.0,
       "polymarket_pct": 82.0,
-      "delta_ml_vs_kalshi_pp": -71.1,
-      "delta_ml_vs_swarm_pp": -74.1,
-      "max_abs_disagreement_pp": 74.1,
+      "delta_ml_vs_kalshi_pp": -62.7,
+      "delta_ml_vs_swarm_pp": -65.7,
+      "max_abs_disagreement_pp": 65.7,
       "top_3_ml_drivers_text": [
-        "-0.26 Noms z-score vs field (-0.69)",
-        "+0.24 Noms share in race (0.05)",
-        "+0.19 Cannes/Venice/Berlin Comp (0)"
+        "+0.37 CCA nod vs field (0.50)",
+        "+0.27 Won NYFCC/LAFCA/NBR (1)",
+        "+0.16 Big-3 Critics wins vs field (0.67)"
       ]
     },
     {
@@ -1993,53 +1975,17 @@
       "category_display": "Director",
       "nominee": "Christopher Nolan",
       "film": "The Odyssey",
-      "ml_primary_pct": 16.4,
+      "ml_primary_pct": 33.7,
       "swarm_v1_2_pct": 87.0,
       "kalshi_pct": 71.0,
       "polymarket_pct": 72.0,
-      "delta_ml_vs_kalshi_pp": -54.6,
-      "delta_ml_vs_swarm_pp": -70.6,
-      "max_abs_disagreement_pp": 70.6,
+      "delta_ml_vs_kalshi_pp": -37.3,
+      "delta_ml_vs_swarm_pp": -53.3,
+      "max_abs_disagreement_pp": 53.3,
       "top_3_ml_drivers_text": [
-        "+0.47 Noms z-score vs field (1.27)",
-        "-0.32 Acting noms count (4)",
-        "+0.24 Gap to top-nom film (0)"
-      ]
-    },
-    {
-      "category_id": "actress-drama",
-      "category_display": "Actress – Drama",
-      "nominee": "Virginie Efira",
-      "film": "All of a Sudden",
-      "ml_primary_pct": 56.7,
-      "swarm_v1_2_pct": 1.0,
-      "kalshi_pct": 9.0,
-      "polymarket_pct": 10.0,
-      "delta_ml_vs_kalshi_pp": 47.7,
-      "delta_ml_vs_swarm_pp": 55.7,
-      "max_abs_disagreement_pp": 55.7,
-      "top_3_ml_drivers_text": [
-        "+0.62 Fest Acting prize win (1)",
-        "+0.47 Noms z-score vs field (1.25)",
-        "+0.39 Non-English nod (1)"
-      ]
-    },
-    {
-      "category_id": "actor-comedy",
-      "category_display": "Actor – M/C",
-      "nominee": "John Malkovich",
-      "film": "Wild Horse Nine",
-      "ml_primary_pct": 51.8,
-      "swarm_v1_2_pct": 98.0,
-      "kalshi_pct": 88.0,
-      "polymarket_pct": 86.0,
-      "delta_ml_vs_kalshi_pp": -36.2,
-      "delta_ml_vs_swarm_pp": -46.2,
-      "max_abs_disagreement_pp": 46.2,
-      "top_3_ml_drivers_text": [
-        "+0.77 Fest Acting prize win (1)",
-        "-0.48 Cannes/Venice/Berlin Comp (1)",
-        "+0.40 Fest prize vs rivals (0.83)"
+        "+0.28 Runtime vs field (1.45)",
+        "+0.24 CCA nod vs field (0.33)",
+        "+0.16 Noms z-score vs field (1.27)"
       ]
     },
     {
@@ -2047,17 +1993,35 @@
       "category_display": "Actress – M/C",
       "nominee": "Julianne Moore",
       "film": "The Debut",
-      "ml_primary_pct": 44.4,
+      "ml_primary_pct": 38.3,
       "swarm_v1_2_pct": 78.0,
       "kalshi_pct": 88.0,
       "polymarket_pct": null,
-      "delta_ml_vs_kalshi_pp": -43.6,
-      "delta_ml_vs_swarm_pp": -33.6,
-      "max_abs_disagreement_pp": 43.6,
+      "delta_ml_vs_kalshi_pp": -49.7,
+      "delta_ml_vs_swarm_pp": -39.7,
+      "max_abs_disagreement_pp": 49.7,
       "top_3_ml_drivers_text": [
-        "+0.45 Director nod (1)",
-        "+0.39 Noms z-score vs field (1.04)",
-        "-0.32 Noms share in race (0.32)"
+        "+0.37 CCA nod vs field (0.50)",
+        "-0.15 Runtime vs field (-0.76)",
+        "+0.13 Noms z-score vs field (1.04)"
+      ]
+    },
+    {
+      "category_id": "actor-comedy",
+      "category_display": "Actor – M/C",
+      "nominee": "John Malkovich",
+      "film": "Wild Horse Nine",
+      "ml_primary_pct": 55.7,
+      "swarm_v1_2_pct": 98.0,
+      "kalshi_pct": 88.0,
+      "polymarket_pct": 86.0,
+      "delta_ml_vs_kalshi_pp": -32.3,
+      "delta_ml_vs_swarm_pp": -42.3,
+      "max_abs_disagreement_pp": 42.3,
+      "top_3_ml_drivers_text": [
+        "+0.37 CCA nod vs field (0.50)",
+        "+0.34 Won NYFCC/LAFCA/NBR (1)",
+        "+0.20 Big-3 Critics wins vs field (0.83)"
       ]
     },
     {
@@ -2065,53 +2029,53 @@
       "category_display": "Actor – Drama",
       "nominee": "Matt Damon",
       "film": "The Odyssey",
-      "ml_primary_pct": 51.0,
+      "ml_primary_pct": 52.8,
       "swarm_v1_2_pct": 15.0,
       "kalshi_pct": 12.0,
       "polymarket_pct": null,
-      "delta_ml_vs_kalshi_pp": 39.0,
-      "delta_ml_vs_swarm_pp": 36.0,
-      "max_abs_disagreement_pp": 39.0,
+      "delta_ml_vs_kalshi_pp": 40.8,
+      "delta_ml_vs_swarm_pp": 37.8,
+      "max_abs_disagreement_pp": 40.8,
       "top_3_ml_drivers_text": [
-        "+0.70 Noms z-score vs field (1.87)",
-        "-0.66 Noms share in race (0.47)",
-        "+0.57 Director nod (1)"
-      ]
-    },
-    {
-      "category_id": "picture-comedy",
-      "category_display": "Picture – M/C",
-      "nominee": "The Debut",
-      "film": "The Debut",
-      "ml_primary_pct": 34.0,
-      "swarm_v1_2_pct": 0.0,
-      "kalshi_pct": 4.0,
-      "polymarket_pct": null,
-      "delta_ml_vs_kalshi_pp": 30.0,
-      "delta_ml_vs_swarm_pp": 34.0,
-      "max_abs_disagreement_pp": 34.0,
-      "top_3_ml_drivers_text": [
-        "+0.81 Picture missing Dir+SP (0)",
-        "+0.34 Director nod (1)",
-        "+0.32 Noms z-score vs field (0.85)"
+        "+0.37 CCA nod vs field (0.50)",
+        "+0.29 Runtime vs field (1.49)",
+        "+0.24 Noms z-score vs field (1.87)"
       ]
     },
     {
       "category_id": "picture-drama",
       "category_display": "Picture – Drama",
-      "nominee": "The Odyssey",
-      "film": "The Odyssey",
-      "ml_primary_pct": 21.4,
-      "swarm_v1_2_pct": 47.0,
-      "kalshi_pct": 54.0,
-      "polymarket_pct": 42.0,
-      "delta_ml_vs_kalshi_pp": -32.6,
-      "delta_ml_vs_swarm_pp": -25.6,
-      "max_abs_disagreement_pp": 32.6,
+      "nominee": "Possible Love",
+      "film": "Possible Love",
+      "ml_primary_pct": 36.2,
+      "swarm_v1_2_pct": 0.0,
+      "kalshi_pct": 4.0,
+      "polymarket_pct": 6.0,
+      "delta_ml_vs_kalshi_pp": 32.2,
+      "delta_ml_vs_swarm_pp": 36.2,
+      "max_abs_disagreement_pp": 36.2,
       "top_3_ml_drivers_text": [
-        "+0.54 Noms z-score vs field (1.45)",
-        "+0.54 Picture missing Dir+SP (0)",
-        "-0.52 Non-English nod (0)"
+        "+0.37 CCA nod vs field (0.50)",
+        "+0.34 Won NYFCC/LAFCA/NBR (1)",
+        "+0.20 Big-3 Critics wins vs field (0.83)"
+      ]
+    },
+    {
+      "category_id": "actress-drama",
+      "category_display": "Actress – Drama",
+      "nominee": "Jeon Do-yeon",
+      "film": "Possible Love",
+      "ml_primary_pct": 64.7,
+      "swarm_v1_2_pct": 96.0,
+      "kalshi_pct": 75.0,
+      "polymarket_pct": 69.0,
+      "delta_ml_vs_kalshi_pp": -10.3,
+      "delta_ml_vs_swarm_pp": -31.3,
+      "max_abs_disagreement_pp": 31.3,
+      "top_3_ml_drivers_text": [
+        "+0.37 CCA nod vs field (0.50)",
+        "+0.36 Big-3 Critics wins vs field (1.50)",
+        "+0.30 Big-3 Critics exact wins (2)"
       ]
     },
     {
@@ -2119,17 +2083,53 @@
       "category_display": "Actress – M/C",
       "nominee": "Olivia Wilde",
       "film": "The Invite",
-      "ml_primary_pct": 28.2,
+      "ml_primary_pct": 30.8,
       "swarm_v1_2_pct": 0.0,
       "kalshi_pct": 3.0,
       "polymarket_pct": null,
-      "delta_ml_vs_kalshi_pp": 25.2,
-      "delta_ml_vs_swarm_pp": 28.2,
-      "max_abs_disagreement_pp": 28.2,
+      "delta_ml_vs_kalshi_pp": 27.8,
+      "delta_ml_vs_swarm_pp": 30.8,
+      "max_abs_disagreement_pp": 30.8,
       "top_3_ml_drivers_text": [
-        "+0.53 Noms z-score vs field (1.41)",
-        "+0.45 Director nod (1)",
-        "-0.44 Acting noms count (4)"
+        "+0.37 CCA nod vs field (0.50)",
+        "-0.22 Acting noms count (4)",
+        "+0.18 Noms z-score vs field (1.41)"
+      ]
+    },
+    {
+      "category_id": "picture-comedy",
+      "category_display": "Picture – M/C",
+      "nominee": "The Invite",
+      "film": "The Invite",
+      "ml_primary_pct": 29.1,
+      "swarm_v1_2_pct": 57.0,
+      "kalshi_pct": 50.0,
+      "polymarket_pct": 44.0,
+      "delta_ml_vs_kalshi_pp": -20.9,
+      "delta_ml_vs_swarm_pp": -27.9,
+      "max_abs_disagreement_pp": 27.9,
+      "top_3_ml_drivers_text": [
+        "+0.24 CCA nod vs field (0.33)",
+        "-0.20 Acting noms count (4)",
+        "+0.18 Picture missing Dir+SP (0)"
+      ]
+    },
+    {
+      "category_id": "picture-drama",
+      "category_display": "Picture – Drama",
+      "nominee": "La bola negra",
+      "film": "La bola negra",
+      "ml_primary_pct": 25.3,
+      "swarm_v1_2_pct": 53.0,
+      "kalshi_pct": 47.0,
+      "polymarket_pct": 42.0,
+      "delta_ml_vs_kalshi_pp": -21.7,
+      "delta_ml_vs_swarm_pp": -27.7,
+      "max_abs_disagreement_pp": 27.7,
+      "top_3_ml_drivers_text": [
+        "+0.37 CCA nod vs field (0.50)",
+        "+0.12 Picture missing Dir+SP (0)",
+        "-0.12 RT Tomatometer vs field (-1.65)"
       ]
     }
   ],
@@ -2137,48 +2137,48 @@
     {
       "category_id": "picture-drama",
       "category_display": "Picture – Drama",
-      "ml_leader": "La bola negra",
-      "ml_leader_pct": 63.5,
+      "ml_leader": "Possible Love",
+      "ml_leader_pct": 36.2,
       "swarm_leader": "La bola negra",
       "kalshi_leader": "The Odyssey",
       "nominees": [
         {
-          "row_id": 21142,
-          "baseline_nominee_id": "la-bola-negra",
-          "nominee": "La bola negra",
-          "film": "La bola negra",
-          "imdb": "tt35511966",
-          "ml_primary_pct": 63.5,
-          "model_1_logistic_pct": 63.5,
-          "model_2_lightgbm_pct": 28.8,
-          "swarm_v1_2_pct": 53.0,
-          "kalshi_pct": 47.0,
-          "kalshi_vig_free_pct": 42.3,
-          "polymarket_pct": 42.0,
-          "delta_ml_vs_kalshi_pp": 16.5,
-          "delta_ml_vs_swarm_pp": 10.5,
-          "biggest_disagreement": "+21.5 pp (vs Poly)",
+          "row_id": 21143,
+          "baseline_nominee_id": "possible-love",
+          "nominee": "Possible Love",
+          "film": "Possible Love",
+          "imdb": "tt37803364",
+          "ml_primary_pct": 36.2,
+          "model_1_logistic_pct": 36.2,
+          "model_2_lightgbm_pct": 34.8,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 4.0,
+          "kalshi_vig_free_pct": 3.6,
+          "polymarket_pct": 6.0,
+          "delta_ml_vs_kalshi_pp": 32.2,
+          "delta_ml_vs_swarm_pp": 36.2,
+          "biggest_disagreement": "+36.2 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "picture_x_missing_dir_and_sp",
-              "value": 0.0,
-              "contribution": 0.5392455219496507
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
             },
             {
-              "feature": "fest_director_prize_won",
+              "feature": "critics_big3_any_exact_win",
               "value": 1.0,
-              "contribution": 0.4679639305274157
+              "contribution": 0.3366844255552141
             },
             {
-              "feature": "film_has_director_nod",
-              "value": 1.0,
-              "contribution": 0.45211667801357036
+              "feature": "critics_exact_wins_vs_race_avg",
+              "value": 0.8333333333333334,
+              "contribution": 0.19988248065940822
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.54 Picture missing Dir+SP (0)",
-            "+0.47 Fest Best Director win (1)",
-            "+0.45 Director nod (1)"
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.34 Won NYFCC/LAFCA/NBR (1)",
+            "+0.20 Big-3 Critics wins vs field (0.83)"
           ]
         },
         {
@@ -2187,37 +2187,76 @@
           "nominee": "The Odyssey",
           "film": "The Odyssey",
           "imdb": "tt33764258",
-          "ml_primary_pct": 21.4,
-          "model_1_logistic_pct": 21.4,
-          "model_2_lightgbm_pct": 43.2,
+          "ml_primary_pct": 27.1,
+          "model_1_logistic_pct": 27.1,
+          "model_2_lightgbm_pct": 35.1,
           "swarm_v1_2_pct": 47.0,
           "kalshi_pct": 54.0,
           "kalshi_vig_free_pct": 48.6,
           "polymarket_pct": 42.0,
-          "delta_ml_vs_kalshi_pp": -32.6,
-          "delta_ml_vs_swarm_pp": -25.6,
-          "biggest_disagreement": "-32.6 pp (vs Kalshi)",
+          "delta_ml_vs_kalshi_pp": -26.9,
+          "delta_ml_vs_swarm_pp": -19.9,
+          "biggest_disagreement": "-26.9 pp (vs Kalshi)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_noms_race_zscore",
-              "value": 1.4509525002200234,
-              "contribution": 0.542953819820174
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "film_acting_noms_count",
+              "value": 4.0,
+              "contribution": -0.21740831517135903
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": 1.0800469266421115,
+              "contribution": 0.20821325243862832
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "+0.37 CCA nod vs field (0.50)",
+            "-0.22 Acting noms count (4)",
+            "+0.21 Runtime vs field (1.08)"
+          ]
+        },
+        {
+          "row_id": 21142,
+          "baseline_nominee_id": "la-bola-negra",
+          "nominee": "La bola negra",
+          "film": "La bola negra",
+          "imdb": "tt35511966",
+          "ml_primary_pct": 25.3,
+          "model_1_logistic_pct": 25.3,
+          "model_2_lightgbm_pct": 15.6,
+          "swarm_v1_2_pct": 53.0,
+          "kalshi_pct": 47.0,
+          "kalshi_vig_free_pct": 42.3,
+          "polymarket_pct": 42.0,
+          "delta_ml_vs_kalshi_pp": -21.7,
+          "delta_ml_vs_swarm_pp": -27.7,
+          "biggest_disagreement": "-27.7 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
             },
             {
               "feature": "picture_x_missing_dir_and_sp",
               "value": 0.0,
-              "contribution": 0.5392455219496507
+              "contribution": 0.12268316903548462
             },
             {
-              "feature": "film_is_non_english_nod",
-              "value": 0.0,
-              "contribution": -0.5168994782090109
+              "feature": "rt_score_race_zscore",
+              "value": -1.645590226607901,
+              "contribution": -0.12227505166584321
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.54 Noms z-score vs field (1.45)",
-            "+0.54 Picture missing Dir+SP (0)",
-            "-0.52 Non-English nod (0)"
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.12 Picture missing Dir+SP (0)",
+            "-0.12 RT Tomatometer vs field (-1.65)"
           ]
         },
         {
@@ -2226,76 +2265,37 @@
           "nominee": "All of a Sudden",
           "film": "All of a Sudden",
           "imdb": "tt36834996",
-          "ml_primary_pct": 9.3,
-          "model_1_logistic_pct": 9.3,
-          "model_2_lightgbm_pct": 10.1,
+          "ml_primary_pct": 7.4,
+          "model_1_logistic_pct": 7.4,
+          "model_2_lightgbm_pct": 5.3,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 3.0,
           "kalshi_vig_free_pct": 2.7,
           "polymarket_pct": 2.0,
-          "delta_ml_vs_kalshi_pp": 6.3,
-          "delta_ml_vs_swarm_pp": 9.3,
-          "biggest_disagreement": "+9.3 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 4.4,
+          "delta_ml_vs_swarm_pp": 7.4,
+          "biggest_disagreement": "+7.4 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "picture_x_missing_dir_and_sp",
-              "value": 0.0,
-              "contribution": 0.5392455219496507
-            },
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 1.0,
-              "contribution": 0.25844973910450547
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.22605833900678518
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.54 Picture missing Dir+SP (0)",
-            "+0.26 Non-English nod (1)",
-            "-0.23 Director nod (0)"
-          ]
-        },
-        {
-          "row_id": 21143,
-          "baseline_nominee_id": "possible-love",
-          "nominee": "Possible Love",
-          "film": "Possible Love",
-          "imdb": "tt37803364",
-          "ml_primary_pct": 3.6,
-          "model_1_logistic_pct": 3.6,
-          "model_2_lightgbm_pct": 8.4,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 4.0,
-          "kalshi_vig_free_pct": 3.6,
-          "polymarket_pct": 6.0,
-          "delta_ml_vs_kalshi_pp": -0.4,
-          "delta_ml_vs_swarm_pp": 3.6,
-          "biggest_disagreement": "+3.6 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "fest_major_jury_prize_won",
-              "value": 1.0,
-              "contribution": -0.6888275394679527
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
             },
             {
               "feature": "picture_x_missing_dir_and_sp",
               "value": 0.0,
-              "contribution": 0.5392455219496507
+              "contribution": 0.12268316903548462
             },
             {
-              "feature": "film_is_non_english_nod",
-              "value": 1.0,
-              "contribution": 0.25844973910450547
+              "feature": "cca_nom_same_role",
+              "value": 0.0,
+              "contribution": -0.09476556908920208
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.69 Major fest Jury Prize (1)",
-            "+0.54 Picture missing Dir+SP (0)",
-            "+0.26 Non-English nod (1)"
+            "-0.37 CCA nod vs field (-0.50)",
+            "+0.12 Picture missing Dir+SP (0)",
+            "-0.09 Critics' Choice nod (0)"
           ]
         },
         {
@@ -2304,37 +2304,37 @@
           "nominee": "Fjord",
           "film": "Fjord",
           "imdb": "tt35410859",
-          "ml_primary_pct": 1.4,
-          "model_1_logistic_pct": 1.4,
-          "model_2_lightgbm_pct": 5.5,
+          "ml_primary_pct": 2.6,
+          "model_1_logistic_pct": 2.6,
+          "model_2_lightgbm_pct": 4.1,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 1.0,
           "kalshi_vig_free_pct": 0.9,
           "polymarket_pct": 6.0,
-          "delta_ml_vs_kalshi_pp": 0.4,
-          "delta_ml_vs_swarm_pp": 1.4,
-          "biggest_disagreement": "-4.6 pp (vs Poly)",
+          "delta_ml_vs_kalshi_pp": 1.6,
+          "delta_ml_vs_swarm_pp": 2.6,
+          "biggest_disagreement": "-3.4 pp (vs Poly)",
           "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
             {
               "feature": "picture_x_missing_dir_and_sp",
               "value": 1.0,
-              "contribution": -1.0784910438993014
+              "contribution": -0.2453663380709692
             },
             {
-              "feature": "film_missing_dir_and_sp",
-              "value": 1.0,
-              "contribution": 0.26068246329247685
-            },
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 1.0,
-              "contribution": 0.25844973910450547
+              "feature": "cca_nom_same_role",
+              "value": 0.0,
+              "contribution": -0.09476556908920208
             }
           ],
           "top_3_ml_drivers_text": [
-            "-1.08 Picture missing Dir+SP (1)",
-            "+0.26 Missing Dir+Screenplay (1)",
-            "+0.26 Non-English nod (1)"
+            "-0.37 CCA nod vs field (-0.50)",
+            "-0.25 Picture missing Dir+SP (1)",
+            "-0.09 Critics' Choice nod (0)"
           ]
         },
         {
@@ -2343,37 +2343,37 @@
           "nominee": "Club Kid",
           "film": "Club Kid",
           "imdb": "tt38058097",
-          "ml_primary_pct": 0.8,
-          "model_1_logistic_pct": 0.8,
-          "model_2_lightgbm_pct": 3.9,
+          "ml_primary_pct": 1.4,
+          "model_1_logistic_pct": 1.4,
+          "model_2_lightgbm_pct": 5.2,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 2.0,
           "kalshi_vig_free_pct": 1.8,
           "polymarket_pct": 2.0,
-          "delta_ml_vs_kalshi_pp": -1.2,
-          "delta_ml_vs_swarm_pp": 0.8,
-          "biggest_disagreement": "-1.2 pp (vs Kalshi)",
+          "delta_ml_vs_kalshi_pp": -0.6,
+          "delta_ml_vs_swarm_pp": 1.4,
+          "biggest_disagreement": "+1.4 pp (vs Swarm)",
           "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -1.75925169494282,
+              "contribution": -0.339151483353642
+            },
             {
               "feature": "picture_x_missing_dir_and_sp",
               "value": 1.0,
-              "contribution": -1.0784910438993014
-            },
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -1.4509525002200234,
-              "contribution": -0.542953819820174
-            },
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 0.0,
-              "contribution": -0.5168994782090109
+              "contribution": -0.2453663380709692
             }
           ],
           "top_3_ml_drivers_text": [
-            "-1.08 Picture missing Dir+SP (1)",
-            "-0.54 Noms z-score vs field (-1.45)",
-            "-0.52 Non-English nod (0)"
+            "-0.37 CCA nod vs field (-0.50)",
+            "-0.34 Runtime vs field (-1.76)",
+            "-0.25 Picture missing Dir+SP (1)"
           ]
         }
       ]
@@ -2382,7 +2382,7 @@
       "category_id": "picture-comedy",
       "category_display": "Picture – M/C",
       "ml_leader": "The Invite",
-      "ml_leader_pct": 35.5,
+      "ml_leader_pct": 29.1,
       "swarm_leader": "The Invite",
       "kalshi_leader": "The Invite",
       "nominees": [
@@ -2392,154 +2392,37 @@
           "nominee": "The Invite",
           "film": "The Invite",
           "imdb": "tt14173636",
-          "ml_primary_pct": 35.5,
-          "model_1_logistic_pct": 35.5,
-          "model_2_lightgbm_pct": 34.0,
+          "ml_primary_pct": 29.1,
+          "model_1_logistic_pct": 29.1,
+          "model_2_lightgbm_pct": 20.0,
           "swarm_v1_2_pct": 57.0,
           "kalshi_pct": 50.0,
           "kalshi_vig_free_pct": 48.1,
           "polymarket_pct": 44.0,
-          "delta_ml_vs_kalshi_pp": -14.5,
-          "delta_ml_vs_swarm_pp": -21.5,
-          "biggest_disagreement": "-21.5 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": -20.9,
+          "delta_ml_vs_swarm_pp": -27.9,
+          "biggest_disagreement": "-27.9 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "picture_x_missing_dir_and_sp",
-              "value": 0.0,
-              "contribution": 0.808868282924476
-            },
-            {
-              "feature": "film_noms_race_zscore",
-              "value": 1.3561270072416212,
-              "contribution": 0.507469637104925
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.33333333333333337,
+              "contribution": 0.24423248674196146
             },
             {
               "feature": "film_acting_noms_count",
               "value": 4.0,
-              "contribution": -0.4118937407716288
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.81 Picture missing Dir+SP (0)",
-            "+0.51 Noms z-score vs field (1.36)",
-            "-0.41 Acting noms count (4)"
-          ]
-        },
-        {
-          "row_id": 21148,
-          "baseline_nominee_id": "the-debut",
-          "nominee": "The Debut",
-          "film": "The Debut",
-          "imdb": "tt34718200",
-          "ml_primary_pct": 34.0,
-          "model_1_logistic_pct": 34.0,
-          "model_2_lightgbm_pct": 28.7,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 4.0,
-          "kalshi_vig_free_pct": 3.8,
-          "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 30.0,
-          "delta_ml_vs_swarm_pp": 34.0,
-          "biggest_disagreement": "+34.0 pp (vs Swarm)",
-          "top_3_ml_drivers": [
+              "contribution": -0.20187914980197624
+            },
             {
               "feature": "picture_x_missing_dir_and_sp",
               "value": 0.0,
-              "contribution": 0.808868282924476
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 1.0,
-              "contribution": 0.33908750851017777
-            },
-            {
-              "feature": "film_noms_race_zscore",
-              "value": 0.8475793795260133,
-              "contribution": 0.31716852319057814
+              "contribution": 0.18402475355322692
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.81 Picture missing Dir+SP (0)",
-            "+0.34 Director nod (1)",
-            "+0.32 Noms z-score vs field (0.85)"
-          ]
-        },
-        {
-          "row_id": 21150,
-          "baseline_nominee_id": "wild-horse-nine",
-          "nominee": "Wild Horse Nine",
-          "film": "Wild Horse Nine",
-          "imdb": "tt15799564",
-          "ml_primary_pct": 25.8,
-          "model_1_logistic_pct": 25.8,
-          "model_2_lightgbm_pct": 21.2,
-          "swarm_v1_2_pct": 34.0,
-          "kalshi_pct": 36.0,
-          "kalshi_vig_free_pct": 34.6,
-          "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": -10.2,
-          "delta_ml_vs_swarm_pp": -8.2,
-          "biggest_disagreement": "-10.2 pp (vs Kalshi)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "picture_x_missing_dir_and_sp",
-              "value": 0.0,
-              "contribution": 0.808868282924476
-            },
-            {
-              "feature": "fest_in_competition",
-              "value": 1.0,
-              "contribution": -0.47997788983878786
-            },
-            {
-              "feature": "fest_prize_relative_to_race",
-              "value": 0.8333333333333334,
-              "contribution": 0.39696866347423065
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.81 Picture missing Dir+SP (0)",
-            "-0.48 Cannes/Venice/Berlin Comp (1)",
-            "+0.40 Fest prize vs rivals (0.83)"
-          ]
-        },
-        {
-          "row_id": 21146,
-          "baseline_nominee_id": "obsession",
-          "nominee": "Obsession",
-          "film": "Obsession",
-          "imdb": "tt37287335",
-          "ml_primary_pct": 1.8,
-          "model_1_logistic_pct": 1.8,
-          "model_2_lightgbm_pct": 5.7,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 2.0,
-          "kalshi_vig_free_pct": 1.9,
-          "polymarket_pct": 2.0,
-          "delta_ml_vs_kalshi_pp": -0.2,
-          "delta_ml_vs_swarm_pp": 1.8,
-          "biggest_disagreement": "+1.8 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "picture_x_missing_dir_and_sp",
-              "value": 1.0,
-              "contribution": -0.8088682829244761
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.33908750851017777
-            },
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -0.6780635036208104,
-              "contribution": -0.2537348185524625
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "-0.81 Picture missing Dir+SP (1)",
-            "-0.34 Director nod (0)",
-            "-0.25 Noms z-score vs field (-0.68)"
+            "+0.24 CCA nod vs field (0.33)",
+            "-0.20 Acting noms count (4)",
+            "+0.18 Picture missing Dir+SP (0)"
           ]
         },
         {
@@ -2548,37 +2431,115 @@
           "nominee": "Project Hail Mary",
           "film": "Project Hail Mary",
           "imdb": "tt12042730",
-          "ml_primary_pct": 1.8,
-          "model_1_logistic_pct": 1.8,
-          "model_2_lightgbm_pct": 5.7,
+          "ml_primary_pct": 26.4,
+          "model_1_logistic_pct": 26.4,
+          "model_2_lightgbm_pct": 41.4,
           "swarm_v1_2_pct": 9.0,
           "kalshi_pct": 7.0,
           "kalshi_vig_free_pct": 6.7,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": -5.2,
-          "delta_ml_vs_swarm_pp": -7.2,
-          "biggest_disagreement": "-7.2 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 19.4,
+          "delta_ml_vs_swarm_pp": 17.4,
+          "biggest_disagreement": "+19.4 pp (vs Kalshi)",
           "top_3_ml_drivers": [
             {
-              "feature": "picture_x_missing_dir_and_sp",
+              "feature": "film_duration_zscore_race",
+              "value": 1.837739409082043,
+              "contribution": 0.3542824761228256
+            },
+            {
+              "feature": "critics_big3_any_exact_win",
               "value": 1.0,
-              "contribution": -0.8088682829244761
+              "contribution": 0.3366844255552141
             },
             {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.33908750851017777
-            },
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -0.6780635036208104,
-              "contribution": -0.2537348185524625
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.33333333333333337,
+              "contribution": 0.24423248674196146
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.81 Picture missing Dir+SP (1)",
-            "-0.34 Director nod (0)",
-            "-0.25 Noms z-score vs field (-0.68)"
+            "+0.35 Runtime vs field (1.84)",
+            "+0.34 Won NYFCC/LAFCA/NBR (1)",
+            "+0.24 CCA nod vs field (0.33)"
+          ]
+        },
+        {
+          "row_id": 21150,
+          "baseline_nominee_id": "wild-horse-nine",
+          "nominee": "Wild Horse Nine",
+          "film": "Wild Horse Nine",
+          "imdb": "tt15799564",
+          "ml_primary_pct": 25.5,
+          "model_1_logistic_pct": 25.5,
+          "model_2_lightgbm_pct": 16.3,
+          "swarm_v1_2_pct": 34.0,
+          "kalshi_pct": 36.0,
+          "kalshi_vig_free_pct": 34.6,
+          "polymarket_pct": null,
+          "delta_ml_vs_kalshi_pp": -10.5,
+          "delta_ml_vs_swarm_pp": -8.5,
+          "biggest_disagreement": "-10.5 pp (vs Kalshi)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.33333333333333337,
+              "contribution": 0.24423248674196146
+            },
+            {
+              "feature": "picture_x_missing_dir_and_sp",
+              "value": 0.0,
+              "contribution": 0.18402475355322692
+            },
+            {
+              "feature": "fest_prize_relative_to_race",
+              "value": 0.8333333333333334,
+              "contribution": 0.1665267503919433
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "+0.24 CCA nod vs field (0.33)",
+            "+0.18 Picture missing Dir+SP (0)",
+            "+0.17 Fest prize vs rivals (0.83)"
+          ]
+        },
+        {
+          "row_id": 21148,
+          "baseline_nominee_id": "the-debut",
+          "nominee": "The Debut",
+          "film": "The Debut",
+          "imdb": "tt34718200",
+          "ml_primary_pct": 10.0,
+          "model_1_logistic_pct": 10.0,
+          "model_2_lightgbm_pct": 10.3,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 4.0,
+          "kalshi_vig_free_pct": 3.8,
+          "polymarket_pct": null,
+          "delta_ml_vs_kalshi_pp": 6.0,
+          "delta_ml_vs_swarm_pp": 10.0,
+          "biggest_disagreement": "+10.0 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.6666666666666666,
+              "contribution": -0.4884649734839229
+            },
+            {
+              "feature": "picture_x_missing_dir_and_sp",
+              "value": 0.0,
+              "contribution": 0.18402475355322692
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -0.7900561945586349,
+              "contribution": -0.15230835422102781
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.49 CCA nod vs field (-0.67)",
+            "+0.18 Picture missing Dir+SP (0)",
+            "-0.15 Runtime vs field (-0.79)"
           ]
         },
         {
@@ -2587,37 +2548,76 @@
           "nominee": "I Play Rocky",
           "film": "I Play Rocky",
           "imdb": "tt11995650",
-          "ml_primary_pct": 1.3,
-          "model_1_logistic_pct": 1.3,
-          "model_2_lightgbm_pct": 4.6,
+          "ml_primary_pct": 5.9,
+          "model_1_logistic_pct": 5.9,
+          "model_2_lightgbm_pct": 6.4,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 5.0,
           "kalshi_vig_free_pct": 4.8,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": -3.7,
-          "delta_ml_vs_swarm_pp": 1.3,
-          "biggest_disagreement": "-3.7 pp (vs Kalshi)",
+          "delta_ml_vs_kalshi_pp": 0.9,
+          "delta_ml_vs_swarm_pp": 5.9,
+          "biggest_disagreement": "+5.9 pp (vs Swarm)",
           "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.33333333333333337,
+              "contribution": 0.24423248674196146
+            },
             {
               "feature": "picture_x_missing_dir_and_sp",
               "value": 1.0,
-              "contribution": -0.8088682829244761
+              "contribution": -0.1840247535532269
             },
             {
               "feature": "film_noms_race_zscore",
               "value": -1.1866111313364183,
-              "contribution": -0.4440359324668094
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.33908750851017777
+              "contribution": -0.151353795785762
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.81 Picture missing Dir+SP (1)",
-            "-0.44 Noms z-score vs field (-1.19)",
-            "-0.34 Director nod (0)"
+            "+0.24 CCA nod vs field (0.33)",
+            "-0.18 Picture missing Dir+SP (1)",
+            "-0.15 Noms z-score vs field (-1.19)"
+          ]
+        },
+        {
+          "row_id": 21146,
+          "baseline_nominee_id": "obsession",
+          "nominee": "Obsession",
+          "film": "Obsession",
+          "imdb": "tt37287335",
+          "ml_primary_pct": 3.0,
+          "model_1_logistic_pct": 3.0,
+          "model_2_lightgbm_pct": 5.6,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 2.0,
+          "kalshi_vig_free_pct": 1.9,
+          "polymarket_pct": 2.0,
+          "delta_ml_vs_kalshi_pp": 1.0,
+          "delta_ml_vs_swarm_pp": 3.0,
+          "biggest_disagreement": "+3.0 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.6666666666666666,
+              "contribution": -0.4884649734839229
+            },
+            {
+              "feature": "picture_x_missing_dir_and_sp",
+              "value": 1.0,
+              "contribution": -0.1840247535532269
+            },
+            {
+              "feature": "cca_nom_same_role",
+              "value": 0.0,
+              "contribution": -0.1263540921189361
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.49 CCA nod vs field (-0.67)",
+            "-0.18 Picture missing Dir+SP (1)",
+            "-0.13 Critics' Choice nod (0)"
           ]
         }
       ]
@@ -2625,165 +2625,87 @@
     {
       "category_id": "director",
       "category_display": "Director",
-      "ml_leader": "Ambrossi & Calvo",
-      "ml_leader_pct": 39.4,
+      "ml_leader": "Christopher Nolan",
+      "ml_leader_pct": 33.7,
       "swarm_leader": "Christopher Nolan",
       "kalshi_leader": "Christopher Nolan",
       "nominees": [
-        {
-          "row_id": 21128,
-          "baseline_nominee_id": "ambrossi-calvo",
-          "nominee": "Ambrossi & Calvo",
-          "film": "La bola negra",
-          "imdb": "tt35511966",
-          "ml_primary_pct": 39.4,
-          "model_1_logistic_pct": 39.4,
-          "model_2_lightgbm_pct": 24.3,
-          "swarm_v1_2_pct": 13.0,
-          "kalshi_pct": 24.0,
-          "kalshi_vig_free_pct": 22.0,
-          "polymarket_pct": 25.0,
-          "delta_ml_vs_kalshi_pp": 15.4,
-          "delta_ml_vs_swarm_pp": 26.4,
-          "biggest_disagreement": "+26.4 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 1.0,
-              "contribution": 0.6461243477612636
-            },
-            {
-              "feature": "post_hfpa_x_non_english",
-              "value": 1.0,
-              "contribution": -0.48119463979197324
-            },
-            {
-              "feature": "fest_director_prize_won",
-              "value": 1.0,
-              "contribution": 0.4679639305274157
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.65 Non-English nod (1)",
-            "-0.48 Post-HFPA Non-English (1)",
-            "+0.47 Fest Best Director win (1)"
-          ]
-        },
         {
           "row_id": 21131,
           "baseline_nominee_id": "christopher-nolan",
           "nominee": "Christopher Nolan",
           "film": "The Odyssey",
           "imdb": "tt33764258",
-          "ml_primary_pct": 16.4,
-          "model_1_logistic_pct": 16.4,
-          "model_2_lightgbm_pct": 21.5,
+          "ml_primary_pct": 33.7,
+          "model_1_logistic_pct": 33.7,
+          "model_2_lightgbm_pct": 42.9,
           "swarm_v1_2_pct": 87.0,
           "kalshi_pct": 71.0,
           "kalshi_vig_free_pct": 65.1,
           "polymarket_pct": 72.0,
-          "delta_ml_vs_kalshi_pp": -54.6,
-          "delta_ml_vs_swarm_pp": -70.6,
-          "biggest_disagreement": "-70.6 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": -37.3,
+          "delta_ml_vs_swarm_pp": -53.3,
+          "biggest_disagreement": "-53.3 pp (vs Swarm)",
           "top_3_ml_drivers": [
+            {
+              "feature": "film_duration_zscore_race",
+              "value": 1.45213401181088,
+              "contribution": 0.2799448228753546
+            },
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.33333333333333337,
+              "contribution": 0.24423248674196144
+            },
             {
               "feature": "film_noms_race_zscore",
               "value": 1.267731382092775,
-              "contribution": 0.4743915436989174
-            },
-            {
-              "feature": "film_acting_noms_count",
-              "value": 4.0,
-              "contribution": -0.31684133905509904
-            },
-            {
-              "feature": "film_noms_minus_race_max",
-              "value": 0.0,
-              "contribution": 0.23952949614264268
+              "contribution": 0.16170078945776595
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.47 Noms z-score vs field (1.27)",
-            "-0.32 Acting noms count (4)",
-            "+0.24 Gap to top-nom film (0)"
+            "+0.28 Runtime vs field (1.45)",
+            "+0.24 CCA nod vs field (0.33)",
+            "+0.16 Noms z-score vs field (1.27)"
           ]
         },
         {
-          "row_id": 21129,
-          "baseline_nominee_id": "jesse-eisenberg",
-          "nominee": "Jesse Eisenberg",
-          "film": "The Debut",
-          "imdb": "tt34718200",
-          "ml_primary_pct": 15.9,
-          "model_1_logistic_pct": 15.9,
-          "model_2_lightgbm_pct": 13.1,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 2.0,
-          "kalshi_vig_free_pct": 1.8,
-          "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 13.9,
-          "delta_ml_vs_swarm_pp": 15.9,
-          "biggest_disagreement": "+15.9 pp (vs Swarm)",
+          "row_id": 21128,
+          "baseline_nominee_id": "ambrossi-calvo",
+          "nominee": "Ambrossi & Calvo",
+          "film": "La bola negra",
+          "imdb": "tt35511966",
+          "ml_primary_pct": 30.0,
+          "model_1_logistic_pct": 30.0,
+          "model_2_lightgbm_pct": 23.1,
+          "swarm_v1_2_pct": 13.0,
+          "kalshi_pct": 24.0,
+          "kalshi_vig_free_pct": 22.0,
+          "polymarket_pct": 25.0,
+          "delta_ml_vs_kalshi_pp": 6.0,
+          "delta_ml_vs_swarm_pp": 17.0,
+          "biggest_disagreement": "+17.0 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "is_overdue_veteran",
-              "value": 1.0,
-              "contribution": 0.2896946448237916
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.33333333333333337,
+              "contribution": 0.24423248674196144
             },
             {
-              "feature": "fest_in_competition",
-              "value": 0.0,
-              "contribution": 0.19199115593551513
+              "feature": "film_duration_zscore_race",
+              "value": 0.9879272375434675,
+              "contribution": 0.19045426474306906
             },
             {
               "feature": "fest_prize_relative_to_race",
-              "value": -0.3333333333333333,
-              "contribution": -0.15878746538969227
+              "value": 0.6666666666666667,
+              "contribution": 0.13322140031355467
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.29 Overdue veteran (3+ noms, 0 wins) (1)",
-            "+0.19 Cannes/Venice/Berlin Comp (0)",
-            "-0.16 Fest prize vs rivals (-0.33)"
-          ]
-        },
-        {
-          "row_id": 21130,
-          "baseline_nominee_id": "olivia-wilde-dir",
-          "nominee": "Olivia Wilde",
-          "film": "The Invite",
-          "imdb": "tt14173636",
-          "ml_primary_pct": 13.0,
-          "model_1_logistic_pct": 13.0,
-          "model_2_lightgbm_pct": 19.0,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 5.0,
-          "kalshi_vig_free_pct": 4.6,
-          "polymarket_pct": 5.0,
-          "delta_ml_vs_kalshi_pp": 8.0,
-          "delta_ml_vs_swarm_pp": 13.0,
-          "biggest_disagreement": "+13.0 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_acting_noms_count",
-              "value": 4.0,
-              "contribution": -0.31684133905509904
-            },
-            {
-              "feature": "person_other_acting_or_dir_nom_flag",
-              "value": 1.0,
-              "contribution": 0.2160128298691659
-            },
-            {
-              "feature": "fest_in_competition",
-              "value": 0.0,
-              "contribution": 0.19199115593551513
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "-0.32 Acting noms count (4)",
-            "+0.22 Other Act/Dir nod (vote split) (1)",
-            "+0.19 Cannes/Venice/Berlin Comp (0)"
+            "+0.24 CCA nod vs field (0.33)",
+            "+0.19 Runtime vs field (0.99)",
+            "+0.13 Fest prize vs rivals (0.67)"
           ]
         },
         {
@@ -2792,37 +2714,115 @@
           "nominee": "Martin McDonagh",
           "film": "Wild Horse Nine",
           "imdb": "tt15799564",
-          "ml_primary_pct": 10.3,
-          "model_1_logistic_pct": 10.3,
-          "model_2_lightgbm_pct": 15.7,
+          "ml_primary_pct": 14.4,
+          "model_1_logistic_pct": 14.4,
+          "model_2_lightgbm_pct": 9.6,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 3.0,
           "kalshi_vig_free_pct": 2.8,
           "polymarket_pct": 10.5,
-          "delta_ml_vs_kalshi_pp": 7.3,
-          "delta_ml_vs_swarm_pp": 10.3,
-          "biggest_disagreement": "+10.3 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 11.4,
+          "delta_ml_vs_swarm_pp": 14.4,
+          "biggest_disagreement": "+14.4 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "fest_in_competition",
-              "value": 1.0,
-              "contribution": -0.3839823118710303
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.33333333333333337,
+              "contribution": 0.24423248674196144
             },
             {
               "feature": "fest_prize_relative_to_race",
               "value": 0.6666666666666667,
-              "contribution": 0.31757493077938453
+              "contribution": 0.13322140031355467
             },
             {
-              "feature": "film_noms_race_zscore",
-              "value": -0.4225771273642583,
-              "contribution": -0.15813051456630578
+              "feature": "fest_in_competition",
+              "value": 1.0,
+              "contribution": -0.11155939253511642
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.38 Cannes/Venice/Berlin Comp (1)",
-            "+0.32 Fest prize vs rivals (0.67)",
-            "-0.16 Noms z-score vs field (-0.42)"
+            "+0.24 CCA nod vs field (0.33)",
+            "+0.13 Fest prize vs rivals (0.67)",
+            "-0.11 Cannes/Venice/Berlin Comp (1)"
+          ]
+        },
+        {
+          "row_id": 21130,
+          "baseline_nominee_id": "olivia-wilde-dir",
+          "nominee": "Olivia Wilde",
+          "film": "The Invite",
+          "imdb": "tt14173636",
+          "ml_primary_pct": 12.5,
+          "model_1_logistic_pct": 12.5,
+          "model_2_lightgbm_pct": 14.4,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 5.0,
+          "kalshi_vig_free_pct": 4.6,
+          "polymarket_pct": 5.0,
+          "delta_ml_vs_kalshi_pp": 7.5,
+          "delta_ml_vs_swarm_pp": 12.5,
+          "biggest_disagreement": "+12.5 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.33333333333333337,
+              "contribution": 0.24423248674196144
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -0.8688998595261829,
+              "contribution": -0.16750796778607283
+            },
+            {
+              "feature": "film_acting_noms_count",
+              "value": 4.0,
+              "contribution": -0.15529165369382786
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "+0.24 CCA nod vs field (0.33)",
+            "-0.17 Runtime vs field (-0.87)",
+            "-0.16 Acting noms count (4)"
+          ]
+        },
+        {
+          "row_id": 21129,
+          "baseline_nominee_id": "jesse-eisenberg",
+          "nominee": "Jesse Eisenberg",
+          "film": "The Debut",
+          "imdb": "tt34718200",
+          "ml_primary_pct": 5.6,
+          "model_1_logistic_pct": 5.6,
+          "model_2_lightgbm_pct": 4.9,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 2.0,
+          "kalshi_vig_free_pct": 1.8,
+          "polymarket_pct": null,
+          "delta_ml_vs_kalshi_pp": 3.6,
+          "delta_ml_vs_swarm_pp": 5.6,
+          "biggest_disagreement": "+5.6 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.6666666666666666,
+              "contribution": -0.4884649734839229
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -0.9403162863365541,
+              "contribution": -0.18127574596027057
+            },
+            {
+              "feature": "is_overdue_veteran",
+              "value": 1.0,
+              "contribution": 0.1423133370190549
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.49 CCA nod vs field (-0.67)",
+            "-0.18 Runtime vs field (-0.94)",
+            "+0.14 Overdue veteran (3+ noms, 0 wins) (1)"
           ]
         },
         {
@@ -2831,37 +2831,37 @@
           "nominee": "Alejandro G. Inarritu",
           "film": "Digger",
           "imdb": "tt31450459",
-          "ml_primary_pct": 4.9,
-          "model_1_logistic_pct": 4.9,
-          "model_2_lightgbm_pct": 6.4,
+          "ml_primary_pct": 3.8,
+          "model_1_logistic_pct": 3.8,
+          "model_2_lightgbm_pct": 5.1,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 4.0,
           "kalshi_vig_free_pct": 3.7,
           "polymarket_pct": 10.0,
-          "delta_ml_vs_kalshi_pp": 0.9,
-          "delta_ml_vs_swarm_pp": 4.9,
-          "biggest_disagreement": "-5.1 pp (vs Poly)",
+          "delta_ml_vs_kalshi_pp": -0.2,
+          "delta_ml_vs_swarm_pp": 3.8,
+          "biggest_disagreement": "-6.2 pp (vs Poly)",
           "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.6666666666666666,
+              "contribution": -0.4884649734839229
+            },
+            {
+              "feature": "is_q4_release",
+              "value": 1.0,
+              "contribution": 0.2915316467764042
+            },
             {
               "feature": "film_noms_race_zscore",
               "value": -1.6903085094570331,
-              "contribution": -0.6325220582652231
-            },
-            {
-              "feature": "film_noms_minus_race_max",
-              "value": -7.0,
-              "contribution": -0.3193726615235236
-            },
-            {
-              "feature": "film_total_gg_noms",
-              "value": 2.0,
-              "contribution": -0.3188208371225089
+              "contribution": -0.21560105261035456
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.63 Noms z-score vs field (-1.69)",
-            "-0.32 Gap to top-nom film (-7)",
-            "-0.32 Total GG noms (2)"
+            "-0.49 CCA nod vs field (-0.67)",
+            "+0.29 Q4 release (Oct–Dec) (1)",
+            "-0.22 Noms z-score vs field (-1.69)"
           ]
         }
       ]
@@ -2870,7 +2870,7 @@
       "category_id": "actor-drama",
       "category_display": "Actor – Drama",
       "ml_leader": "Matt Damon",
-      "ml_leader_pct": 51.0,
+      "ml_leader_pct": 52.8,
       "swarm_leader": "Andrew Scott",
       "kalshi_leader": "Andrew Scott",
       "nominees": [
@@ -2880,154 +2880,37 @@
           "nominee": "Matt Damon",
           "film": "The Odyssey",
           "imdb": "tt33764258",
-          "ml_primary_pct": 51.0,
-          "model_1_logistic_pct": 51.0,
-          "model_2_lightgbm_pct": 45.1,
+          "ml_primary_pct": 52.8,
+          "model_1_logistic_pct": 52.8,
+          "model_2_lightgbm_pct": 31.4,
           "swarm_v1_2_pct": 15.0,
           "kalshi_pct": 12.0,
           "kalshi_vig_free_pct": 11.2,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 39.0,
-          "delta_ml_vs_swarm_pp": 36.0,
-          "biggest_disagreement": "+39.0 pp (vs Kalshi)",
+          "delta_ml_vs_kalshi_pp": 40.8,
+          "delta_ml_vs_swarm_pp": 37.8,
+          "biggest_disagreement": "+40.8 pp (vs Kalshi)",
           "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": 1.4871860973120605,
+              "contribution": 0.2867022225280235
+            },
             {
               "feature": "film_noms_race_zscore",
               "value": 1.8665671190748478,
-              "contribution": 0.6984789282204238
-            },
-            {
-              "feature": "film_noms_race_share",
-              "value": 0.47368421052631576,
-              "contribution": -0.6575602216826222
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 1.0,
-              "contribution": 0.565145847516963
+              "contribution": 0.23808306790674882
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.70 Noms z-score vs field (1.87)",
-            "-0.66 Noms share in race (0.47)",
-            "+0.57 Director nod (1)"
-          ]
-        },
-        {
-          "row_id": 21063,
-          "baseline_nominee_id": "sebastian-stan",
-          "nominee": "Sebastian Stan",
-          "film": "Fjord",
-          "imdb": "tt35410859",
-          "ml_primary_pct": 21.1,
-          "model_1_logistic_pct": 21.1,
-          "model_2_lightgbm_pct": 20.1,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 3.0,
-          "kalshi_vig_free_pct": 2.8,
-          "polymarket_pct": 3.0,
-          "delta_ml_vs_kalshi_pp": 18.1,
-          "delta_ml_vs_swarm_pp": 21.1,
-          "biggest_disagreement": "+21.1 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 1.0,
-              "contribution": 0.6461243477612636
-            },
-            {
-              "feature": "post_hfpa_x_non_english",
-              "value": 1.0,
-              "contribution": -0.48119463979197324
-            },
-            {
-              "feature": "fest_prize_relative_to_race",
-              "value": 0.8333333333333334,
-              "contribution": 0.39696866347423065
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.65 Non-English nod (1)",
-            "-0.48 Post-HFPA Non-English (1)",
-            "+0.40 Fest prize vs rivals (0.83)"
-          ]
-        },
-        {
-          "row_id": 21061,
-          "baseline_nominee_id": "pedro-pascal",
-          "nominee": "Pedro Pascal",
-          "film": "Behemoth!",
-          "imdb": "tt36415529",
-          "ml_primary_pct": 10.3,
-          "model_1_logistic_pct": 10.3,
-          "model_2_lightgbm_pct": 9.1,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 1.0,
-          "kalshi_vig_free_pct": 0.9,
-          "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 9.3,
-          "delta_ml_vs_swarm_pp": 10.3,
-          "biggest_disagreement": "+10.3 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "fest_in_competition",
-              "value": 0.0,
-              "contribution": 0.19199115593551513
-            },
-            {
-              "feature": "acting_x_has_picture_nod",
-              "value": 0.0,
-              "contribution": -0.14261974031296393
-            },
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 0.0,
-              "contribution": -0.12922486955225274
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.19 Cannes/Venice/Berlin Comp (0)",
-            "-0.14 Acting w/ Picture nod (0)",
-            "-0.13 Non-English nod (0)"
-          ]
-        },
-        {
-          "row_id": 21062,
-          "baseline_nominee_id": "andrew-scott",
-          "nominee": "Andrew Scott",
-          "film": "Elsinore",
-          "imdb": "tt37363222",
-          "ml_primary_pct": 6.9,
-          "model_1_logistic_pct": 6.9,
-          "model_2_lightgbm_pct": 8.7,
-          "swarm_v1_2_pct": 81.0,
-          "kalshi_pct": 78.0,
-          "kalshi_vig_free_pct": 72.9,
-          "polymarket_pct": 82.0,
-          "delta_ml_vs_kalshi_pp": -71.1,
-          "delta_ml_vs_swarm_pp": -74.1,
-          "biggest_disagreement": "-75.1 pp (vs Poly)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -0.6932963585135148,
-              "contribution": -0.25943503048187166
-            },
-            {
-              "feature": "film_noms_race_share",
-              "value": 0.05263157894736842,
-              "contribution": 0.2442366537678311
-            },
-            {
-              "feature": "fest_in_competition",
-              "value": 0.0,
-              "contribution": 0.19199115593551513
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "-0.26 Noms z-score vs field (-0.69)",
-            "+0.24 Noms share in race (0.05)",
-            "+0.19 Cannes/Venice/Berlin Comp (0)"
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.29 Runtime vs field (1.49)",
+            "+0.24 Noms z-score vs field (1.87)"
           ]
         },
         {
@@ -3036,37 +2919,154 @@
           "nominee": "John Turturro",
           "film": "The Only Living Pickpocket In New York",
           "imdb": "tt36482679",
-          "ml_primary_pct": 6.9,
-          "model_1_logistic_pct": 6.9,
-          "model_2_lightgbm_pct": 8.7,
+          "ml_primary_pct": 15.6,
+          "model_1_logistic_pct": 15.6,
+          "model_2_lightgbm_pct": 29.6,
           "swarm_v1_2_pct": 4.0,
           "kalshi_pct": 9.0,
           "kalshi_vig_free_pct": 8.4,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": -2.1,
-          "delta_ml_vs_swarm_pp": 2.9,
-          "biggest_disagreement": "+2.9 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 6.6,
+          "delta_ml_vs_swarm_pp": 11.6,
+          "biggest_disagreement": "+11.6 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_noms_race_zscore",
-              "value": -0.6932963585135148,
-              "contribution": -0.25943503048187166
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
             },
             {
-              "feature": "film_noms_race_share",
-              "value": 0.05263157894736842,
-              "contribution": 0.2442366537678311
+              "feature": "film_duration_zscore_race",
+              "value": -1.418014650925453,
+              "contribution": -0.27336723543369684
             },
             {
-              "feature": "fest_in_competition",
-              "value": 0.0,
-              "contribution": 0.19199115593551513
+              "feature": "critics_big3_any_exact_win",
+              "value": 1.0,
+              "contribution": 0.26934754044417125
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.26 Noms z-score vs field (-0.69)",
-            "+0.24 Noms share in race (0.05)",
-            "+0.19 Cannes/Venice/Berlin Comp (0)"
+            "+0.37 CCA nod vs field (0.50)",
+            "-0.27 Runtime vs field (-1.42)",
+            "+0.27 Won NYFCC/LAFCA/NBR (1)"
+          ]
+        },
+        {
+          "row_id": 21062,
+          "baseline_nominee_id": "andrew-scott",
+          "nominee": "Andrew Scott",
+          "film": "Elsinore",
+          "imdb": "tt37363222",
+          "ml_primary_pct": 15.3,
+          "model_1_logistic_pct": 15.3,
+          "model_2_lightgbm_pct": 22.3,
+          "swarm_v1_2_pct": 81.0,
+          "kalshi_pct": 78.0,
+          "kalshi_vig_free_pct": 72.9,
+          "polymarket_pct": 82.0,
+          "delta_ml_vs_kalshi_pp": -62.7,
+          "delta_ml_vs_swarm_pp": -65.7,
+          "biggest_disagreement": "-66.7 pp (vs Poly)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "critics_big3_any_exact_win",
+              "value": 1.0,
+              "contribution": 0.26934754044417125
+            },
+            {
+              "feature": "critics_exact_wins_vs_race_avg",
+              "value": 0.6666666666666667,
+              "contribution": 0.1599059845275266
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.27 Won NYFCC/LAFCA/NBR (1)",
+            "+0.16 Big-3 Critics wins vs field (0.67)"
+          ]
+        },
+        {
+          "row_id": 21063,
+          "baseline_nominee_id": "sebastian-stan",
+          "nominee": "Sebastian Stan",
+          "film": "Fjord",
+          "imdb": "tt35410859",
+          "ml_primary_pct": 8.9,
+          "model_1_logistic_pct": 8.9,
+          "model_2_lightgbm_pct": 8.1,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 3.0,
+          "kalshi_vig_free_pct": 2.8,
+          "polymarket_pct": 3.0,
+          "delta_ml_vs_kalshi_pp": 5.9,
+          "delta_ml_vs_swarm_pp": 8.9,
+          "biggest_disagreement": "+8.9 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "fest_prize_relative_to_race",
+              "value": 0.8333333333333334,
+              "contribution": 0.1665267503919433
+            },
+            {
+              "feature": "critics_big3_any_exact_win",
+              "value": 0.0,
+              "contribution": -0.13467377022208565
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.37 CCA nod vs field (-0.50)",
+            "+0.17 Fest prize vs rivals (0.83)",
+            "-0.13 Won NYFCC/LAFCA/NBR (0)"
+          ]
+        },
+        {
+          "row_id": 21061,
+          "baseline_nominee_id": "pedro-pascal",
+          "nominee": "Pedro Pascal",
+          "film": "Behemoth!",
+          "imdb": "tt36415529",
+          "ml_primary_pct": 5.3,
+          "model_1_logistic_pct": 5.3,
+          "model_2_lightgbm_pct": 4.8,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 1.0,
+          "kalshi_vig_free_pct": 0.9,
+          "polymarket_pct": null,
+          "delta_ml_vs_kalshi_pp": 4.3,
+          "delta_ml_vs_swarm_pp": 5.3,
+          "biggest_disagreement": "+5.3 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "is_q4_release",
+              "value": 1.0,
+              "contribution": 0.2915316467764042
+            },
+            {
+              "feature": "critics_big3_any_exact_win",
+              "value": 0.0,
+              "contribution": -0.13467377022208565
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.37 CCA nod vs field (-0.50)",
+            "+0.29 Q4 release (Oct–Dec) (1)",
+            "-0.13 Won NYFCC/LAFCA/NBR (0)"
           ]
         },
         {
@@ -3075,37 +3075,37 @@
           "nominee": "Robert Pattinson",
           "film": "Primetime",
           "imdb": "tt34206385",
-          "ml_primary_pct": 3.8,
-          "model_1_logistic_pct": 3.8,
-          "model_2_lightgbm_pct": 8.3,
+          "ml_primary_pct": 2.1,
+          "model_1_logistic_pct": 2.1,
+          "model_2_lightgbm_pct": 3.8,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 4.0,
           "kalshi_vig_free_pct": 3.7,
           "polymarket_pct": 3.0,
-          "delta_ml_vs_kalshi_pp": -0.2,
-          "delta_ml_vs_swarm_pp": 3.8,
-          "biggest_disagreement": "+3.8 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": -1.9,
+          "delta_ml_vs_swarm_pp": 2.1,
+          "biggest_disagreement": "+2.1 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "fest_in_competition",
-              "value": 1.0,
-              "contribution": -0.3839823118710303
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
             },
             {
-              "feature": "film_noms_race_zscore",
-              "value": -0.6932963585135148,
-              "contribution": -0.25943503048187166
+              "feature": "critics_big3_any_exact_win",
+              "value": 0.0,
+              "contribution": -0.13467377022208565
             },
             {
-              "feature": "film_noms_race_share",
-              "value": 0.05263157894736842,
-              "contribution": 0.2442366537678311
+              "feature": "film_duration_zscore_race",
+              "value": -0.6571287406727709,
+              "contribution": -0.12668237739610344
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.38 Cannes/Venice/Berlin Comp (1)",
-            "-0.26 Noms z-score vs field (-0.69)",
-            "+0.24 Noms share in race (0.05)"
+            "-0.37 CCA nod vs field (-0.50)",
+            "-0.13 Won NYFCC/LAFCA/NBR (0)",
+            "-0.13 Runtime vs field (-0.66)"
           ]
         }
       ]
@@ -3113,87 +3113,87 @@
     {
       "category_id": "actress-drama",
       "category_display": "Actress – Drama",
-      "ml_leader": "Virginie Efira",
-      "ml_leader_pct": 56.7,
+      "ml_leader": "Jeon Do-yeon",
+      "ml_leader_pct": 64.7,
       "swarm_leader": "Jeon Do-yeon",
       "kalshi_leader": "Jeon Do-yeon",
       "nominees": [
+        {
+          "row_id": 21095,
+          "baseline_nominee_id": "jeon-do-yeon",
+          "nominee": "Jeon Do-yeon",
+          "film": "Possible Love",
+          "imdb": "tt37803364",
+          "ml_primary_pct": 64.7,
+          "model_1_logistic_pct": 64.7,
+          "model_2_lightgbm_pct": 62.4,
+          "swarm_v1_2_pct": 96.0,
+          "kalshi_pct": 75.0,
+          "kalshi_vig_free_pct": 69.1,
+          "polymarket_pct": 69.0,
+          "delta_ml_vs_kalshi_pp": -10.3,
+          "delta_ml_vs_swarm_pp": -31.3,
+          "biggest_disagreement": "-31.3 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "critics_exact_wins_vs_race_avg",
+              "value": 1.5,
+              "contribution": 0.3597884651869348
+            },
+            {
+              "feature": "critics_big3_exact_win_count",
+              "value": 2.0,
+              "contribution": 0.30361303054475824
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.36 Big-3 Critics wins vs field (1.50)",
+            "+0.30 Big-3 Critics exact wins (2)"
+          ]
+        },
         {
           "row_id": 21091,
           "baseline_nominee_id": "virginie-efira",
           "nominee": "Virginie Efira",
           "film": "All of a Sudden",
           "imdb": "tt36834996",
-          "ml_primary_pct": 56.7,
-          "model_1_logistic_pct": 56.7,
-          "model_2_lightgbm_pct": 43.6,
+          "ml_primary_pct": 12.0,
+          "model_1_logistic_pct": 12.0,
+          "model_2_lightgbm_pct": 10.7,
           "swarm_v1_2_pct": 1.0,
           "kalshi_pct": 9.0,
           "kalshi_vig_free_pct": 8.3,
           "polymarket_pct": 10.0,
-          "delta_ml_vs_kalshi_pp": 47.7,
-          "delta_ml_vs_swarm_pp": 55.7,
-          "biggest_disagreement": "+55.7 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 3.0,
+          "delta_ml_vs_swarm_pp": 11.0,
+          "biggest_disagreement": "+11.0 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "fest_acting_prize_won",
-              "value": 1.0,
-              "contribution": 0.6184493876880273
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
             },
             {
               "feature": "film_noms_race_zscore",
               "value": 1.2532010295690077,
-              "contribution": 0.46895421173600554
+              "contribution": 0.1598474240623979
             },
             {
-              "feature": "film_is_non_english_nod",
+              "feature": "film_noms_race_rank",
               "value": 1.0,
-              "contribution": 0.3876746086567582
+              "contribution": 0.14538842377770944
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.62 Fest Acting prize win (1)",
-            "+0.47 Noms z-score vs field (1.25)",
-            "+0.39 Non-English nod (1)"
-          ]
-        },
-        {
-          "row_id": 21093,
-          "baseline_nominee_id": "renate-reinsve",
-          "nominee": "Renate Reinsve",
-          "film": "Fjord",
-          "imdb": "tt35410859",
-          "ml_primary_pct": 15.5,
-          "model_1_logistic_pct": 15.5,
-          "model_2_lightgbm_pct": 16.7,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 2.0,
-          "kalshi_vig_free_pct": 1.8,
-          "polymarket_pct": 4.0,
-          "delta_ml_vs_kalshi_pp": 13.5,
-          "delta_ml_vs_swarm_pp": 15.5,
-          "biggest_disagreement": "+15.5 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 1.0,
-              "contribution": 0.3876746086567582
-            },
-            {
-              "feature": "fest_acting_prize_won",
-              "value": 0.0,
-              "contribution": -0.3092246938440135
-            },
-            {
-              "feature": "post_hfpa_x_non_english",
-              "value": 1.0,
-              "contribution": -0.28871678387518396
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.39 Non-English nod (1)",
-            "-0.31 Fest Acting prize win (0)",
-            "-0.29 Post-HFPA Non-English (1)"
+            "-0.37 CCA nod vs field (-0.50)",
+            "+0.16 Noms z-score vs field (1.25)",
+            "+0.15 Noms rank in race (1)"
           ]
         },
         {
@@ -3202,76 +3202,37 @@
           "nominee": "Sandra Huller",
           "film": "Rose",
           "imdb": "tt25399154",
-          "ml_primary_pct": 10.4,
-          "model_1_logistic_pct": 10.4,
-          "model_2_lightgbm_pct": 7.7,
+          "ml_primary_pct": 11.6,
+          "model_1_logistic_pct": 11.6,
+          "model_2_lightgbm_pct": 12.4,
           "swarm_v1_2_pct": 3.0,
           "kalshi_pct": 19.0,
           "kalshi_vig_free_pct": 17.5,
           "polymarket_pct": 18.0,
-          "delta_ml_vs_kalshi_pp": -8.6,
-          "delta_ml_vs_swarm_pp": 7.4,
-          "biggest_disagreement": "-8.6 pp (vs Kalshi)",
+          "delta_ml_vs_kalshi_pp": -7.4,
+          "delta_ml_vs_swarm_pp": 8.6,
+          "biggest_disagreement": "+8.6 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "fest_acting_prize_won",
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -1.8458071299865302,
+              "contribution": -0.3558377848486353
+            },
+            {
+              "feature": "critics_big3_any_exact_win",
               "value": 1.0,
-              "contribution": 0.6184493876880273
-            },
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 0.0,
-              "contribution": -0.3876746086567582
-            },
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -0.895143592549291,
-              "contribution": -0.3349672940971468
+              "contribution": 0.2693475404441713
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.62 Fest Acting prize win (1)",
-            "-0.39 Non-English nod (0)",
-            "-0.33 Noms z-score vs field (-0.90)"
-          ]
-        },
-        {
-          "row_id": 21095,
-          "baseline_nominee_id": "jeon-do-yeon",
-          "nominee": "Jeon Do-yeon",
-          "film": "Possible Love",
-          "imdb": "tt37803364",
-          "ml_primary_pct": 7.9,
-          "model_1_logistic_pct": 7.9,
-          "model_2_lightgbm_pct": 20.9,
-          "swarm_v1_2_pct": 96.0,
-          "kalshi_pct": 75.0,
-          "kalshi_vig_free_pct": 69.1,
-          "polymarket_pct": 69.0,
-          "delta_ml_vs_kalshi_pp": -67.1,
-          "delta_ml_vs_swarm_pp": -88.1,
-          "biggest_disagreement": "-88.1 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "fest_major_jury_prize_won",
-              "value": 1.0,
-              "contribution": -0.6888275394679527
-            },
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 1.0,
-              "contribution": 0.3876746086567582
-            },
-            {
-              "feature": "fest_acting_prize_won",
-              "value": 0.0,
-              "contribution": -0.3092246938440135
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "-0.69 Major fest Jury Prize (1)",
-            "+0.39 Non-English nod (1)",
-            "-0.31 Fest Acting prize win (0)"
+            "+0.37 CCA nod vs field (0.50)",
+            "-0.36 Runtime vs field (-1.85)",
+            "+0.27 Won NYFCC/LAFCA/NBR (1)"
           ]
         },
         {
@@ -3280,37 +3241,76 @@
           "nominee": "Emily Blunt",
           "film": "Disclosure Day",
           "imdb": "tt15047880",
-          "ml_primary_pct": 7.1,
-          "model_1_logistic_pct": 7.1,
-          "model_2_lightgbm_pct": 6.1,
+          "ml_primary_pct": 5.3,
+          "model_1_logistic_pct": 5.3,
+          "model_2_lightgbm_pct": 4.9,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 1.5,
           "kalshi_vig_free_pct": 1.4,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 5.6,
-          "delta_ml_vs_swarm_pp": 7.1,
-          "biggest_disagreement": "+7.1 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 3.8,
+          "delta_ml_vs_swarm_pp": 5.3,
+          "biggest_disagreement": "+5.3 pp (vs Swarm)",
           "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "is_overdue_veteran",
+              "value": 1.0,
+              "contribution": 0.1423133370190549
+            },
             {
               "feature": "fest_in_competition",
               "value": 0.0,
-              "contribution": 0.47997788983878786
-            },
-            {
-              "feature": "film_is_non_english_nod",
-              "value": 0.0,
-              "contribution": -0.3876746086567582
-            },
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -0.895143592549291,
-              "contribution": -0.3349672940971468
+              "contribution": 0.13944924066889552
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.48 Cannes/Venice/Berlin Comp (0)",
-            "-0.39 Non-English nod (0)",
-            "-0.33 Noms z-score vs field (-0.90)"
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.14 Overdue veteran (3+ noms, 0 wins) (1)",
+            "+0.14 Cannes/Venice/Berlin Comp (0)"
+          ]
+        },
+        {
+          "row_id": 21093,
+          "baseline_nominee_id": "renate-reinsve",
+          "nominee": "Renate Reinsve",
+          "film": "Fjord",
+          "imdb": "tt35410859",
+          "ml_primary_pct": 4.8,
+          "model_1_logistic_pct": 4.8,
+          "model_2_lightgbm_pct": 6.5,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 2.0,
+          "kalshi_vig_free_pct": 1.8,
+          "polymarket_pct": 4.0,
+          "delta_ml_vs_kalshi_pp": 2.8,
+          "delta_ml_vs_swarm_pp": 4.8,
+          "biggest_disagreement": "+4.8 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "critics_big3_any_exact_win",
+              "value": 0.0,
+              "contribution": -0.13467377022208565
+            },
+            {
+              "feature": "critics_exact_wins_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.11992948839564493
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.37 CCA nod vs field (-0.50)",
+            "-0.13 Won NYFCC/LAFCA/NBR (0)",
+            "-0.12 Big-3 Critics wins vs field (-0.50)"
           ]
         },
         {
@@ -3319,37 +3319,37 @@
           "nominee": "Lea Seydoux",
           "film": "Gentle Monster",
           "imdb": "tt37020296",
-          "ml_primary_pct": 2.4,
-          "model_1_logistic_pct": 2.4,
-          "model_2_lightgbm_pct": 5.1,
+          "ml_primary_pct": 1.6,
+          "model_1_logistic_pct": 1.6,
+          "model_2_lightgbm_pct": 3.2,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 2.0,
           "kalshi_vig_free_pct": 1.8,
           "polymarket_pct": 2.0,
-          "delta_ml_vs_kalshi_pp": 0.4,
-          "delta_ml_vs_swarm_pp": 2.4,
-          "biggest_disagreement": "+2.4 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": -0.4,
+          "delta_ml_vs_swarm_pp": 1.6,
+          "biggest_disagreement": "+1.6 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_is_non_english_nod",
-              "value": 0.0,
-              "contribution": -0.3876746086567582
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
             },
             {
-              "feature": "film_noms_race_zscore",
-              "value": -0.895143592549291,
-              "contribution": -0.3349672940971468
+              "feature": "critics_big3_any_exact_win",
+              "value": 0.0,
+              "contribution": -0.13467377022208565
             },
             {
               "feature": "fest_prize_relative_to_race",
               "value": -0.6666666666666666,
-              "contribution": -0.3175749307793845
+              "contribution": -0.13322140031355464
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.39 Non-English nod (0)",
-            "-0.33 Noms z-score vs field (-0.90)",
-            "-0.32 Fest prize vs rivals (-0.67)"
+            "-0.37 CCA nod vs field (-0.50)",
+            "-0.13 Won NYFCC/LAFCA/NBR (0)",
+            "-0.13 Fest prize vs rivals (-0.67)"
           ]
         }
       ]
@@ -3358,7 +3358,7 @@
       "category_id": "actor-comedy",
       "category_display": "Actor – M/C",
       "ml_leader": "John Malkovich",
-      "ml_leader_pct": 51.8,
+      "ml_leader_pct": 55.7,
       "swarm_leader": "John Malkovich",
       "kalshi_leader": "John Malkovich",
       "nominees": [
@@ -3368,76 +3368,37 @@
           "nominee": "John Malkovich",
           "film": "Wild Horse Nine",
           "imdb": "tt15799564",
-          "ml_primary_pct": 51.8,
-          "model_1_logistic_pct": 51.8,
-          "model_2_lightgbm_pct": 26.3,
+          "ml_primary_pct": 55.7,
+          "model_1_logistic_pct": 55.7,
+          "model_2_lightgbm_pct": 54.5,
           "swarm_v1_2_pct": 98.0,
           "kalshi_pct": 88.0,
           "kalshi_vig_free_pct": 81.9,
           "polymarket_pct": 86.0,
-          "delta_ml_vs_kalshi_pp": -36.2,
-          "delta_ml_vs_swarm_pp": -46.2,
-          "biggest_disagreement": "-46.2 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": -32.3,
+          "delta_ml_vs_swarm_pp": -42.3,
+          "biggest_disagreement": "-42.3 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "fest_acting_prize_won",
-              "value": 1.0,
-              "contribution": 0.7730617346100339
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
             },
             {
-              "feature": "fest_in_competition",
+              "feature": "critics_big3_any_exact_win",
               "value": 1.0,
-              "contribution": -0.47997788983878786
+              "contribution": 0.3366844255552141
             },
             {
-              "feature": "fest_prize_relative_to_race",
+              "feature": "critics_exact_wins_vs_race_avg",
               "value": 0.8333333333333334,
-              "contribution": 0.39696866347423065
+              "contribution": 0.19988248065940822
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.77 Fest Acting prize win (1)",
-            "-0.48 Cannes/Venice/Berlin Comp (1)",
-            "+0.40 Fest prize vs rivals (0.83)"
-          ]
-        },
-        {
-          "row_id": 21071,
-          "baseline_nominee_id": "seth-rogen",
-          "nominee": "Seth Rogen",
-          "film": "The Invite",
-          "imdb": "tt14173636",
-          "ml_primary_pct": 25.6,
-          "model_1_logistic_pct": 25.6,
-          "model_2_lightgbm_pct": 37.8,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 2.0,
-          "kalshi_vig_free_pct": 1.9,
-          "polymarket_pct": 2.0,
-          "delta_ml_vs_kalshi_pp": 23.6,
-          "delta_ml_vs_swarm_pp": 25.6,
-          "biggest_disagreement": "+25.6 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_noms_race_zscore",
-              "value": 1.695158759052026,
-              "contribution": 0.6343370463811562
-            },
-            {
-              "feature": "film_acting_noms_count",
-              "value": 4.0,
-              "contribution": -0.4118937407716288
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 1.0,
-              "contribution": 0.33908750851017777
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.63 Noms z-score vs field (1.70)",
-            "-0.41 Acting noms count (4)",
-            "+0.34 Director nod (1)"
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.34 Won NYFCC/LAFCA/NBR (1)",
+            "+0.20 Big-3 Critics wins vs field (0.83)"
           ]
         },
         {
@@ -3446,37 +3407,76 @@
           "nominee": "Ryan Gosling",
           "film": "Project Hail Mary",
           "imdb": "tt12042730",
-          "ml_primary_pct": 9.2,
-          "model_1_logistic_pct": 9.2,
-          "model_2_lightgbm_pct": 12.5,
+          "ml_primary_pct": 16.4,
+          "model_1_logistic_pct": 16.4,
+          "model_2_lightgbm_pct": 15.6,
           "swarm_v1_2_pct": 2.0,
           "kalshi_pct": 2.0,
           "kalshi_vig_free_pct": 1.9,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 7.2,
-          "delta_ml_vs_swarm_pp": 7.2,
-          "biggest_disagreement": "+7.2 pp (vs Kalshi)",
+          "delta_ml_vs_kalshi_pp": 14.4,
+          "delta_ml_vs_swarm_pp": 14.4,
+          "biggest_disagreement": "+14.4 pp (vs Kalshi)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_has_director_nod",
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": 1.5292137975099616,
+              "contribution": 0.29480439284568444
+            },
+            {
+              "feature": "is_q4_release",
               "value": 0.0,
-              "contribution": -0.33908750851017777
-            },
-            {
-              "feature": "has_prior_gg_win",
-              "value": 1.0,
-              "contribution": 0.20606789009878826
-            },
-            {
-              "feature": "film_missing_dir_and_sp",
-              "value": 1.0,
-              "contribution": 0.19551184746935765
+              "contribution": -0.1166126587105617
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.34 Director nod (0)",
-            "+0.21 Prior GG winner (1)",
-            "+0.20 Missing Dir+Screenplay (1)"
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.29 Runtime vs field (1.53)",
+            "-0.12 Q4 release (Oct–Dec) (0)"
+          ]
+        },
+        {
+          "row_id": 21071,
+          "baseline_nominee_id": "seth-rogen",
+          "nominee": "Seth Rogen",
+          "film": "The Invite",
+          "imdb": "tt14173636",
+          "ml_primary_pct": 8.7,
+          "model_1_logistic_pct": 8.7,
+          "model_2_lightgbm_pct": 11.1,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 2.0,
+          "kalshi_vig_free_pct": 1.9,
+          "polymarket_pct": 2.0,
+          "delta_ml_vs_kalshi_pp": 6.7,
+          "delta_ml_vs_swarm_pp": 8.7,
+          "biggest_disagreement": "+8.7 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -1.2983890733575145,
+              "contribution": -0.25030561656709055
+            },
+            {
+              "feature": "film_noms_race_zscore",
+              "value": 1.695158759052026,
+              "contribution": 0.2162197082653742
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.37 CCA nod vs field (-0.50)",
+            "-0.25 Runtime vs field (-1.30)",
+            "+0.22 Noms z-score vs field (1.70)"
           ]
         },
         {
@@ -3485,76 +3485,37 @@
           "nominee": "Anthony Ippolito",
           "film": "I Play Rocky",
           "imdb": "tt11995650",
-          "ml_primary_pct": 5.0,
-          "model_1_logistic_pct": 5.0,
-          "model_2_lightgbm_pct": 9.2,
+          "ml_primary_pct": 8.0,
+          "model_1_logistic_pct": 8.0,
+          "model_2_lightgbm_pct": 7.7,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 11.0,
           "kalshi_vig_free_pct": 10.2,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": -6.0,
-          "delta_ml_vs_swarm_pp": 5.0,
-          "biggest_disagreement": "-6.0 pp (vs Kalshi)",
+          "delta_ml_vs_kalshi_pp": -3.0,
+          "delta_ml_vs_swarm_pp": 8.0,
+          "biggest_disagreement": "+8.0 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_has_director_nod",
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "is_q4_release",
               "value": 0.0,
-              "contribution": -0.33908750851017777
+              "contribution": -0.1166126587105617
             },
             {
-              "feature": "film_noms_race_zscore",
-              "value": -0.8475793795260129,
-              "contribution": -0.3171685231905781
-            },
-            {
-              "feature": "film_missing_dir_and_sp",
-              "value": 1.0,
-              "contribution": 0.19551184746935765
+              "feature": "film_noms_race_rank",
+              "value": 5.5,
+              "contribution": -0.11631073902216754
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.34 Director nod (0)",
-            "-0.32 Noms z-score vs field (-0.85)",
-            "+0.20 Missing Dir+Screenplay (1)"
-          ]
-        },
-        {
-          "row_id": 21068,
-          "baseline_nominee_id": "tom-cruise",
-          "nominee": "Tom Cruise",
-          "film": "Digger",
-          "imdb": "tt31450459",
-          "ml_primary_pct": 4.5,
-          "model_1_logistic_pct": 4.5,
-          "model_2_lightgbm_pct": 7.6,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 3.0,
-          "kalshi_vig_free_pct": 2.8,
-          "polymarket_pct": 3.0,
-          "delta_ml_vs_kalshi_pp": 1.5,
-          "delta_ml_vs_swarm_pp": 4.5,
-          "biggest_disagreement": "+4.5 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_has_director_nod",
-              "value": 1.0,
-              "contribution": 0.33908750851017777
-            },
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -0.8475793795260129,
-              "contribution": -0.3171685231905781
-            },
-            {
-              "feature": "acting_x_has_picture_nod",
-              "value": 0.0,
-              "contribution": -0.28523948062592785
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "+0.34 Director nod (1)",
-            "-0.32 Noms z-score vs field (-0.85)",
-            "-0.29 Acting w/ Picture nod (0)"
+            "+0.37 CCA nod vs field (0.50)",
+            "-0.12 Q4 release (Oct–Dec) (0)",
+            "-0.12 Noms rank in race (5.50)"
           ]
         },
         {
@@ -3563,37 +3524,76 @@
           "nominee": "Yura Borisov",
           "film": "Artificial",
           "imdb": "tt37171180",
-          "ml_primary_pct": 3.8,
-          "model_1_logistic_pct": 3.8,
-          "model_2_lightgbm_pct": 6.7,
+          "ml_primary_pct": 6.4,
+          "model_1_logistic_pct": 6.4,
+          "model_2_lightgbm_pct": 5.9,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 1.5,
           "kalshi_vig_free_pct": 1.4,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 2.3,
-          "delta_ml_vs_swarm_pp": 3.8,
-          "biggest_disagreement": "+3.8 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 4.9,
+          "delta_ml_vs_swarm_pp": 6.4,
+          "biggest_disagreement": "+6.4 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.33908750851017777
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
             },
             {
-              "feature": "acting_x_has_picture_nod",
-              "value": 0.0,
-              "contribution": -0.28523948062592785
-            },
-            {
-              "feature": "film_missing_dir_and_sp",
+              "feature": "is_q4_release",
               "value": 1.0,
-              "contribution": 0.19551184746935765
+              "contribution": 0.23322531742112337
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": 0.6636210819382853,
+              "contribution": 0.1279339818009574
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.34 Director nod (0)",
-            "-0.29 Acting w/ Picture nod (0)",
-            "+0.20 Missing Dir+Screenplay (1)"
+            "-0.37 CCA nod vs field (-0.50)",
+            "+0.23 Q4 release (Oct–Dec) (1)",
+            "+0.13 Runtime vs field (0.66)"
+          ]
+        },
+        {
+          "row_id": 21068,
+          "baseline_nominee_id": "tom-cruise",
+          "nominee": "Tom Cruise",
+          "film": "Digger",
+          "imdb": "tt31450459",
+          "ml_primary_pct": 4.7,
+          "model_1_logistic_pct": 4.7,
+          "model_2_lightgbm_pct": 5.2,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 3.0,
+          "kalshi_vig_free_pct": 2.8,
+          "polymarket_pct": 3.0,
+          "delta_ml_vs_kalshi_pp": 1.7,
+          "delta_ml_vs_swarm_pp": 4.7,
+          "biggest_disagreement": "+4.7 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "is_q4_release",
+              "value": 1.0,
+              "contribution": 0.23322531742112337
+            },
+            {
+              "feature": "rt_score_minus_race_max",
+              "value": -43.0,
+              "contribution": -0.21872054062815818
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.37 CCA nod vs field (-0.50)",
+            "+0.23 Q4 release (Oct–Dec) (1)",
+            "-0.22 RT gap to race leader (-43)"
           ]
         }
       ]
@@ -3602,7 +3602,7 @@
       "category_id": "actress-comedy",
       "category_display": "Actress – M/C",
       "ml_leader": "Julianne Moore",
-      "ml_leader_pct": 44.4,
+      "ml_leader_pct": 38.3,
       "swarm_leader": "Julianne Moore",
       "kalshi_leader": "Julianne Moore",
       "nominees": [
@@ -3612,37 +3612,37 @@
           "nominee": "Julianne Moore",
           "film": "The Debut",
           "imdb": "tt34718200",
-          "ml_primary_pct": 44.4,
-          "model_1_logistic_pct": 44.4,
-          "model_2_lightgbm_pct": 35.7,
+          "ml_primary_pct": 38.3,
+          "model_1_logistic_pct": 38.3,
+          "model_2_lightgbm_pct": 28.9,
           "swarm_v1_2_pct": 78.0,
           "kalshi_pct": 88.0,
           "kalshi_vig_free_pct": 78.9,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": -43.6,
-          "delta_ml_vs_swarm_pp": -33.6,
-          "biggest_disagreement": "-43.6 pp (vs Kalshi)",
+          "delta_ml_vs_kalshi_pp": -49.7,
+          "delta_ml_vs_swarm_pp": -39.7,
+          "biggest_disagreement": "-49.7 pp (vs Kalshi)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_has_director_nod",
-              "value": 1.0,
-              "contribution": 0.45211667801357036
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -0.7581753965757472,
+              "contribution": -0.1461623206787687
             },
             {
               "feature": "film_noms_race_zscore",
               "value": 1.0439078454267836,
-              "contribution": 0.39063563564539217
-            },
-            {
-              "feature": "film_noms_race_share",
-              "value": 0.3157894736842105,
-              "contribution": -0.31938639338870217
+              "contribution": 0.13315180574611132
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.45 Director nod (1)",
-            "+0.39 Noms z-score vs field (1.04)",
-            "-0.32 Noms share in race (0.32)"
+            "+0.37 CCA nod vs field (0.50)",
+            "-0.15 Runtime vs field (-0.76)",
+            "+0.13 Noms z-score vs field (1.04)"
           ]
         },
         {
@@ -3651,37 +3651,37 @@
           "nominee": "Olivia Wilde",
           "film": "The Invite",
           "imdb": "tt14173636",
-          "ml_primary_pct": 28.2,
-          "model_1_logistic_pct": 28.2,
-          "model_2_lightgbm_pct": 30.4,
+          "ml_primary_pct": 30.8,
+          "model_1_logistic_pct": 30.8,
+          "model_2_lightgbm_pct": 39.7,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 3.0,
           "kalshi_vig_free_pct": 2.7,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 25.2,
-          "delta_ml_vs_swarm_pp": 28.2,
-          "biggest_disagreement": "+28.2 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 27.8,
+          "delta_ml_vs_swarm_pp": 30.8,
+          "biggest_disagreement": "+30.8 pp (vs Swarm)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_noms_race_zscore",
-              "value": 1.4123459085185897,
-              "contribution": 0.528507036461413
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 1.0,
-              "contribution": 0.45211667801357036
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
             },
             {
               "feature": "film_acting_noms_count",
               "value": 4.0,
-              "contribution": -0.4435778746771387
+              "contribution": -0.21740831517135903
+            },
+            {
+              "feature": "film_noms_race_zscore",
+              "value": 1.4123459085185897,
+              "contribution": 0.18014656071532711
             }
           ],
           "top_3_ml_drivers_text": [
-            "+0.53 Noms z-score vs field (1.41)",
-            "+0.45 Director nod (1)",
-            "-0.44 Acting noms count (4)"
+            "+0.37 CCA nod vs field (0.50)",
+            "-0.22 Acting noms count (4)",
+            "+0.18 Noms z-score vs field (1.41)"
           ]
         },
         {
@@ -3690,115 +3690,37 @@
           "nominee": "Inde Navarrette",
           "film": "Obsession",
           "imdb": "tt37287335",
-          "ml_primary_pct": 11.9,
-          "model_1_logistic_pct": 11.9,
-          "model_2_lightgbm_pct": 15.0,
+          "ml_primary_pct": 18.3,
+          "model_1_logistic_pct": 18.3,
+          "model_2_lightgbm_pct": 14.8,
           "swarm_v1_2_pct": 22.0,
           "kalshi_pct": 14.0,
           "kalshi_vig_free_pct": 12.6,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": -2.1,
-          "delta_ml_vs_swarm_pp": -10.1,
-          "biggest_disagreement": "-10.1 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 4.3,
+          "delta_ml_vs_swarm_pp": -3.7,
+          "biggest_disagreement": "+4.3 pp (vs Kalshi)",
           "top_3_ml_drivers": [
             {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.22605833900678518
+              "feature": "cca_nom_vs_race_avg",
+              "value": 0.5,
+              "contribution": 0.3663487301129422
             },
             {
-              "feature": "acting_x_has_picture_nod",
+              "feature": "film_duration_zscore_race",
+              "value": 0.641533027871783,
+              "contribution": 0.12367580980511196
+            },
+            {
+              "feature": "cca_nom_same_role",
               "value": 1.0,
-              "contribution": 0.21392961046944586
-            },
-            {
-              "feature": "film_missing_dir_and_sp",
-              "value": 1.0,
-              "contribution": 0.13034123164623843
+              "contribution": 0.09476556908920211
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.23 Director nod (0)",
-            "+0.21 Acting w/ Picture nod (1)",
-            "+0.13 Missing Dir+Screenplay (1)"
-          ]
-        },
-        {
-          "row_id": 21102,
-          "baseline_nominee_id": "olivia-colman",
-          "nominee": "Olivia Colman",
-          "film": "Wicker",
-          "imdb": "tt29611136",
-          "ml_primary_pct": 6.0,
-          "model_1_logistic_pct": 6.0,
-          "model_2_lightgbm_pct": 6.0,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 1.5,
-          "kalshi_vig_free_pct": 1.3,
-          "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 4.5,
-          "delta_ml_vs_swarm_pp": 6.0,
-          "biggest_disagreement": "+6.0 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -0.7982824700322463,
-              "contribution": -0.2987213684347117
-            },
-            {
-              "feature": "film_noms_race_share",
-              "value": 0.05263157894736842,
-              "contribution": 0.24423665376783107
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.22605833900678518
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "-0.30 Noms z-score vs field (-0.80)",
-            "+0.24 Noms share in race (0.05)",
-            "-0.23 Director nod (0)"
-          ]
-        },
-        {
-          "row_id": 21100,
-          "baseline_nominee_id": "zendaya",
-          "nominee": "Zendaya",
-          "film": "The Drama",
-          "imdb": "tt33071426",
-          "ml_primary_pct": 4.8,
-          "model_1_logistic_pct": 4.8,
-          "model_2_lightgbm_pct": 6.5,
-          "swarm_v1_2_pct": 0.0,
-          "kalshi_pct": 3.0,
-          "kalshi_vig_free_pct": 2.7,
-          "polymarket_pct": 3.0,
-          "delta_ml_vs_kalshi_pp": 1.8,
-          "delta_ml_vs_swarm_pp": 4.8,
-          "biggest_disagreement": "+4.8 pp (vs Swarm)",
-          "top_3_ml_drivers": [
-            {
-              "feature": "film_noms_race_zscore",
-              "value": -0.7982824700322463,
-              "contribution": -0.2987213684347117
-            },
-            {
-              "feature": "film_noms_race_share",
-              "value": 0.05263157894736842,
-              "contribution": 0.24423665376783107
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.22605833900678518
-            }
-          ],
-          "top_3_ml_drivers_text": [
-            "-0.30 Noms z-score vs field (-0.80)",
-            "+0.24 Noms share in race (0.05)",
-            "-0.23 Director nod (0)"
+            "+0.37 CCA nod vs field (0.50)",
+            "+0.12 Runtime vs field (0.64)",
+            "+0.09 Critics' Choice nod (1)"
           ]
         },
         {
@@ -3807,37 +3729,115 @@
           "nominee": "Hannah Einbinder",
           "film": "Teenage Sex and Death at Camp Miasma",
           "imdb": "tt35298123",
-          "ml_primary_pct": 4.7,
-          "model_1_logistic_pct": 4.7,
-          "model_2_lightgbm_pct": 6.4,
+          "ml_primary_pct": 5.7,
+          "model_1_logistic_pct": 5.7,
+          "model_2_lightgbm_pct": 7.8,
           "swarm_v1_2_pct": 0.0,
           "kalshi_pct": 2.0,
           "kalshi_vig_free_pct": 1.8,
           "polymarket_pct": null,
-          "delta_ml_vs_kalshi_pp": 2.7,
-          "delta_ml_vs_swarm_pp": 4.7,
-          "biggest_disagreement": "+4.7 pp (vs Swarm)",
+          "delta_ml_vs_kalshi_pp": 3.7,
+          "delta_ml_vs_swarm_pp": 5.7,
+          "biggest_disagreement": "+5.7 pp (vs Swarm)",
           "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": 1.6913143462074307,
+              "contribution": 0.32605440766802246
+            },
             {
               "feature": "film_noms_race_zscore",
               "value": -0.7982824700322463,
-              "contribution": -0.2987213684347117
-            },
-            {
-              "feature": "film_noms_race_share",
-              "value": 0.05263157894736842,
-              "contribution": 0.24423665376783107
-            },
-            {
-              "feature": "film_has_director_nod",
-              "value": 0.0,
-              "contribution": -0.22605833900678518
+              "contribution": -0.10182196909996749
             }
           ],
           "top_3_ml_drivers_text": [
-            "-0.30 Noms z-score vs field (-0.80)",
-            "+0.24 Noms share in race (0.05)",
-            "-0.23 Director nod (0)"
+            "-0.37 CCA nod vs field (-0.50)",
+            "+0.33 Runtime vs field (1.69)",
+            "-0.10 Noms z-score vs field (-0.80)"
+          ]
+        },
+        {
+          "row_id": 21102,
+          "baseline_nominee_id": "olivia-colman",
+          "nominee": "Olivia Colman",
+          "film": "Wicker",
+          "imdb": "tt29611136",
+          "ml_primary_pct": 4.1,
+          "model_1_logistic_pct": 4.1,
+          "model_2_lightgbm_pct": 5.0,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 1.5,
+          "kalshi_vig_free_pct": 1.3,
+          "polymarket_pct": null,
+          "delta_ml_vs_kalshi_pp": 2.6,
+          "delta_ml_vs_swarm_pp": 4.1,
+          "biggest_disagreement": "+4.1 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -0.7581753965757472,
+              "contribution": -0.1461623206787687
+            },
+            {
+              "feature": "film_noms_race_zscore",
+              "value": -0.7982824700322463,
+              "contribution": -0.10182196909996749
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.37 CCA nod vs field (-0.50)",
+            "-0.15 Runtime vs field (-0.76)",
+            "-0.10 Noms z-score vs field (-0.80)"
+          ]
+        },
+        {
+          "row_id": 21100,
+          "baseline_nominee_id": "zendaya",
+          "nominee": "Zendaya",
+          "film": "The Drama",
+          "imdb": "tt33071426",
+          "ml_primary_pct": 2.7,
+          "model_1_logistic_pct": 2.7,
+          "model_2_lightgbm_pct": 3.7,
+          "swarm_v1_2_pct": 0.0,
+          "kalshi_pct": 3.0,
+          "kalshi_vig_free_pct": 2.7,
+          "polymarket_pct": 3.0,
+          "delta_ml_vs_kalshi_pp": -0.3,
+          "delta_ml_vs_swarm_pp": 2.7,
+          "biggest_disagreement": "+2.7 pp (vs Swarm)",
+          "top_3_ml_drivers": [
+            {
+              "feature": "cca_nom_vs_race_avg",
+              "value": -0.5,
+              "contribution": -0.3663487301129422
+            },
+            {
+              "feature": "rt_score_race_zscore",
+              "value": -1.9914052030352383,
+              "contribution": -0.1479707220859558
+            },
+            {
+              "feature": "film_duration_zscore_race",
+              "value": -0.7581753965757472,
+              "contribution": -0.1461623206787687
+            }
+          ],
+          "top_3_ml_drivers_text": [
+            "-0.37 CCA nod vs field (-0.50)",
+            "-0.15 RT Tomatometer vs field (-1.99)",
+            "-0.15 Runtime vs field (-0.76)"
           ]
         }
       ]
@@ -3845,201 +3845,201 @@
   ],
   "model_1_top_weights": [
     {
+      "feature": "critics_big3_any_exact_win",
+      "scale_type": "binary (0->1)",
+      "weight": 0.46853996203801734,
+      "effective_weight": 0.4040213106662569,
+      "abs_effective_weight": 0.4040213106662569
+    },
+    {
+      "feature": "cca_nom_vs_race_avg",
+      "scale_type": "continuous (2 SD)",
+      "weight": 0.43216042429729595,
+      "effective_weight": 0.37265128951479276,
+      "abs_effective_weight": 0.37265128951479276
+    },
+    {
       "feature": "picture_x_missing_dir_and_sp",
       "scale_type": "binary (0->1)",
-      "weight": -1.6243508161841473,
-      "effective_weight": -1.617736565848952,
-      "abs_effective_weight": 1.617736565848952
+      "weight": -0.42682377769478186,
+      "effective_weight": -0.3680495071064538,
+      "abs_effective_weight": 0.3680495071064538
     },
     {
-      "feature": "fest_acting_prize_won",
+      "feature": "is_q4_release",
       "scale_type": "binary (0->1)",
-      "weight": 0.9314669540764686,
-      "effective_weight": 0.9276740815320408,
-      "abs_effective_weight": 0.9276740815320408
+      "weight": 0.40570402532948924,
+      "effective_weight": 0.3498379761316851,
+      "abs_effective_weight": 0.3498379761316851
     },
     {
-      "feature": "fest_major_jury_prize_won",
-      "scale_type": "binary (0->1)",
-      "weight": -0.8299726417009419,
-      "effective_weight": -0.8265930473615433,
-      "abs_effective_weight": 0.8265930473615433
+      "feature": "film_duration_zscore_race",
+      "scale_type": "continuous (2 SD)",
+      "weight": 0.4018101188121939,
+      "effective_weight": 0.34648026634768614,
+      "abs_effective_weight": 0.34648026634768614
     },
     {
-      "feature": "film_is_non_english_nod",
-      "scale_type": "binary (0->1)",
-      "weight": 0.7785192969969277,
-      "effective_weight": 0.7753492173135164,
-      "abs_effective_weight": 0.7753492173135164
+      "feature": "critics_exact_wins_vs_race_avg",
+      "scale_type": "continuous (2 SD)",
+      "weight": 0.2910295339756399,
+      "effective_weight": 0.2509543332184062,
+      "abs_effective_weight": 0.2509543332184062
     },
     {
-      "feature": "film_has_director_nod",
-      "scale_type": "binary (0->1)",
-      "weight": 0.6809477919135868,
-      "effective_weight": 0.6781750170203555,
-      "abs_effective_weight": 0.6781750170203555
+      "feature": "critics_big3_exact_win_count",
+      "scale_type": "continuous (2 SD)",
+      "weight": 0.26734597461726745,
+      "effective_weight": 0.23053203529617403,
+      "abs_effective_weight": 0.23053203529617403
     },
     {
       "feature": "film_noms_race_zscore",
       "scale_type": "continuous (2 SD)",
-      "weight": 0.6739947063173595,
-      "effective_weight": 0.6712502439341337,
-      "abs_effective_weight": 0.6712502439341337
+      "weight": 0.2653395710551395,
+      "effective_weight": 0.2288019164961247,
+      "abs_effective_weight": 0.2288019164961247
     },
     {
-      "feature": "post_hfpa_x_non_english",
+      "feature": "cca_nom_same_role",
       "scale_type": "binary (0->1)",
-      "weight": -0.579794452859645,
-      "effective_weight": -0.5774335677503679,
-      "abs_effective_weight": 0.5774335677503679
+      "weight": 0.2197975946879882,
+      "effective_weight": 0.18953113817840417,
+      "abs_effective_weight": 0.18953113817840417
     },
     {
-      "feature": "fest_in_competition",
-      "scale_type": "binary (0->1)",
-      "weight": -0.5783283831759115,
-      "effective_weight": -0.5759734678065455,
-      "abs_effective_weight": 0.5759734678065455
-    },
-    {
-      "feature": "fest_director_prize_won",
-      "scale_type": "binary (0->1)",
-      "weight": 0.5638526879174888,
-      "effective_weight": 0.5615567166328989,
-      "abs_effective_weight": 0.5615567166328989
-    },
-    {
-      "feature": "acting_x_has_picture_nod",
-      "scale_type": "binary (0->1)",
-      "weight": 0.4296085589060573,
-      "effective_weight": 0.4278592209388918,
-      "abs_effective_weight": 0.4278592209388918
-    },
-    {
-      "feature": "film_noms_race_share",
+      "feature": "rt_score_minus_race_max",
       "scale_type": "continuous (2 SD)",
-      "weight": -0.40996993466516357,
-      "effective_weight": -0.4083005638920758,
-      "abs_effective_weight": 0.4083005638920758
+      "weight": 0.21386758902526506,
+      "effective_weight": 0.18441770313715292,
+      "abs_effective_weight": 0.18441770313715292
     },
     {
-      "feature": "film_missing_dir_and_sp",
-      "scale_type": "binary (0->1)",
-      "weight": 0.3926224277978941,
-      "effective_weight": 0.3910236949387153,
-      "abs_effective_weight": 0.3910236949387153
-    },
-    {
-      "feature": "person_double_nom_flag",
-      "scale_type": "binary (0->1)",
-      "weight": -0.37758014874664914,
-      "effective_weight": -0.37604266706441164,
-      "abs_effective_weight": 0.37604266706441164
+      "feature": "film_noms_race_rank",
+      "scale_type": "continuous (2 SD)",
+      "weight": -0.20316254333487307,
+      "effective_weight": -0.17518675819968907,
+      "abs_effective_weight": 0.17518675819968907
     },
     {
       "feature": "film_acting_noms_count",
       "scale_type": "continuous (2 SD)",
-      "weight": -0.35642355967107603,
-      "effective_weight": -0.3549722262364895,
-      "abs_effective_weight": 0.3549722262364895
+      "weight": -0.20176369085072018,
+      "effective_weight": -0.17398052978831113,
+      "abs_effective_weight": 0.17398052978831113
+    },
+    {
+      "feature": "film_has_director_nod",
+      "scale_type": "binary (0->1)",
+      "weight": 0.20139076871374045,
+      "effective_weight": 0.17365895958562522,
+      "abs_effective_weight": 0.17365895958562522
+    },
+    {
+      "feature": "person_double_nom_flag",
+      "scale_type": "binary (0->1)",
+      "weight": -0.1983976873542469,
+      "effective_weight": -0.17107802999205685,
+      "abs_effective_weight": 0.17107802999205685
     },
     {
       "feature": "is_overdue_veteran",
       "scale_type": "binary (0->1)",
-      "weight": 0.3490549025329796,
-      "effective_weight": 0.3476335737885499,
-      "abs_effective_weight": 0.3476335737885499
+      "weight": 0.1980474309569052,
+      "effective_weight": 0.1707760044228659,
+      "abs_effective_weight": 0.1707760044228659
     }
   ],
   "model_2_top_importances": [
     {
+      "feature": "critics_exact_wins_vs_race_avg",
+      "gain": 2474.0654342770576,
+      "gain_share_pct": 27.55294448854238,
+      "splits": 112
+    },
+    {
       "feature": "film_noms_race_zscore",
-      "gain": 1670.3567100018263,
-      "gain_share_pct": 31.44835284618692,
-      "splits": 115
+      "gain": 1392.149321258068,
+      "gain_share_pct": 15.503960581218003,
+      "splits": 58
     },
     {
       "feature": "film_noms_race_share",
-      "gain": 1453.8285824507475,
-      "gain_share_pct": 27.3717068725595,
-      "splits": 120
+      "gain": 1130.3916696310043,
+      "gain_share_pct": 12.58884202986119,
+      "splits": 60
+    },
+    {
+      "feature": "film_duration_zscore_race",
+      "gain": 805.2836376726627,
+      "gain_share_pct": 8.968208786607882,
+      "splits": 98
+    },
+    {
+      "feature": "cca_nom_vs_race_avg",
+      "gain": 574.8755133152008,
+      "gain_share_pct": 6.402220768596798,
+      "splits": 64
+    },
+    {
+      "feature": "rt_score_race_zscore",
+      "gain": 521.3841852545738,
+      "gain_share_pct": 5.806503463689083,
+      "splits": 71
+    },
+    {
+      "feature": "critics_big3_exact_win_count",
+      "gain": 497.64845752716064,
+      "gain_share_pct": 5.542165593151041,
+      "splits": 16
     },
     {
       "feature": "film_noms_minus_race_max",
-      "gain": 380.1778708100319,
-      "gain_share_pct": 7.15773328771965,
-      "splits": 27
-    },
-    {
-      "feature": "acting_x_has_picture_nod",
-      "gain": 268.4458088874817,
-      "gain_share_pct": 5.054117163970536,
-      "splits": 34
-    },
-    {
-      "feature": "film_has_picture_nod_vs_race_avg",
-      "gain": 247.57788980007172,
-      "gain_share_pct": 4.661230016754041,
-      "splits": 56
-    },
-    {
-      "feature": "film_has_director_nod",
-      "gain": 181.5790400505066,
-      "gain_share_pct": 3.418648056901567,
-      "splits": 32
-    },
-    {
-      "feature": "fest_prize_relative_to_race",
-      "gain": 164.90457963943481,
-      "gain_share_pct": 3.1047125296053726,
-      "splits": 44
+      "gain": 334.69321632385254,
+      "gain_share_pct": 3.7273806433327,
+      "splits": 11
     },
     {
       "feature": "film_noms_race_rank",
-      "gain": 149.69562184810638,
-      "gain_share_pct": 2.8183685001052683,
-      "splits": 12
+      "gain": 204.6931676864624,
+      "gain_share_pct": 2.27960805252389,
+      "splits": 11
     },
     {
-      "feature": "film_acting_noms_count",
-      "gain": 134.1552768498659,
-      "gain_share_pct": 2.525785335126329,
-      "splits": 41
+      "feature": "acting_x_has_picture_nod",
+      "gain": 160.00395154953003,
+      "gain_share_pct": 1.7819172985131047,
+      "splits": 20
     },
     {
-      "feature": "picture_x_missing_dir_and_sp",
-      "gain": 125.81023049354553,
-      "gain_share_pct": 2.368670414247505,
-      "splits": 26
+      "feature": "rt_score_minus_race_max",
+      "gain": 146.96037951111794,
+      "gain_share_pct": 1.6366548445264386,
+      "splits": 31
     },
     {
-      "feature": "person_double_nom_flag",
-      "gain": 76.79859948158264,
-      "gain_share_pct": 1.4459123851378777,
-      "splits": 19
-    },
-    {
-      "feature": "film_total_gg_noms",
-      "gain": 75.85054194927216,
-      "gain_share_pct": 1.428062995473946,
-      "splits": 24
+      "feature": "is_q4_release",
+      "gain": 144.91747069358826,
+      "gain_share_pct": 1.613903565411221,
+      "splits": 23
     },
     {
       "feature": "film_missing_dir_and_sp",
-      "gain": 75.38100051879883,
-      "gain_share_pct": 1.4192227851805337,
-      "splits": 17
+      "gain": 94.3823390007019,
+      "gain_share_pct": 1.0511085564497282,
+      "splits": 12
     },
     {
-      "feature": "fest_acting_prize_won",
-      "gain": 74.65222930908203,
-      "gain_share_pct": 1.4055019709316472,
-      "splits": 21
+      "feature": "fest_prize_relative_to_race",
+      "gain": 78.5100390613079,
+      "gain_share_pct": 0.8743433856193099,
+      "splits": 18
     },
     {
-      "feature": "prior_gg_noms_count",
-      "gain": 65.25771899521351,
-      "gain_share_pct": 1.2286284484088104,
-      "splits": 23
+      "feature": "film_has_screenplay_nod",
+      "gain": 71.2401397228241,
+      "gain_share_pct": 0.7933806389856232,
+      "splits": 12
     }
   ],
   "feature_descriptions": {
@@ -4068,6 +4068,22 @@
     "fest_acting_prize_won": "Nominee won Best Actor/Actress/Leading Performance at Cannes, Venice, or Berlin",
     "fest_any_prize_won": "Film won any official main-competition prize at Cannes, Venice, or Berlin",
     "fest_prize_relative_to_race": "Film's festival prize flag minus the average of competitors in this race",
+    "critics_big3_exact_win_count": "Wins across NYFCC, LAFCA, and NBR in this exact role (Dec Y-1)",
+    "critics_big3_any_exact_win": "Won at least one of NYFCC, LAFCA, or NBR in this exact role (Dec Y-1)",
+    "critics_big3_film_win_count": "Film's Best Film wins across NYFCC, LAFCA, and NBR (Dec Y-1)",
+    "critics_lafca_runner_up": "Named LAFCA Best Lead Performance runner-up (Dec Y-1)",
+    "nbr_top_ten_flag": "Film named to National Board of Review Top Ten Films (Dec Y-1)",
+    "cca_nom_same_role": "Received Critics' Choice nomination in this exact role (Dec Y-1; noms only)",
+    "cca_film_pic_nom": "Film received Critics' Choice Best Picture nomination (Dec Y-1; noms only)",
+    "critics_exact_wins_vs_race_avg": "Nominee's Big-3 critics wins minus the average of rivals in this race",
+    "cca_nom_vs_race_avg": "Nominee's Critics' Choice nod relative to rivals in this race",
+    "rt_score_race_zscore": "Rotten Tomatoes Tomatometer Z-score relative to competitors in this race",
+    "rt_score_minus_race_max": "Gap between film's Rotten Tomatoes score and the race leader (0-100 scale)",
+    "film_duration_zscore_race": "Film runtime Z-score relative to competitors in this race",
+    "is_q4_release": "Film premiered/released in Q4 awards window (Oct–Dec)",
+    "is_english_language": "Film's original language includes English (Wikidata P364)",
+    "is_us_production": "Film's country of origin includes the United States (Wikidata P495)",
+    "is_major_prestige_distributor": "Distributed by a major studio or prestige awards campaigner (Wikidata P750)",
     "prior_gg_noms_count": "Nominee's prior Golden Globe film nominations (years < Y)",
     "prior_gg_wins_count": "Nominee's prior Golden Globe film wins (years < Y)",
     "has_prior_gg_win": "Nominee has previously won at least one Golden Globe film award",

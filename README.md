@@ -13,14 +13,14 @@ Built for a clean three-way head-to-head calibration test locked before the **Ja
 
 1. **No baseline leakage:** Swarm `v1.2.0`, Kalshi, and Polymarket probabilities are loaded strictly *post-prediction* in `src/eval/head_to_head.py`. They never enter `src/features/` or `src/models/`.
 2. **Strict expanding-window time-series CV:** For every evaluation year $Y \in [2010, 2026]$, all models (including regularization `C` and Softmax temperature `T`) are fit strictly on ceremonies `< Y`.
-3. **Point-in-time feature discipline:** Golden Globes features use only same-year nominations (never same-year winners), prior Golden Globe career history (`< Y`), and pre-Globes **Cannes, Venice, and Berlin** festivals (`< Y`). Same-season **BAFTA** and **Oscar** results are strictly excluded.
-4. **Automated tests:** `tests/test_no_leakage.py` actively mutates same-year winners, future ceremonies, and synthetic BAFTA/Oscar wins and asserts bit-for-bit invariance of the feature matrix.
+3. **Point-in-time feature discipline:** Golden Globes features use only same-year nominations (never same-year winners), prior Golden Globe career history (`< Y`), pre-Globes **Cannes, Venice, and Berlin** festivals (`< Y`), **Tier 1** December critics' precursors (**NYFCC, LAFCA, NBR** winners + **Critics' Choice *nominations only*** in Dec `Y-1`), and **Tier 2** release-locked Wikidata metadata & Rotten Tomatoes scores. Same-season **BAFTA**, **Oscar**, **NSFC**, and **Critics' Choice winners** (Jan 3+ post-lock) are strictly excluded.
+4. **Automated tests:** `tests/test_no_leakage.py` actively mutates same-year winners, future ceremonies, synthetic BAFTA/Oscar wins, and synthetic Critics' Choice winners and asserts strict firewall protection.
 
 ---
 
-## Out-of-Sample Backtest Scorecard
+## Out-of-Sample Backtest Scorecard (with Tier 1 + Tier 2)
 
-Evaluated via strict expanding-window CV on `fluzao/film-awards-db` (`scope == "main"`, 1957–2026):
+Evaluated via strict expanding-window CV on `fluzao/film-awards-db` (`scope == "main"`, 1957–2026, **49 leak-free features**):
 
 ### Full Modern Window (2010–2026, 119 races)
 
@@ -28,8 +28,8 @@ Evaluated via strict expanding-window CV on `fluzao/film-awards-db` (`scope == "
 |---|---:|---:|---:|---:|---:|
 | Model 0A: Uniform (`1 / N`) | 1.6431 | 0.15548 | 0.8062 | 19.4% | 0.0000 |
 | Model 0B: Noms-Proportional Heuristic | 1.4738 | 0.14183 | 0.7353 | 41.5% | 0.0271 |
-| **Model 1: Regularized Conditional Logit (`GelmanScaler` + Softmax)** ★ | **1.3913** | **0.13627** | **0.7065** | **42.0%** | **0.0277** |
-| Model 2: Conservative LightGBM (Shallow Trees + Softmax) | 1.4336 | 0.13898 | 0.7206 | 39.5% | 0.0243 |
+| **Model 1: Regularized Conditional Logit (`GelmanScaler` + Softmax)** ★ | **1.2723** | **0.12182** | **0.6316** | **51.3%** | **0.0182** |
+| Model 2: Conservative LightGBM (Shallow Trees + Softmax) | 1.2854 | 0.12370 | 0.6413 | 47.1% | 0.0202 |
 
 ### Post-HFPA Expanded Electorate Slice (2024–2026, 21 races)
 
@@ -37,8 +37,17 @@ Evaluated via strict expanding-window CV on `fluzao/film-awards-db` (`scope == "
 |---|---:|---:|---:|---:|---:|
 | Model 0A: Uniform (`1 / N`) | 1.7918 | 0.13889 | 0.8333 | 16.7% | 0.0000 |
 | Model 0B: Noms-Proportional Heuristic | 1.4902 | 0.12188 | 0.7313 | 45.2% | 0.0699 |
-| **Model 1: Regularized Conditional Logit (`GelmanScaler` + Softmax)** ★ | **1.2909** | **0.11621** | **0.6972** | **38.1%** | **0.0671** |
-| Model 2: Conservative LightGBM (Shallow Trees + Softmax) | 1.3838 | 0.11707 | 0.7024 | 42.9% | 0.0826 |
+| **Model 1: Regularized Conditional Logit (`GelmanScaler` + Softmax)** ★ | **1.1181** | **0.09585** | **0.5751** | **52.4%** | **0.0602** |
+| Model 2: Conservative LightGBM (Shallow Trees + Softmax) | 1.1812 | 0.09790 | 0.5874 | 52.4% | 0.0513 |
+
+### Feature Tier Ablation (Model 1, Strict Expanding-Window CV)
+
+| Feature Set | 2010–2026 Log Loss (↓) | 2010–2026 Brier (↓) | 2010–2026 Top-1 (↑) | 2024–2026 Log Loss (↓) | 2024–2026 Top-1 (↑) |
+|---|---:|---:|---:|---:|---:|
+| Base (33 feats: GG structure + Festivals + Career) | 1.3912 | 0.13625 | 42.0% | 1.2907 | 38.1% |
+| + Tier 1 December Critics (42 feats) | 1.3034 | 0.12542 | 49.6% | 1.1730 | 52.4% |
+| + Tier 2 Wikidata Metadata & RT (40 feats) | 1.3756 | 0.13352 | 42.0% | 1.2720 | 42.9% |
+| **Base + Tier 1 + Tier 2 (49 feats)** | **1.2723** | **0.12182** | **51.3%** | **1.1181** | **52.4%** |
 
 ---
 

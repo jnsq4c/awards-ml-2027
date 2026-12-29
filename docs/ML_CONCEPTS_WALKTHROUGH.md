@@ -181,4 +181,29 @@ Comparing `outputs/GLOBES_2027_HEAD_TO_HEAD.md` against `Swarm v1.2.0` and `Kals
    - **Actor – Drama (Andrew Scott `6.9%` ML vs. `81%` Swarm / `78%` Kalshi):** `Elsinore` has only 1 Golden Globe nomination total, whereas `The Odyssey` has 9. Without critics' precursor wins or review scores, tabular ML follows historical Best-Picture coattails to **Matt Damon** (`51.0%`).
    - **Director (Christopher Nolan `16.4%` ML vs. `87%` Swarm / `71%` Kalshi):** Historically our hardest category for nomination-only ML (`17.6%` Top-1, `1.614` Log Loss). ML penalizes Nolan for missing Screenplay + double nomination (`Original Song`) + ensemble-heavy acting nods, while rewarding Ambrossi & Calvo's Cannes Best Director win (`39.4%`).
 
-**Bottom line for the Jan 10, 2027 three-way test:** Every single disagreement is traceable to a concrete, inspectable feature—and sets up a super clean Q1 roadmap! Adding structured pre-cutoff critics' awards (NYFCC, LAFCA, NBR, Critics' Choice *nominations*) and guild precursors (DGA, PGA, SAG, BAFTA—all valid *before* the March 14 Oscars!) into `src/features/` without changing a single line of `src/models/` or `src/eval/` will let us measure the exact Log Loss & Brier lift of every new feature family.
+**Bottom line for the Jan 10, 2027 three-way test:** Every single disagreement is traceable to a concrete, inspectable feature—and sets up a super clean Q1 roadmap!
+
+---
+
+## 9. Update: What Happened When We Added Tier 1 & Tier 2 Data (Feature Ablation)
+
+To verify that new data genuinely improves out-of-sample predictions (rather than overfitting), we ran a strict expanding-window CV ablation on **2010–2026** before ever looking at 2027:
+
+| Feature Set | 2010–2026 Log Loss (↓) | 2010–2026 Brier (↓) | 2010–2026 Top-1 (↑) | 2010–2026 ECE (↓) | 2024–2026 Log Loss (↓) | 2024–2026 Top-1 (↑) |
+|---|---:|---:|---:|---:|---:|---:|
+| Base (33 feats) | 1.3912 | 0.13625 | 42.0% | 0.0277 | 1.2907 | 38.1% |
+| + Tier 1 December Critics (42 feats) | 1.3034 | 0.12542 | 49.6% | 0.0215 | 1.1730 | 52.4% |
+| + Tier 2 Wikidata Metadata & RT (40 feats) | 1.3756 | 0.13352 | 42.0% | 0.0120 | 1.2720 | 42.9% |
+| **Base + Tier 1 + Tier 2 (49 feats)** | **1.2723** | **0.12182** | **51.3%** | **0.0182** | **1.1181** | **52.4%** |
+
+### Key Learning Takeaways from the Ablation
+1. **Tier 1 (NYFCC, LAFCA, NBR winners + Critics' Choice *nominations only*)** was the single biggest jump (`-0.088` Log Loss, `+7.6 pp` Top-1). Why? Critics' wins directly measure *critical consensus on a specific performance or film*—which raw nomination counts miss.
+2. **Tier 2 (Wikidata release month, runtime, language, country, distributor, Rotten Tomatoes Tomatometer)** added an independent lift (`-0.016` Log Loss alone, `-0.031` when combined with Tier 1) and tightened calibration (`ECE = 1.82 pp` across 617 nominees; `20–35%` bucket averages `27.4%` predicted vs `27.6%` actual!).
+3. **Top Learned Weights (`C = 0.05`, `T = 1.160`):**
+   - `#1` `critics_big3_any_exact_win` (`+0.469`)
+   - `#2` `cca_nom_vs_race_avg` (`+0.432`)
+   - `#3` `picture_x_missing_dir_and_sp` (`-0.427`)
+   - `#4` `is_q4_release` (`+0.406`)
+   - `#5` `film_duration_zscore_race` (`+0.402`)
+4. **Effect on 2027 (zero market/swarm peeking):** Top-1 leader agreement rose to **5 / 7** with both Kalshi and Swarm `v1.2.0`—Model 1 now independently picks **Jeon Do-yeon** (`64.7%`, Actress – Drama) and **Christopher Nolan** (`33.7%`, Director), alongside **The Invite** (`Picture – M/C`), **John Malkovich** (`Actor – M/C`), and **Julianne Moore** (`Actress – M/C`). The two remaining contrarian calls (**Possible Love** in Picture – Drama at `36.2%` via LAFCA Best Film + CCA nod, and **Matt Damon** in Actor – Drama at `52.8%` via 9-nom coattails + runtime vs. Andrew Scott's 1-nom `Elsinore`) are crystal-clear tests for Jan 10, 2027!
+

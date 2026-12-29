@@ -81,37 +81,42 @@ def _fit_conditional_logit_weights(
     race_ids: np.ndarray,
     c_reg: float,
 ) -> np.ndarray:
-    """Solve L2-regularized Conditional Logit via L-BFGS-B with exact analytical gradient."""
-    _, n_features = X_scaled.shape
-    unique_races, inverse = np.unique(race_ids, return_inverse=True)
+    """Solve L2-regularized Conditional Logit via L-BFGS-B with vectorized exact gradient."""
+    # Sort rows by race_id once so each race is a contiguous slice for np.add.reduceat
+    order = np.argsort(race_ids, kind="mergesort")
+    X_s = np.ascontiguousarray(X_scaled[order], dtype=float)
+    y_s = np.asarray(y[order], dtype=float)
+    r_s = race_ids[order]
 
-    # Pre-group indices and normalized race targets (handles rare ties cleanly)
-    groups: list[tuple[np.ndarray, np.ndarray]] = []
-    for r_idx in range(len(unique_races)):
-        idx = np.where(inverse == r_idx)[0]
-        y_r = y[idx]
-        y_sum = np.sum(y_r)
-        if y_sum > 0:
-            groups.append((idx, y_r / y_sum))
+    # Contiguous race boundaries
+    change = np.empty(len(r_s), dtype=bool)
+    change[0] = True
+    change[1:] = r_s[1:] != r_s[:-1]
+    starts = np.flatnonzero(change)
+    counts = np.diff(np.append(starts, len(r_s)))
 
-    n_races = float(len(groups))
-    # Regularization strength lambda = 1 / (C * n_races) — smaller C shrinks weights harder
+    # Normalize race targets (handles rare multi-winner ties cleanly)
+    y_race_sums = np.add.reduceat(y_s, starts)
+    valid_mask = y_race_sums > 0
+    if not np.all(valid_mask):
+        row_valid = np.repeat(valid_mask, counts)
+        return _fit_conditional_logit_weights(X_s[row_valid], y_s[row_valid], r_s[row_valid], c_reg)
+
+    y_norm = y_s / np.repeat(y_race_sums, counts)
+    n_races = float(len(starts))
+    n_features = X_s.shape[1]
     l2_strength = 1.0 / (c_reg * n_races)
 
     def _loss_and_grad(w: np.ndarray) -> tuple[float, np.ndarray]:
-        scores = X_scaled @ w
-        total_loss = 0.0
-        grad = np.zeros(n_features, dtype=float)
+        scores = X_s @ w
+        # Per-race max subtraction for numerical stability
+        race_max = np.maximum.reduceat(scores, starts)
+        exps = np.exp(scores - np.repeat(race_max, counts))
+        race_denom = np.add.reduceat(exps, starts)
+        probs = exps / np.repeat(race_denom, counts)
 
-        for idx, y_norm in groups:
-            s_r = scores[idx]
-            s_shifted = s_r - np.max(s_r)
-            exps = np.exp(s_shifted)
-            p_r = exps / np.sum(exps)
-
-            total_loss -= float(np.sum(y_norm * np.log(np.clip(p_r, 1e-12, 1.0))))
-            # Analytical gradient of softmax cross-entropy: X_r^T (p_r - y_norm)
-            grad += X_scaled[idx].T @ (p_r - y_norm)
+        total_loss = -float(np.dot(y_norm, np.log(np.clip(probs, 1e-12, 1.0))))
+        grad = X_s.T @ (probs - y_norm)
 
         mean_loss = total_loss / n_races + 0.5 * l2_strength * float(np.dot(w, w))
         mean_grad = grad / n_races + l2_strength * w
@@ -122,7 +127,7 @@ def _fit_conditional_logit_weights(
         x0=np.zeros(n_features, dtype=float),
         jac=True,
         method="L-BFGS-B",
-        options={"maxiter": 500, "ftol": 1e-10},
+        options={"maxiter": 200, "ftol": 1e-7, "gtol": 1e-5},
     )
     return res.x
 

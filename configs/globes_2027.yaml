@@ -33,6 +33,8 @@ paths:
   baselines_dir: "data/raw/baselines"
   processed_dir: "data/processed"
   outputs_dir: "outputs"
+  tier1_critics_csv: "data/raw/tier1_critics_precursors.csv"
+  tier2_metadata_csv: "data/raw/tier2_wikidata_metadata.csv"
 
 # Strict Point-in-Time Firewall Rules
 firewall:
@@ -43,6 +45,12 @@ firewall:
     - "Cannes"
     - "Venice"
     - "Berlin"
+  # Tier 1 December critics' awards strictly pre-Jan 2 ballot lock (CCA is NOMINATIONS ONLY; NSFC excluded).
+  allowed_december_critics_groups:
+    - "nyfcc"
+    - "lafca"
+    - "nbr"
+    - "cca"
   # Lookback window for festival eligibility relative to Golden Globes ceremony_year Y:
   # Includes Y-1 (same release year festivals) and Y-2 (prior year festival premieres held for next season).
   festival_lookback_years: 2
